@@ -1371,7 +1371,7 @@
     "type": "normal",
     "damageClass": "status",
     "power": null,
-    "accuracy": 85,
+    "accuracy": 100,
     "alwaysHits": false,
     "pp": 20,
     "descriptionJa": "相手の防御を２段階下げる。",
@@ -1951,19 +1951,6 @@
       "punch"
     ]
   },
-  "147": {
-    "id": "147",
-    "nameJa": "キノコのほうし",
-    "nameEn": "Spore",
-    "type": "grass",
-    "damageClass": "status",
-    "power": null,
-    "accuracy": 100,
-    "alwaysHits": false,
-    "pp": 16,
-    "descriptionJa": "相手をねむり状態にする。 くさタイプの ポケモンには効かない。",
-    "descriptionSource": "champout"
-  },
   "148": {
     "id": "148",
     "nameJa": "フラッシュ",
@@ -2088,10 +2075,10 @@
     "type": "rock",
     "damageClass": "physical",
     "power": 75,
-    "accuracy": 90,
+    "accuracy": 95,
     "alwaysHits": false,
     "pp": 12,
-    "descriptionJa": "３０％の確率で相手をひるませる。",
+    "descriptionJa": "２０％の確率で相手をひるませる。",
     "descriptionSource": "champout"
   },
   "158": {
@@ -2133,8 +2120,8 @@
     "accuracy": null,
     "alwaysHits": true,
     "pp": 20,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "自分のタイプを 覚えている技で最も上の 技のタイプと同じにする。",
+    "descriptionSource": "champout"
   },
   "161": {
     "id": "161",
@@ -2347,8 +2334,8 @@
     "accuracy": null,
     "alwaysHits": true,
     "pp": 20,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "自分のタイプを 相手が直前に使った 技のタイプに対して 効果はいまひとつ 効果がない タイプにする。",
+    "descriptionSource": "champout"
   },
   "177": {
     "id": "177",
@@ -2817,7 +2804,7 @@
     "type": "steel",
     "damageClass": "physical",
     "power": 70,
-    "accuracy": 90,
+    "accuracy": 100,
     "alwaysHits": false,
     "pp": 20,
     "descriptionJa": "１０％の確率で自分の防御を１段階上げる。",
@@ -3907,8 +3894,8 @@
     "accuracy": null,
     "alwaysHits": true,
     "pp": 20,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "この技は 使えません 思い出すことが できなくなりますが 技を 忘れることを おすすめします",
+    "descriptionSource": "pokeapi"
   },
   "294": {
     "id": "294",
@@ -3933,8 +3920,8 @@
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 8,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "５０％の確率で 相手の特防を１段階下げる。",
+    "descriptionSource": "champout"
   },
   "296": {
     "id": "296",
@@ -3946,8 +3933,8 @@
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 8,
-    "descriptionJa": null,
-    "descriptionSource": null,
+    "descriptionJa": "５０％の確率で 相手の特攻を１段階下げる。",
+    "descriptionSource": "champout",
     "tags": [
       "ballistic"
     ]
@@ -4266,7 +4253,7 @@
     "type": "steel",
     "damageClass": "status",
     "power": null,
-    "accuracy": 85,
+    "accuracy": 100,
     "alwaysHits": false,
     "pp": 20,
     "descriptionJa": "相手の特防を２段階下げる。",
@@ -6244,12 +6231,12 @@
     "nameEn": "Crush Grip",
     "type": "normal",
     "damageClass": "physical",
-    "power": 1,
+    "power": 120,
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 8,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "相手の残りＨＰが多いほど威力が高くなる。 威力１ー１２０。",
+    "descriptionSource": "champout"
   },
   "463": {
     "id": "463",
@@ -6261,8 +6248,8 @@
     "accuracy": 75,
     "alwaysHits": false,
     "pp": 8,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "相手をバインド状態にする。",
+    "descriptionSource": "champout"
   },
   "464": {
     "id": "464",
@@ -7066,7 +7053,7 @@
     "type": "ice",
     "damageClass": "special",
     "power": 60,
-    "accuracy": 90,
+    "accuracy": 100,
     "alwaysHits": false,
     "pp": 12,
     "descriptionJa": "必ず急所に当たる。",
@@ -9901,8 +9888,8 @@
     "accuracy": 90,
     "alwaysHits": false,
     "pp": 16,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "相手をバインド状態にする。",
+    "descriptionSource": "champout"
   },
   "820": {
     "id": "820",
@@ -9914,8 +9901,8 @@
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 8,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "自分の残りＨＰが少ないほど威力が下がる。 威力１ー１５０。",
+    "descriptionSource": "champout"
   },
   "821": {
     "id": "821",
@@ -10403,8 +10390,8 @@
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 12,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "自分の攻撃 防御 素早さのいずれかを １段階上げる。上がる能力は飲み込んだ シャリタツのフォルムによって変わる。",
+    "descriptionSource": "champout"
   },
   "857": {
     "id": "857",
@@ -10552,8 +10539,8 @@
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 12,
-    "descriptionJa": null,
-    "descriptionSource": null
+    "descriptionJa": "自分と味方の特性を 相手の特性と同じにする。",
+    "descriptionSource": "champout"
   },
   "868": {
     "id": "868",
@@ -11163,7 +11150,7 @@
     "nameEn": "Hard Press",
     "type": "steel",
     "damageClass": "physical",
-    "power": 1,
+    "power": 100,
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 12,
@@ -11257,7 +11244,7 @@
     "accuracy": 100,
     "alwaysHits": false,
     "pp": 16,
-    "descriptionJa": "相手が 先制できる攻撃を使っていない場合 失敗する。相手をひるませる。",
+    "descriptionJa": "相手をひるませる。 相手が先制できる攻撃を選んでおり かつ この技を使ったターン中 まだ攻撃を していない時でないと失敗する。",
     "descriptionSource": "champout"
   },
   "919": {
