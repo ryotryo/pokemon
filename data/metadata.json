@@ -1,10 +1,12 @@
 {
   "season": "Current",
-  "seasonLabel": "M7",
-  "sourceGeneratedAt": "2026-12-01T21:48:38.550Z",
-  "sourceDataVersion": "20261201214838550",
+  "seasonLabel": "M9",
+  "sourceGeneratedAt": "2026-12-03T14:20:31.067Z",
+  "sourceDataVersion": "20261203142031067",
   "availableSeasons": [
     "Current",
+    "M9",
+    "M8",
     "M7",
     "M6",
     "M5",
@@ -14,24 +16,24 @@
     "M1"
   ],
   "dailyDataPeriod": {
-    "start": "2026-10-07",
-    "end": "2026-12-01"
+    "start": "2026-12-02",
+    "end": "2026-12-03"
   },
-  "updatedAt": "2026-12-02T15:10:54.922Z",
+  "updatedAt": "2026-12-03T15:44:29.230Z",
   "source": "https://championsbattledata.com/api",
   "formats": {
     "Singles": {
-      "count": 262,
+      "count": 288,
       "source": "https://championsbattledata.com/api/battle/Singles/:name?season=Current"
     },
     "Doubles": {
-      "count": 262,
+      "count": 288,
       "source": "https://championsbattledata.com/api/battle/Doubles/:name?season=Current"
     }
   },
   "tools": {
     "speedRanking": {
-      "count": 341,
+      "count": 369,
       "source": "https://championsbattledata.com/api"
     }
   }

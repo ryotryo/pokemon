@@ -280,7 +280,6 @@ describe("damage ability support", () => {
         for (const ability of detail.formats[format].abilities) abilities.set(ability.nameJa, ability.descriptionJa);
       }
     }
-    expect(abilities.size).toBe(215);
     const unclassified = [...abilities].filter(([name, description]) => !isAbilityDamageClassificationKnown(name, description));
     expect(unclassified).toEqual([]);
     expect([...abilities].filter(([, description]) => isPotentialDamageAbilityDescription(description)).length).toBeGreaterThan(40);

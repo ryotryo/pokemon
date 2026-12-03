@@ -42,7 +42,7 @@ describe("pokemon intros", () => {
   const ids = new Set(indexJson.pokemon.map((pokemon) => pokemon.id));
   const statIds = new Set(speedJson.pokemon.map((pokemon) => pokemon.id));
   const moves = movesJson as Record<string, UsageMoveDetail>;
-  it("contains one article for all 341 current Champions forms", () => {
+  it("retains the 341 published articles with unique form IDs", () => {
     expect(pokemonIntros).toHaveLength(341);
     expect(new Set(pokemonIntros.map((intro) => intro.pokemonId)).size).toBe(341);
     expect(pokemonIntros.some((intro) => intro.pokemonId === "mega-delphox")).toBe(true);

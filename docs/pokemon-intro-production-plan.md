@@ -5,12 +5,12 @@
 - 元データ更新日時: 2026-09-08T17:26:52.590Z
 - 記事対象総数（作成時点）: 309
 - 既存記事数（作成時点）: 10
-- 計画登録数（完成済みbatchを含む）: 332
+- 計画登録数（完成済みbatchを含む）: 360
 - 現在の記事数: 341
-- 最新追記元: M6 / Current（2026-09-20T03:33:50.683Z）
-- 最新Champions対象数: 341
-- 最新追記数: 0
-- batch数: 35
+- 最新追記元: M9 / Current（2026-12-03T14:20:31.067Z）
+- 最新Champions対象数: 369
+- 最新追記数: 28
+- batch数: 38
 - 順序: Singles順位の昇順。順位なしはranked対象の後ろ。フォームID単位で扱う。
 - 進捗: `content/pokemon-intros.ts` に同じ `pokemonId` の記事があるかで判定する。
 
@@ -520,3 +520,46 @@
 |---|---|---|---:|---|
 | vivillon-icy-snow-pattern | ビビヨン（ひょうせつのもよう） | independent | 118 | ranked |
 | persian | ペルシアン | base | 243 | ranked |
+
+## batch-36
+
+| ID | 日本語名 | フォーム区分 | Singles順位 | 区分 |
+|---|---|---|---:|---|
+| heatran | ヒードラン | base | 4 | ranked |
+| heatran-mega | メガヒードラン | mega | 4 | ranked |
+| latios | ラティオス | base | 5 | ranked |
+| latios-mega | メガラティオス | mega | 5 | ranked |
+| latias | ラティアス | base | 10 | ranked |
+| latias-mega | メガラティアス | mega | 10 | ranked |
+| dondozo | ヘイラッシャ | base | 19 | ranked |
+| regieleki | レジエレキ | base | 20 | ranked |
+| greninja-bond | ゲッコウガ | independent | 21 | ranked |
+| zangoose | ザングース | base | 28 | ranked |
+
+## batch-37
+
+| ID | 日本語名 | フォーム区分 | Singles順位 | 区分 |
+|---|---|---|---:|---|
+| porygon-z | ポリゴンＺ | base | 44 | ranked |
+| regidrago | レジドラゴ | base | 67 | ranked |
+| terrakion | テラキオン | base | 71 | ranked |
+| regice | レジアイス | base | 76 | ranked |
+| registeel | レジスチル | base | 82 | ranked |
+| cobalion | コバルオン | base | 95 | ranked |
+| tatsugiri | シャリタツ | base | 98 | ranked |
+| mega-tatsugiri | メガシャリタツ | mega | 98 | ranked |
+| regirock | レジロック | base | 106 | ranked |
+| virizion | ビリジオン | base | 111 | ranked |
+
+## batch-38
+
+| ID | 日本語名 | フォーム区分 | Singles順位 | 区分 |
+|---|---|---|---:|---|
+| flygon | フライゴン | base | 112 | ranked |
+| grafaiai | タギングル | base | 113 | ranked |
+| cryogonal | フリージオ | base | 138 | ranked |
+| regigigas | レジギガス | base | 141 | ranked |
+| flamigo | カラミンゴ | base | 142 | ranked |
+| kecleon | カクレオン | base | 146 | ranked |
+| grumpig | ブーピッグ | base | 197 | ranked |
+| seviper | ハブネーク | base | 227 | ranked |

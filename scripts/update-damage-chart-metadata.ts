@@ -1,4 +1,5 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { champoutFormNames } from "../lib/champions/learnset-name";
 
 // フォームの結び付けは検証済みのpersonalIdを保持する。未知のフォームは黙って通常種へ寄せない。
 interface Mechanics {
@@ -67,7 +68,7 @@ for (const { id } of index.pokemon) {
   const pinned = previous.pokemonById[id];
   const resolved = pinned
     ? byPersonalId.get(pinned.personalId)
-    : pokemon[normalize(id)];
+    : pokemon[normalize(champoutFormNames[id] ?? id)];
   if (
     !resolved ||
     !Number.isFinite(resolved.weightKg) ||

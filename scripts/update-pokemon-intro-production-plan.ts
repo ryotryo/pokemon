@@ -104,6 +104,10 @@ async function main() {
   const alreadyRecordedUpdateIds = new Set(existingPlan?.updates?.flatMap((update) => update.addedPokemonIds) ?? []);
   const unrecordedExtensionIds = batches.flatMap((batch) => batch.pokemon).slice(initialPlannedCount)
     .map((pokemon) => pokemon.pokemonId).filter((id) => !alreadyRecordedUpdateIds.has(id));
+  if (existingPlan && process.argv.includes("--if-needed") && !unrecordedExtensionIds.length) {
+    console.log("[pokemon-intro-plan] No new forms to plan.");
+    return;
+  }
   const sourceAlreadyRecorded = existingPlan?.source.sourceUpdatedAt === index.sourceUpdatedAt
     || existingPlan?.updates?.some((update) => update.sourceUpdatedAt === index.sourceUpdatedAt);
   const updates = existingPlan && !sourceAlreadyRecorded

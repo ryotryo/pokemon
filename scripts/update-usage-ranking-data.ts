@@ -3,7 +3,7 @@ import { canonicalPokemonId } from "../lib/champions/pokemon-id";
 import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { classifyForm, getAttachedForms, getUsageRank, isCanonicalPokemonRecord } from "../lib/champions/normalize";
-import { resolveChampoutLearnsetName } from "../lib/champions/learnset-name";
+import { champoutFormNames, resolveChampoutLearnsetName } from "../lib/champions/learnset-name";
 import { getSeasonDisplayMetadata } from "../lib/champions/season-metadata";
 import { getChampionsSprite } from "../lib/champions/sprites";
 import type { BattleFormat, DamageClass } from "../lib/champions/types";
@@ -26,14 +26,6 @@ const API = "https://championsbattledata.com";
 const OUT = path.join(ROOT, "data/usage-ranking");
 const STAGE = path.join(ROOT, `data/.usage-ranking-staging-${Date.now()}`);
 const NAMES_FILE = path.join(ROOT, "data/i18n/pokemon-names-ja.json");
-const FORM_LEARNSET_OVERRIDES: Record<string, string> = {
-  floette: "Floette-Eternal",
-  "mega-floette": "Floette-Mega",
-  maushold: "Maushold",
-  "gourgeist-jumbo-variety": "Gourgeist-Jumbo",
-  "maushold-family-of-four": "Maushold-Family of Four",
-  "mega-meowstic": "Meowstic-M-Mega",
-};
 const ABILITY_NAME_CORRECTIONS: Record<string, string> = {
   boost: "speedboost",
   lronfist: "ironfist",
@@ -433,7 +425,7 @@ async function main() {
       for (const form of getAttachedForms(entry)) {
         const formKind = form.form_kind || "Base";
         const id = canonicalPokemonId(form.slug);
-        const learnsetName = FORM_LEARNSET_OVERRIDES[id]
+        const learnsetName = champoutFormNames[id]
           ?? resolveChampoutLearnsetName(entry.showdownName, formKind);
         const dexNumber = dexNumbers.get(normalizedName(learnsetName));
         if (!dexNumber) throw new Error(`National Pokédex number missing: ${id} -> ${learnsetName}`);
@@ -519,7 +511,7 @@ async function main() {
     for (const detail of details) {
       await writeFile(path.join(STAGE, "details", `${detail.id}.json`), JSON.stringify(detail, null, 2) + "\n");
     }
-    for (const file of ["moves.json", "items-ja.json", "item-assets.json", "natures-ja.json", "metadata.json"]) {
+    for (const file of ["moves.json", "contact-moves.json", "items-ja.json", "item-assets.json", "natures-ja.json", "metadata.json"]) {
       await rename(path.join(STAGE, file), path.join(OUT, file));
     }
     await rm(path.join(OUT, "details"), { recursive: true, force: true });

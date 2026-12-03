@@ -903,6 +903,9 @@ export function calculateAdvancedDamage(o: DamageOptions): DamageResult {
     ],
     ["ほのおのたてがみ", type === "fire", 1.5],
     ["はがねのせいしん", type === "steel", 1.5],
+    ["りゅうのあぎと", type === "dragon", 1.5],
+    ["トランジスタ", type === "electric", 5325 / 4096],
+    ["どくぼうそう", physical && ["poison", "toxic"].includes(a.status), 2],
   ];
   for (const [name, active, factor] of boosts)
     if (aa === name && active) boostPower(factor);

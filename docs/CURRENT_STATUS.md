@@ -2,7 +2,7 @@
 
 ## Last updated
 
-2026-11-07（基礎47記事の会話を再読し、43記事57節の応答を修正）
+2026-12-03（Champions M9のデータを検証）
 
 ## Current focus
 
@@ -32,14 +32,13 @@
 - 「持ち物ってなに？」には、こだわりスカーフ・きあいのタスキ・たべのこしの実画像例をコンパクトに表示する。
 - カテゴリ別記事数: まず知っておきたいこと5、ダメージ8、素早さ6、状態異常・能力変化9、場の効果7、HPと数値3、パーティーと考え方6、対戦用語3。
 - pokemon-intro一覧は全国図鑑No.順を初期表示とし、名前・Singles/Doubles順位・すばやさ・種族値合計での並び替え、日本語名検索、タイプ絞り込みに対応。状態はURL queryで復元する。
-- pokemon-introの現在Champions対象: **341フォーム**（`data/usage-ranking/index.json`）
+- pokemon-introの現在Champions対象: **369フォーム**（`data/usage-ranking/index.json`）
 - 公開済みpokemon-intro: **341記事**（`content/pokemon-intros.ts`）
-- 現在対象の未記事化: **0フォーム**
-- 今回の新規追加対象: **2フォーム**（`vivillon-icy-snow-pattern`、`persian`）
-- 制作計画: **35 batch**。作成時点の対象に後日追加されたフォームを末尾batchへ追記しているため、計画は履歴スナップショットを含む。
+- 現在対象の未記事化: **28フォーム**（batch-36〜batch-38）
+- 制作計画: **38 batch**。作成時点の対象に後日追加されたフォームを末尾batchへ追記しているため、計画は履歴スナップショットを含む。
 - 完成batch: **batch-01〜batch-11、batch-13〜batch-35**
 - 未完成batch: **batch-12（9/10）**。未制作は `vivillon-fancy-pattern` のみで、現行index / detailに存在しないためデータ復帰または計画整理待ち
-- 機械判定上の次の未完成batch: **batch-12**。現行Current対象だけに限れば未完成batchなし
+- 機械判定上の次の未完成batch: **batch-12**。現行Current対象の次の未完成batchは **batch-36**。
 - 進捗は `data/pokemon-intro-production-plan.json`と記事IDの比較で判定し、手書きフラグは使わない。
 
 執筆再開前に [`pokemon-intro-authoring.md`](pokemon-intro-authoring.md)を読み、全体計画は [`pokemon-intro-production-plan.md`](pokemon-intro-production-plan.md)、機械判定には [`../data/pokemon-intro-production-plan.json`](../data/pokemon-intro-production-plan.json)を使ってください。
@@ -47,12 +46,12 @@
 ## Latest Champions data
 
 - API指定: **Current**
-- 現在の解決ラベル: **M7**
-- Champions source生成日時: **2026-10-31T10:58:06.984Z**
-- 収録daily data期間: **2026-10-07〜2026-10-31**
-- data version: **20261031105806984**
-- 現在の生成データ: Singles / Doubles各262 battle records、すばやさ・使用率indexは341フォーム
-- champout snapshot: commit `50e7233b78c3b81df29563f9695386c28e77fc95`
+- 現在の解決ラベル: **M9**
+- Champions source生成日時: **2026-12-03T14:20:31.067Z**
+- 収録daily data期間: **2026-12-02〜2026-12-03**
+- data version: **20261203142031067**
+- 現在の生成データ: Singles / Doubles各288 battle records、すばやさ・使用率indexは369フォーム
+- champout snapshot: commit `c58cd0e1c932dc9c8e89ddc14451a0a15051cec8`
 
 これらは `data/metadata.json`と `data/usage-ranking/metadata.json`の現在値です。新しい作業では固定値として信用せず、まず生成済みmetadataを確認してください。
 

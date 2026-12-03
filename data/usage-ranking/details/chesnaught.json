@@ -11,8 +11,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Chesnaught.png",
   "ranks": {
-    "Singles": 158,
-    "Doubles": 153
+    "Singles": 114,
+    "Doubles": 140
   },
   "usagePercentages": {
     "Singles": null,
@@ -109,137 +109,107 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 158,
+      "rank": 114,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "76.7%",
-          "percentageValue": 76.7,
+          "percentage": "98.5%",
+          "percentageValue": 98.5,
           "moveId": "776"
         },
         {
           "rank": 2,
-          "percentage": "64.4%",
-          "percentageValue": 64.4,
-          "moveId": "334"
-        },
-        {
-          "rank": 3,
-          "percentage": "60.3%",
-          "percentageValue": 60.3,
+          "percentage": "88.6%",
+          "percentageValue": 88.6,
           "moveId": "235"
         },
         {
-          "rank": 4,
-          "percentage": "33.2%",
-          "percentageValue": 33.2,
-          "moveId": "89"
-        },
-        {
-          "rank": 5,
-          "percentage": "32.3%",
-          "percentageValue": 32.3,
+          "rank": 3,
+          "percentage": "64.0%",
+          "percentageValue": 64,
           "moveId": "73"
         },
         {
-          "rank": 6,
-          "percentage": "23.4%",
-          "percentageValue": 23.4,
+          "rank": 4,
+          "percentage": "58.8%",
+          "percentageValue": 58.8,
+          "moveId": "334"
+        },
+        {
+          "rank": 5,
+          "percentage": "23.7%",
+          "percentageValue": 23.7,
           "moveId": "596"
         },
         {
+          "rank": 6,
+          "percentage": "22.0%",
+          "percentageValue": 22,
+          "moveId": "402"
+        },
+        {
           "rank": 7,
-          "percentage": "20.8%",
-          "percentageValue": 20.8,
-          "moveId": "452"
+          "percentage": "21.0%",
+          "percentageValue": 21,
+          "moveId": "89"
         },
         {
           "rank": 8,
-          "percentage": "16.4%",
-          "percentageValue": 16.4,
-          "moveId": "409"
+          "percentage": "18.7%",
+          "percentageValue": 18.7,
+          "moveId": "452"
         },
         {
           "rank": 9,
-          "percentage": "15.0%",
-          "percentageValue": 15,
+          "percentage": "4.0%",
+          "percentageValue": 4,
           "moveId": "282"
         },
         {
           "rank": 10,
-          "percentage": "7.9%",
-          "percentageValue": 7.9,
-          "moveId": "402"
+          "percentage": "0.4%",
+          "percentageValue": 0.4,
+          "moveId": "409"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "79.7%",
-          "percentageValue": 79.7,
+          "percentage": "75.9%",
+          "percentageValue": 75.9,
           "nameJa": "ブリガロナイト"
         },
         {
           "rank": 2,
-          "percentage": "7.5%",
-          "percentageValue": 7.5,
-          "nameJa": "たべのこし"
+          "percentage": "13.9%",
+          "percentageValue": 13.9,
+          "nameJa": "オボンのみ"
         },
         {
           "rank": 3,
-          "percentage": "6.6%",
-          "percentageValue": 6.6,
+          "percentage": "6.7%",
+          "percentageValue": 6.7,
           "nameJa": "ゴツゴツメット"
         },
         {
           "rank": 4,
-          "percentage": "2.2%",
-          "percentageValue": 2.2,
-          "nameJa": "オボンのみ"
+          "percentage": "2.9%",
+          "percentageValue": 2.9,
+          "nameJa": "きせきのタネ"
         },
         {
           "rank": 5,
-          "percentage": "0.8%",
-          "percentageValue": 0.8,
-          "nameJa": "きあいのタスキ"
-        },
-        {
-          "rank": 6,
           "percentage": "0.6%",
           "percentageValue": 0.6,
-          "nameJa": "いのちのたま"
-        },
-        {
-          "rank": 7,
-          "percentage": "0.6%",
-          "percentageValue": 0.6,
-          "nameJa": "おおきなねっこ"
-        },
-        {
-          "rank": 8,
-          "percentage": "0.5%",
-          "percentageValue": 0.5,
-          "nameJa": "ラムのみ"
-        },
-        {
-          "rank": 9,
-          "percentage": "0.3%",
-          "percentageValue": 0.3,
-          "nameJa": "こうかくレンズ"
-        },
-        {
-          "rank": 10,
-          "percentage": "0.2%",
-          "percentageValue": 0.2,
-          "nameJa": "せんせいのツメ"
+          "nameJa": "たべのこし"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "39.6%",
-          "percentageValue": 39.6,
+          "percentage": "32.8%",
+          "percentageValue": 32.8,
           "hp": 32,
           "attack": 0,
           "defense": 32,
@@ -250,80 +220,20 @@
         },
         {
           "rank": 2,
-          "percentage": "7.2%",
-          "percentageValue": 7.2,
+          "percentage": "13.5%",
+          "percentageValue": 13.5,
           "hp": 32,
-          "attack": 2,
-          "defense": 32,
+          "attack": 0,
+          "defense": 6,
           "specialAttack": 0,
           "specialDefense": 0,
-          "speed": 0,
-          "raw": "HP 32 / Atk 2 / Def 32 / SpA 0 / SpD 0 / Spe 0"
+          "speed": 28,
+          "raw": "HP 32 / Atk 0 / Def 6 / SpA 0 / SpD 0 / Spe 28"
         },
         {
           "rank": 3,
-          "percentage": "4.8%",
-          "percentageValue": 4.8,
-          "hp": 32,
-          "attack": 0,
-          "defense": 2,
-          "specialAttack": 0,
-          "specialDefense": 32,
-          "speed": 0,
-          "raw": "HP 32 / Atk 0 / Def 2 / SpA 0 / SpD 32 / Spe 0"
-        },
-        {
-          "rank": 4,
-          "percentage": "3.4%",
-          "percentageValue": 3.4,
-          "hp": 32,
-          "attack": 0,
-          "defense": 32,
-          "specialAttack": 0,
-          "specialDefense": 0,
-          "speed": 2,
-          "raw": "HP 32 / Atk 0 / Def 32 / SpA 0 / SpD 0 / Spe 2"
-        },
-        {
-          "rank": 5,
-          "percentage": "2.5%",
-          "percentageValue": 2.5,
-          "hp": 32,
-          "attack": 32,
-          "defense": 2,
-          "specialAttack": 0,
-          "specialDefense": 0,
-          "speed": 0,
-          "raw": "HP 32 / Atk 32 / Def 2 / SpA 0 / SpD 0 / Spe 0"
-        },
-        {
-          "rank": 6,
-          "percentage": "2.1%",
-          "percentageValue": 2.1,
-          "hp": 32,
-          "attack": 32,
-          "defense": 0,
-          "specialAttack": 0,
-          "specialDefense": 2,
-          "speed": 0,
-          "raw": "HP 32 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 0"
-        },
-        {
-          "rank": 7,
-          "percentage": "1.8%",
-          "percentageValue": 1.8,
-          "hp": 32,
-          "attack": 0,
-          "defense": 32,
-          "specialAttack": 0,
-          "specialDefense": 0,
-          "speed": 0,
-          "raw": "HP 32 / Atk 0 / Def 32 / SpA 0 / SpD 0 / Spe 0"
-        },
-        {
-          "rank": 8,
-          "percentage": "1.7%",
-          "percentageValue": 1.7,
+          "percentage": "6.4%",
+          "percentageValue": 6.4,
           "hp": 32,
           "attack": 0,
           "defense": 28,
@@ -333,124 +243,128 @@
           "raw": "HP 32 / Atk 0 / Def 28 / SpA 0 / SpD 6 / Spe 0"
         },
         {
-          "rank": 9,
-          "percentage": "1.5%",
-          "percentageValue": 1.5,
-          "hp": 2,
+          "rank": 4,
+          "percentage": "6.2%",
+          "percentageValue": 6.2,
+          "hp": 32,
+          "attack": 0,
+          "defense": 12,
+          "specialAttack": 0,
+          "specialDefense": 22,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 12 / SpA 0 / SpD 22 / Spe 0"
+        },
+        {
+          "rank": 5,
+          "percentage": "6.0%",
+          "percentageValue": 6,
+          "hp": 18,
           "attack": 0,
           "defense": 32,
           "specialAttack": 0,
-          "specialDefense": 32,
+          "specialDefense": 0,
+          "speed": 16,
+          "raw": "HP 18 / Atk 0 / Def 32 / SpA 0 / SpD 0 / Spe 16"
+        },
+        {
+          "rank": 6,
+          "percentage": "6.0%",
+          "percentageValue": 6,
+          "hp": 32,
+          "attack": 1,
+          "defense": 32,
+          "specialAttack": 0,
+          "specialDefense": 1,
           "speed": 0,
-          "raw": "HP 2 / Atk 0 / Def 32 / SpA 0 / SpD 32 / Spe 0"
+          "raw": "HP 32 / Atk 1 / Def 32 / SpA 0 / SpD 1 / Spe 0"
+        },
+        {
+          "rank": 7,
+          "percentage": "4.2%",
+          "percentageValue": 4.2,
+          "hp": 32,
+          "attack": 0,
+          "defense": 32,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 2,
+          "raw": "HP 32 / Atk 0 / Def 32 / SpA 0 / SpD 0 / Spe 2"
+        },
+        {
+          "rank": 8,
+          "percentage": "4.0%",
+          "percentageValue": 4,
+          "hp": 32,
+          "attack": 0,
+          "defense": 9,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 25,
+          "raw": "HP 32 / Atk 0 / Def 9 / SpA 0 / SpD 0 / Spe 25"
+        },
+        {
+          "rank": 9,
+          "percentage": "3.1%",
+          "percentageValue": 3.1,
+          "hp": 20,
+          "attack": 0,
+          "defense": 32,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 14,
+          "raw": "HP 20 / Atk 0 / Def 32 / SpA 0 / SpD 0 / Spe 14"
         },
         {
           "rank": 10,
-          "percentage": "1.4%",
-          "percentageValue": 1.4,
-          "hp": 0,
-          "attack": 32,
+          "percentage": "3.1%",
+          "percentageValue": 3.1,
+          "hp": 32,
+          "attack": 2,
           "defense": 32,
           "specialAttack": 0,
-          "specialDefense": 2,
+          "specialDefense": 0,
           "speed": 0,
-          "raw": "HP 0 / Atk 32 / Def 32 / SpA 0 / SpD 2 / Spe 0"
+          "raw": "HP 32 / Atk 2 / Def 32 / SpA 0 / SpD 0 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "69.7%",
-          "percentageValue": 69.7,
+          "percentage": "81.9%",
+          "percentageValue": 81.9,
           "nameJa": "わんぱく",
           "statUp": "ぼうぎょ",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "10.9%",
-          "percentageValue": 10.9,
-          "nameJa": "いじっぱり",
-          "statUp": "こうげき",
-          "statDown": "とくこう"
-        },
-        {
-          "rank": 3,
-          "percentage": "7.1%",
-          "percentageValue": 7.1,
-          "nameJa": "しんちょう",
-          "statUp": "とくぼう",
-          "statDown": "とくこう"
-        },
-        {
-          "rank": 4,
-          "percentage": "3.3%",
-          "percentageValue": 3.3,
-          "nameJa": "のんき",
-          "statUp": "ぼうぎょ",
-          "statDown": "すばやさ"
-        },
-        {
-          "rank": 5,
-          "percentage": "2.8%",
-          "percentageValue": 2.8,
-          "nameJa": "ゆうかん",
-          "statUp": "こうげき",
-          "statDown": "すばやさ"
-        },
-        {
-          "rank": 6,
-          "percentage": "2.1%",
-          "percentageValue": 2.1,
-          "nameJa": "ずぶとい",
-          "statUp": "ぼうぎょ",
-          "statDown": "こうげき"
-        },
-        {
-          "rank": 7,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
+          "percentage": "17.5%",
+          "percentageValue": 17.5,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
         },
         {
-          "rank": 8,
-          "percentage": "1.1%",
-          "percentageValue": 1.1,
-          "nameJa": "なまいき",
+          "rank": 3,
+          "percentage": "0.6%",
+          "percentageValue": 0.6,
+          "nameJa": "しんちょう",
           "statUp": "とくぼう",
-          "statDown": "すばやさ"
-        },
-        {
-          "rank": 9,
-          "percentage": "0.7%",
-          "percentageValue": 0.7,
-          "nameJa": "ひかえめ",
-          "statUp": "とくこう",
-          "statDown": "こうげき"
-        },
-        {
-          "rank": 10,
-          "percentage": "0.2%",
-          "percentageValue": 0.2,
-          "nameJa": "おだやか",
-          "statUp": "とくぼう",
-          "statDown": "こうげき"
+          "statDown": "とくこう"
         }
       ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": "92.9%",
-          "percentageValue": 92.9,
+          "percentage": "92.3%",
+          "percentageValue": 92.3,
           "nameJa": "ぼうだん",
           "descriptionJa": "弾の技が効かない。"
         },
         {
           "rank": 2,
-          "percentage": "7.1%",
-          "percentageValue": 7.1,
+          "percentage": "7.7%",
+          "percentageValue": 7.7,
           "nameJa": "しんりょく",
           "descriptionJa": "ＨＰが最大ＨＰの１／３以下になると くさタイプの技の威力が１．５倍になる。"
         }
@@ -460,16 +374,40 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "toxapex",
-          "displayNameJa": "ドヒドイデ",
+          "pokemonId": "heatran",
+          "displayNameJa": "ヒードラン",
           "types": [
-            "poison",
-            "water"
+            "fire",
+            "steel"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Toxapex.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
         },
         {
           "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "latios",
+          "displayNameJa": "ラティオス",
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
+        },
+        {
+          "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+        },
+        {
+          "rank": 4,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "garchomp",
@@ -479,30 +417,6 @@
             "ground"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
-        },
-        {
-          "rank": 3,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "corviknight",
-          "displayNameJa": "アーマーガア",
-          "types": [
-            "flying",
-            "steel"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Corviknight.png"
-        },
-        {
-          "rank": 4,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "dragonite",
-          "displayNameJa": "カイリュー",
-          "types": [
-            "dragon",
-            "flying"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragonite.png"
         },
         {
           "rank": 5,
@@ -520,38 +434,16 @@
           "rank": 6,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "snorlax",
-          "displayNameJa": "カビゴン",
+          "pokemonId": "gliscor",
+          "displayNameJa": "グライオン",
           "types": [
-            "normal"
+            "ground",
+            "flying"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Snorlax.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gliscor.png"
         },
         {
           "rank": 7,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "umbreon",
-          "displayNameJa": "ブラッキー",
-          "types": [
-            "dark"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Umbreon.png"
-        },
-        {
-          "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "skeledirge",
-          "displayNameJa": "ラウドボーン",
-          "types": [
-            "fire",
-            "ghost"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Skeledirge.png"
-        },
-        {
-          "rank": 9,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "tyranitar",
@@ -563,175 +455,126 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Tyranitar.png"
         },
         {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "metagross",
+          "displayNameJa": "メタグロス",
+          "types": [
+            "steel",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Metagross.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "latias",
+          "displayNameJa": "ラティアス",
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
+        },
+        {
           "rank": 10,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "galarian-slowbro",
-          "displayNameJa": "ガラルヤドラン",
+          "pokemonId": "dondozo",
+          "displayNameJa": "ヘイラッシャ",
           "types": [
-            "poison",
-            "psychic"
+            "water"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowbro.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dondozo.png"
         }
       ]
     },
     "Doubles": {
-      "rank": 153,
+      "rank": 140,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "80.6%",
-          "percentageValue": 80.6,
+          "percentage": "100.0%",
+          "percentageValue": 100,
           "moveId": "596"
         },
         {
           "rank": 2,
-          "percentage": "54.5%",
-          "percentageValue": 54.5,
-          "moveId": "409"
-        },
-        {
-          "rank": 3,
-          "percentage": "38.7%",
-          "percentageValue": 38.7,
+          "percentage": "79.2%",
+          "percentageValue": 79.2,
           "moveId": "776"
         },
         {
-          "rank": 4,
-          "percentage": "37.4%",
-          "percentageValue": 37.4,
-          "moveId": "803"
-        },
-        {
-          "rank": 5,
-          "percentage": "35.4%",
-          "percentageValue": 35.4,
-          "moveId": "187"
-        },
-        {
-          "rank": 6,
-          "percentage": "33.7%",
-          "percentageValue": 33.7,
+          "rank": 3,
+          "percentage": "70.8%",
+          "percentageValue": 70.8,
           "moveId": "452"
         },
         {
-          "rank": 7,
-          "percentage": "23.4%",
-          "percentageValue": 23.4,
+          "rank": 4,
+          "percentage": "55.6%",
+          "percentageValue": 55.6,
           "moveId": "469"
         },
         {
-          "rank": 8,
-          "percentage": "18.4%",
-          "percentageValue": 18.4,
-          "moveId": "334"
+          "rank": 5,
+          "percentage": "30.6%",
+          "percentageValue": 30.6,
+          "moveId": "339"
         },
         {
-          "rank": 9,
-          "percentage": "11.2%",
-          "percentageValue": 11.2,
+          "rank": 6,
+          "percentage": "19.4%",
+          "percentageValue": 19.4,
+          "moveId": "409"
+        },
+        {
+          "rank": 7,
+          "percentage": "19.4%",
+          "percentageValue": 19.4,
           "moveId": "73"
         },
         {
+          "rank": 8,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "moveId": "187"
+        },
+        {
+          "rank": 9,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "moveId": "803"
+        },
+        {
           "rank": 10,
-          "percentage": "9.1%",
-          "percentageValue": 9.1,
-          "moveId": "402"
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
+          "moveId": "370"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "80.2%",
-          "percentageValue": 80.2,
+          "percentage": "98.6%",
+          "percentageValue": 98.6,
           "nameJa": "ブリガロナイト"
         },
         {
           "rank": 2,
-          "percentage": "5.6%",
-          "percentageValue": 5.6,
-          "nameJa": "たべのこし"
-        },
-        {
-          "rank": 3,
-          "percentage": "4.8%",
-          "percentageValue": 4.8,
-          "nameJa": "オボンのみ"
-        },
-        {
-          "rank": 4,
-          "percentage": "2.5%",
-          "percentageValue": 2.5,
-          "nameJa": "ゴツゴツメット"
-        },
-        {
-          "rank": 5,
-          "percentage": "1.0%",
-          "percentageValue": 1,
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
           "nameJa": "いのちのたま"
-        },
-        {
-          "rank": 6,
-          "percentage": "0.9%",
-          "percentageValue": 0.9,
-          "nameJa": "エレキシード"
-        },
-        {
-          "rank": 7,
-          "percentage": "0.5%",
-          "percentageValue": 0.5,
-          "nameJa": "グラスシード"
-        },
-        {
-          "rank": 8,
-          "percentage": "0.5%",
-          "percentageValue": 0.5,
-          "nameJa": "サイコシード"
-        },
-        {
-          "rank": 9,
-          "percentage": "0.5%",
-          "percentageValue": 0.5,
-          "nameJa": "おおきなねっこ"
-        },
-        {
-          "rank": 10,
-          "percentage": "0.4%",
-          "percentageValue": 0.4,
-          "nameJa": "ウタンのみ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "9.0%",
-          "percentageValue": 9,
-          "hp": 32,
-          "attack": 32,
-          "defense": 0,
-          "specialAttack": 0,
-          "specialDefense": 2,
-          "speed": 0,
-          "raw": "HP 32 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 0"
-        },
-        {
-          "rank": 2,
-          "percentage": "7.4%",
-          "percentageValue": 7.4,
-          "hp": 32,
-          "attack": 0,
-          "defense": 2,
-          "specialAttack": 0,
-          "specialDefense": 32,
-          "speed": 0,
-          "raw": "HP 32 / Atk 0 / Def 2 / SpA 0 / SpD 32 / Spe 0"
-        },
-        {
-          "rank": 3,
-          "percentage": "6.6%",
-          "percentageValue": 6.6,
+          "percentage": "41.7%",
+          "percentageValue": 41.7,
           "hp": 32,
           "attack": 0,
           "defense": 32,
@@ -741,9 +584,9 @@
           "raw": "HP 32 / Atk 0 / Def 32 / SpA 0 / SpD 2 / Spe 0"
         },
         {
-          "rank": 4,
-          "percentage": "5.4%",
-          "percentageValue": 5.4,
+          "rank": 2,
+          "percentage": "37.5%",
+          "percentageValue": 37.5,
           "hp": 32,
           "attack": 0,
           "defense": 8,
@@ -753,21 +596,21 @@
           "raw": "HP 32 / Atk 0 / Def 8 / SpA 0 / SpD 26 / Spe 0"
         },
         {
-          "rank": 5,
-          "percentage": "5.0%",
-          "percentageValue": 5,
+          "rank": 3,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
           "hp": 32,
-          "attack": 32,
-          "defense": 2,
+          "attack": 23,
+          "defense": 0,
           "specialAttack": 0,
-          "specialDefense": 0,
+          "specialDefense": 11,
           "speed": 0,
-          "raw": "HP 32 / Atk 32 / Def 2 / SpA 0 / SpD 0 / Spe 0"
+          "raw": "HP 32 / Atk 23 / Def 0 / SpA 0 / SpD 11 / Spe 0"
         },
         {
-          "rank": 6,
-          "percentage": "4.8%",
-          "percentageValue": 4.8,
+          "rank": 4,
+          "percentage": "6.9%",
+          "percentageValue": 6.9,
           "hp": 32,
           "attack": 2,
           "defense": 0,
@@ -777,148 +620,84 @@
           "raw": "HP 32 / Atk 2 / Def 0 / SpA 0 / SpD 32 / Spe 0"
         },
         {
-          "rank": 7,
-          "percentage": "3.8%",
-          "percentageValue": 3.8,
-          "hp": 2,
-          "attack": 32,
-          "defense": 32,
+          "rank": 5,
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
+          "hp": 27,
+          "attack": 9,
+          "defense": 0,
           "specialAttack": 0,
-          "specialDefense": 0,
+          "specialDefense": 30,
           "speed": 0,
-          "raw": "HP 2 / Atk 32 / Def 32 / SpA 0 / SpD 0 / Spe 0"
+          "raw": "HP 27 / Atk 9 / Def 0 / SpA 0 / SpD 30 / Spe 0"
         },
         {
-          "rank": 8,
-          "percentage": "2.9%",
-          "percentageValue": 2.9,
-          "hp": 2,
+          "rank": 6,
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
+          "hp": 32,
           "attack": 32,
           "defense": 0,
           "specialAttack": 0,
-          "specialDefense": 32,
-          "speed": 0,
-          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 32 / Spe 0"
-        },
-        {
-          "rank": 9,
-          "percentage": "2.2%",
-          "percentageValue": 2.2,
-          "hp": 2,
-          "attack": 0,
-          "defense": 32,
-          "specialAttack": 0,
-          "specialDefense": 32,
-          "speed": 0,
-          "raw": "HP 2 / Atk 0 / Def 32 / SpA 0 / SpD 32 / Spe 0"
-        },
-        {
-          "rank": 10,
-          "percentage": "2.2%",
-          "percentageValue": 2.2,
-          "hp": 0,
-          "attack": 32,
-          "defense": 32,
-          "specialAttack": 0,
           "specialDefense": 2,
           "speed": 0,
-          "raw": "HP 0 / Atk 32 / Def 32 / SpA 0 / SpD 2 / Spe 0"
+          "raw": "HP 32 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "27.4%",
-          "percentageValue": 27.4,
-          "nameJa": "いじっぱり",
-          "statUp": "こうげき",
-          "statDown": "とくこう"
-        },
-        {
-          "rank": 2,
-          "percentage": "21.9%",
-          "percentageValue": 21.9,
-          "nameJa": "わんぱく",
-          "statUp": "ぼうぎょ",
-          "statDown": "とくこう"
-        },
-        {
-          "rank": 3,
-          "percentage": "14.6%",
-          "percentageValue": 14.6,
-          "nameJa": "しんちょう",
-          "statUp": "とくぼう",
-          "statDown": "とくこう"
-        },
-        {
-          "rank": 4,
-          "percentage": "13.7%",
-          "percentageValue": 13.7,
-          "nameJa": "ゆうかん",
-          "statUp": "こうげき",
-          "statDown": "すばやさ"
-        },
-        {
-          "rank": 5,
-          "percentage": "10.9%",
-          "percentageValue": 10.9,
+          "percentage": "68.1%",
+          "percentageValue": 68.1,
           "nameJa": "のんき",
           "statUp": "ぼうぎょ",
           "statDown": "すばやさ"
         },
         {
-          "rank": 6,
-          "percentage": "8.0%",
-          "percentageValue": 8,
-          "nameJa": "なまいき",
-          "statUp": "とくぼう",
-          "statDown": "すばやさ"
-        },
-        {
-          "rank": 7,
-          "percentage": "1.8%",
-          "percentageValue": 1.8,
-          "nameJa": "ようき",
-          "statUp": "すばやさ",
+          "rank": 2,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "nameJa": "いじっぱり",
+          "statUp": "こうげき",
           "statDown": "とくこう"
         },
         {
-          "rank": 8,
-          "percentage": "0.4%",
-          "percentageValue": 0.4,
-          "nameJa": "やんちゃ",
-          "statUp": "こうげき",
-          "statDown": "とくぼう"
-        },
-        {
-          "rank": 9,
-          "percentage": "0.3%",
-          "percentageValue": 0.3,
-          "nameJa": "ずぶとい",
+          "rank": 3,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "nameJa": "わんぱく",
           "statUp": "ぼうぎょ",
-          "statDown": "こうげき"
+          "statDown": "とくこう"
         },
         {
-          "rank": 10,
-          "percentage": "0.2%",
-          "percentageValue": 0.2,
-          "nameJa": "さみしがり",
+          "rank": 4,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "nameJa": "しんちょう",
+          "statUp": "とくぼう",
+          "statDown": "とくこう"
+        },
+        {
+          "rank": 5,
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
+          "nameJa": "ゆうかん",
           "statUp": "こうげき",
-          "statDown": "ぼうぎょ"
+          "statDown": "すばやさ"
         }
       ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": "91.4%",
-          "percentageValue": 91.4,
+          "percentage": "100.0%",
+          "percentageValue": 100,
           "nameJa": "ぼうだん",
           "descriptionJa": "弾の技が効かない。"
         },
         {
-          "rank": 2,
-          "percentage": "8.6%",
-          "percentageValue": 8.6,
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
           "nameJa": "しんりょく",
           "descriptionJa": "ＨＰが最大ＨＰの１／３以下になると くさタイプの技の威力が１．５倍になる。"
         }
@@ -928,12 +707,13 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "rillaboom",
-          "displayNameJa": "ゴリランダー",
+          "pokemonId": "incineroar",
+          "displayNameJa": "ガオガエン",
           "types": [
-            "grass"
+            "fire",
+            "dark"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rillaboom.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Incineroar.png"
         },
         {
           "rank": 2,
@@ -951,88 +731,63 @@
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "pelipper",
-          "displayNameJa": "ペリッパー",
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
           "types": [
             "water",
-            "flying"
+            "fairy"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Pelipper.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
         },
         {
           "rank": 4,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "farigiraf",
-          "displayNameJa": "リキキリン",
+          "pokemonId": "heatran",
+          "displayNameJa": "ヒードラン",
           "types": [
-            "normal",
-            "psychic"
+            "fire",
+            "steel"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Farigiraf.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
         },
         {
           "rank": 5,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "incineroar",
-          "displayNameJa": "ガオガエン",
+          "pokemonId": "galarian-slowking",
+          "displayNameJa": "ガラルヤドキング",
           "types": [
-            "fire",
-            "dark"
+            "poison",
+            "psychic"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Incineroar.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowking.png"
         },
         {
           "rank": 6,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "sneasler",
-          "displayNameJa": "オオニューラ",
+          "pokemonId": "mamoswine",
+          "displayNameJa": "マンムー",
           "types": [
-            "fighting",
-            "poison"
+            "ice",
+            "ground"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Sneasler.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Mamoswine.png"
         },
         {
           "rank": 7,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "armarouge",
-          "displayNameJa": "グレンアルマ",
+          "pokemonId": "zangoose",
+          "displayNameJa": "ザングース",
           "types": [
-            "fire",
-            "psychic"
+            "normal"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Armarouge.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Zangoose.png"
         },
         {
           "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "alolan-raichu",
-          "displayNameJa": "アローラライチュウ",
-          "types": [
-            "electric",
-            "psychic"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Alolan%20Raichu.png"
-        },
-        {
-          "rank": 9,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "archaludon",
-          "displayNameJa": "ブリジュラス",
-          "types": [
-            "steel",
-            "dragon"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Archaludon.png"
-        },
-        {
-          "rank": 10,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "kingambit",
@@ -1042,6 +797,30 @@
             "steel"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kingambit.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "latias",
+          "displayNameJa": "ラティアス",
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "dragalge",
+          "displayNameJa": "ドラミドロ",
+          "types": [
+            "poison",
+            "dragon"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragalge.png"
         }
       ]
     }

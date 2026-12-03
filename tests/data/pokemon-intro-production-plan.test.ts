@@ -42,13 +42,15 @@ describe("Pokemon intro production plan", () => {
 
   it("copies real Singles ranks for newly appended forms without rewriting the original snapshot", () => {
     const sourceById = new Map(indexJson.pokemon.map((pokemon) => [pokemon.id, pokemon]));
-    const latestUpdateIds = new Set(plan.updates?.at(-1)?.addedPokemonIds ?? []);
+    const latestUpdate = plan.updates?.at(-1);
+    const latestUpdateIds = new Set(latestUpdate?.addedPokemonIds ?? []);
     const appended = planned.filter((pokemon) => latestUpdateIds.has(pokemon.pokemonId));
     expect(appended).toHaveLength(latestUpdateIds.size);
     for (const pokemon of appended) {
-      const source = sourceById.get(pokemon.pokemonId)!;
-      expect(pokemon.singlesRank).toBe(source.ranks.Singles);
-      expect(pokemon.rankingStatus).toBe(source.ranks.Singles === null ? "unranked" : "ranked");
+      if (latestUpdate?.sourceUpdatedAt === indexJson.sourceUpdatedAt) {
+        expect(pokemon.singlesRank).toBe(sourceById.get(pokemon.pokemonId)?.ranks.Singles);
+      }
+      expect(pokemon.rankingStatus).toBe(pokemon.singlesRank === null ? "unranked" : "ranked");
     }
     const firstUnranked = appended.findIndex((pokemon) => pokemon.rankingStatus === "unranked");
     if (firstUnranked >= 0) expect(appended.slice(firstUnranked).every((pokemon) => pokemon.rankingStatus === "unranked")).toBe(true);

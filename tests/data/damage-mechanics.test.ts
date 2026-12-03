@@ -83,6 +83,21 @@ function calc(
 }
 
 describe("Champions damage chart regression", () => {
+  it.each([
+    ["りゅうのあぎと", "dragon", 150],
+    ["トランジスタ", "electric", 130],
+  ])("applies %s only to matching moves", (attackerAbility, type, power) => {
+    expect(calc("1", { attackerAbility }, { type }).effectivePower).toBe(power);
+    expect(calc("1", { attackerAbility }).effectivePower).toBe(100);
+  });
+
+  it("applies Toxic Boost to physical moves while poisoned", () => {
+    const poisoned = { attackerAbility: "どくぼうそう", attackerConditions: { status: "toxic" as const } };
+    expect(calc("1", poisoned).effectivePower).toBe(200);
+    expect(calc("1", poisoned, { damageClass: "special" }).effectivePower).toBe(100);
+    expect(calc("1", { attackerAbility: "どくぼうそう" }).effectivePower).toBe(100);
+  });
+
   it("Body Press uses own Defense and B investment", () => {
     const attacker = {
       ...mon,
@@ -984,7 +999,8 @@ describe("damage metadata coverage", () => {
     );
     expect(mechanics.sourceCommit).toBe(metadata.champoutCommit);
     const dataset = await getDamageChartDataset();
-    expect(dataset.pokemon).toHaveLength(341);
+    const ranking = JSON.parse(readFileSync("data/usage-ranking/index.json", "utf8")) as { pokemon: { id: string }[] };
+    expect(dataset.pokemon.map((p) => p.id).sort()).toEqual(ranking.pokemon.map((p) => p.id).sort());
     expect(dataset.pokemon.every((p) => p.weightKg! > 0)).toBe(true);
     expect(
       dataset.pokemon.find((p) => p.id === "paldean-tauros-aqua-breed")
