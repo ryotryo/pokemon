@@ -521,8 +521,11 @@ export function calculateAdvancedDamage(o: DamageOptions): DamageResult {
     )
       defense = mod(defense, 1.5);
     if (weather === "snow" && dt.includes("ice")) defense = mod(defense, 1.5);
-  } else if (weather === "sand" && dt.includes("rock"))
-    defense = mod(defense, 1.5);
+  } else {
+    if (weather === "sand" && dt.includes("rock")) defense = mod(defense, 1.5);
+    if (d.item === "assault-vest" && originalDa !== "ぶきよう")
+      defense = mod(defense, 1.5);
+  }
   const effective = getEffectiveMove(o.move, aa);
   let type = effective.type,
     power = effective.power;
@@ -983,6 +986,8 @@ export function calculateAdvancedDamage(o: DamageOptions): DamageResult {
       boostPower(4915 / 4096);
     if (a.item === "light-ball" && o.attacker.id === "pikachu")
       attack = mod(attack, 2);
+    if ((physical && a.item === "choice-band") || (!physical && a.item === "choice-specs"))
+      attack = mod(attack, 1.5);
     if (a.item === "life-orb") boostFinal(5324 / 4096);
     if (a.item === "expert-belt" && multiplier > 1) boostFinal(4915 / 4096);
     if (

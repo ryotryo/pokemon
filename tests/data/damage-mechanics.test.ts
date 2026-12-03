@@ -84,6 +84,30 @@ function calc(
 
 describe("Champions damage chart regression", () => {
   it.each([
+    ["choice-band", "physical", "attack"],
+    ["choice-specs", "special", "specialAttack"],
+  ] as const)("applies %s as a stat modifier to matching moves", (item, damageClass, stat) => {
+    const attacker = { ...mon, baseStats: { ...mon.baseStats, [stat]: 160 } };
+    const held = { attackerConditions: { item } };
+    const matching = { damageClass };
+    const other = { damageClass: damageClass === "physical" ? "special" : "physical" } as const;
+    expect(calc("1", held, matching)).toEqual(calc("1", { attacker }, matching));
+    expect(calc("1", held, other)).toEqual(calc("1", {}, other));
+    expect(calc("1", { ...held, attackerAbility: "ぶきよう" }, matching)).toEqual(calc("1", {}, matching));
+  });
+
+  it("applies Assault Vest only to damage calculated against Special Defense", () => {
+    const defender = { ...mon, baseStats: { ...mon.baseStats, specialDefense: 160 } };
+    const held = { defenderConditions: { item: "assault-vest" } };
+    const special = { damageClass: "special" } as const;
+    const range = ({ minDamage, maxDamage }: ReturnType<typeof calc>) => [minDamage, maxDamage];
+    expect(range(calc("1", held, special))).toEqual(range(calc("1", { defender }, special)));
+    expect(range(calc("1", held))).toEqual(range(calc("1")));
+    expect(range(calc("473", held, special))).toEqual(range(calc("473", {}, special)));
+    expect(range(calc("1", { ...held, defenderAbility: "ぶきよう" }, special))).toEqual(range(calc("1", {}, special)));
+  });
+
+  it.each([
     ["りゅうのあぎと", "dragon", 150],
     ["トランジスタ", "electric", 130],
   ])("applies %s only to matching moves", (attackerAbility, type, power) => {
