@@ -12,7 +12,7 @@
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Mr.%20Mime.png",
   "ranks": {
     "Singles": null,
-    "Doubles": 229
+    "Doubles": 238
   },
   "usagePercentages": {
     "Singles": null,
@@ -133,7 +133,7 @@
       "teammates": []
     },
     "Doubles": {
-      "rank": 229,
+      "rank": 238,
       "usagePercentage": null,
       "moves": [
         {
@@ -150,66 +150,78 @@
         },
         {
           "rank": 3,
-          "percentage": "71.4%",
-          "percentageValue": 71.4,
+          "percentage": "55.6%",
+          "percentageValue": 55.6,
           "moveId": "196"
         },
         {
           "rank": 4,
-          "percentage": "71.4%",
-          "percentageValue": 71.4,
+          "percentage": "55.6%",
+          "percentageValue": 55.6,
           "moveId": "502"
         },
         {
           "rank": 5,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
-          "moveId": "270"
+          "percentage": "33.3%",
+          "percentageValue": 33.3,
+          "moveId": "605"
         },
         {
           "rank": 6,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "22.2%",
+          "percentageValue": 22.2,
           "moveId": "285"
         },
         {
           "rank": 7,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
-          "moveId": "605"
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "moveId": "270"
         },
         {
           "rank": 8,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "moveId": "278"
+        },
+        {
+          "rank": 9,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
           "moveId": "797"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "71.4%",
-          "percentageValue": 71.4,
+          "percentage": "55.6%",
+          "percentageValue": 55.6,
           "nameJa": "きあいのタスキ"
         },
         {
           "rank": 2,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
-          "nameJa": "オボンのみ"
+          "percentage": "22.2%",
+          "percentageValue": 22.2,
+          "nameJa": "ひかりのこな"
         },
         {
           "rank": 3,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
-          "nameJa": "ひかりのこな"
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "nameJa": "オボンのみ"
+        },
+        {
+          "rank": 4,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "nameJa": "ものまねハーブ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "71.4%",
-          "percentageValue": 71.4,
+          "percentage": "55.6%",
+          "percentageValue": 55.6,
           "hp": 2,
           "attack": 0,
           "defense": 0,
@@ -220,8 +232,8 @@
         },
         {
           "rank": 2,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "22.2%",
+          "percentageValue": 22.2,
           "hp": 32,
           "attack": 0,
           "defense": 32,
@@ -232,8 +244,20 @@
         },
         {
           "rank": 3,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
+          "hp": 29,
+          "attack": 0,
+          "defense": 1,
+          "specialAttack": 10,
+          "specialDefense": 0,
+          "speed": 26,
+          "raw": "HP 29 / Atk 0 / Def 1 / SpA 10 / SpD 0 / Spe 26"
+        },
+        {
+          "rank": 4,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
           "hp": 32,
           "attack": 0,
           "defense": 32,
@@ -246,16 +270,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "85.7%",
-          "percentageValue": 85.7,
+          "percentage": "88.9%",
+          "percentageValue": 88.9,
           "nameJa": "おくびょう",
           "statUp": "すばやさ",
           "statDown": "こうげき"
         },
         {
           "rank": 2,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "11.1%",
+          "percentageValue": 11.1,
           "nameJa": "ずぶとい",
           "statUp": "ぼうぎょ",
           "statDown": "こうげき"
@@ -264,22 +288,22 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "71.4%",
-          "percentageValue": 71.4,
+          "percentage": "55.6%",
+          "percentageValue": 55.6,
           "nameJa": "テクニシャン",
           "descriptionJa": "威力が６０以下の技の威力が１．５倍になる。"
         },
         {
           "rank": 2,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "22.2%",
+          "percentageValue": 22.2,
           "nameJa": "フィルター",
           "descriptionJa": "効果バツグンの技で 受けるダメージを３／４にする。"
         },
         {
           "rank": 3,
-          "percentage": "14.3%",
-          "percentageValue": 14.3,
+          "percentage": "22.2%",
+          "percentageValue": 22.2,
           "nameJa": "ぼうおん",
           "descriptionJa": "音の技が効かない。"
         }
@@ -287,6 +311,18 @@
       "teammates": [
         {
           "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "volcarona",
+          "displayNameJa": "ウルガモス",
+          "types": [
+            "bug",
+            "fire"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Volcarona.png"
+        },
+        {
+          "rank": 2,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "gardevoir",
@@ -298,7 +334,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gardevoir.png"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "staraptor",
@@ -308,18 +344,6 @@
             "flying"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Staraptor.png"
-        },
-        {
-          "rank": 3,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "volcarona",
-          "displayNameJa": "ウルガモス",
-          "types": [
-            "bug",
-            "fire"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Volcarona.png"
         },
         {
           "rank": 4,
@@ -361,6 +385,41 @@
           "rank": 7,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "regigigas",
+          "displayNameJa": "レジギガス",
+          "types": [
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regigigas.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "grafaiai",
+          "displayNameJa": "タギングル",
+          "types": [
+            "poison",
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Grafaiai.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "gholdengo",
+          "displayNameJa": "サーフゴー",
+          "types": [
+            "steel",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gholdengo.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "charizard",
           "displayNameJa": "リザードン",
           "types": [
@@ -368,41 +427,6 @@
             "flying"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Charizard.png"
-        },
-        {
-          "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "latias",
-          "displayNameJa": "ラティアス",
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
-        },
-        {
-          "rank": 9,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "gliscor",
-          "displayNameJa": "グライオン",
-          "types": [
-            "ground",
-            "flying"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gliscor.png"
-        },
-        {
-          "rank": 10,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "regigigas",
-          "displayNameJa": "レジギガス",
-          "types": [
-            "normal"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regigigas.png"
         }
       ]
     }

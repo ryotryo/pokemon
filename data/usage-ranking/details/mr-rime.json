@@ -11,8 +11,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Mr.%20Rime.png",
   "ranks": {
-    "Singles": 248,
-    "Doubles": null
+    "Singles": 250,
+    "Doubles": 256
   },
   "usagePercentages": {
     "Singles": null,
@@ -116,83 +116,107 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 248,
+      "rank": 250,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "90.9%",
+          "percentageValue": 90.9,
           "moveId": "94"
         },
         {
           "rank": 2,
-          "percentage": "78.9%",
-          "percentageValue": 78.9,
-          "moveId": "411"
-        },
-        {
-          "rank": 3,
-          "percentage": "78.9%",
-          "percentageValue": 78.9,
+          "percentage": "77.3%",
+          "percentageValue": 77.3,
           "moveId": "573"
         },
         {
+          "rank": 3,
+          "percentage": "68.2%",
+          "percentageValue": 68.2,
+          "moveId": "411"
+        },
+        {
           "rank": 4,
-          "percentage": "57.9%",
-          "percentageValue": 57.9,
+          "percentage": "54.5%",
+          "percentageValue": 54.5,
           "moveId": "227"
         },
         {
           "rank": 5,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
-          "moveId": "196"
-        },
-        {
-          "rank": 6,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
+          "percentage": "27.3%",
+          "percentageValue": 27.3,
           "moveId": "329"
         },
         {
+          "rank": 6,
+          "percentage": "18.2%",
+          "percentageValue": 18.2,
+          "moveId": "196"
+        },
+        {
           "rank": 7,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
+          "percentage": "18.2%",
+          "percentageValue": 18.2,
           "moveId": "420"
         },
         {
           "rank": 8,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
+          "percentage": "18.2%",
+          "percentageValue": 18.2,
           "moveId": "95"
+        },
+        {
+          "rank": 9,
+          "percentage": "4.5%",
+          "percentageValue": 4.5,
+          "moveId": "243"
+        },
+        {
+          "rank": 10,
+          "percentage": "4.5%",
+          "percentageValue": 4.5,
+          "moveId": "285"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "63.2%",
-          "percentageValue": 63.2,
+          "percentage": "54.5%",
+          "percentageValue": 54.5,
           "nameJa": "オボンのみ"
         },
         {
           "rank": 2,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
+          "percentage": "22.7%",
+          "percentageValue": 22.7,
           "nameJa": "きあいのタスキ"
         },
         {
           "rank": 3,
-          "percentage": "15.8%",
-          "percentageValue": 15.8,
+          "percentage": "13.6%",
+          "percentageValue": 13.6,
           "nameJa": "とつげきチョッキ"
+        },
+        {
+          "rank": 4,
+          "percentage": "4.5%",
+          "percentageValue": 4.5,
+          "nameJa": "せんせいのツメ"
+        },
+        {
+          "rank": 5,
+          "percentage": "4.5%",
+          "percentageValue": 4.5,
+          "nameJa": "こだわりスカーフ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "78.9%",
-          "percentageValue": 78.9,
+          "percentage": "72.7%",
+          "percentageValue": 72.7,
           "hp": 32,
           "attack": 0,
           "defense": 2,
@@ -203,8 +227,8 @@
         },
         {
           "rank": 2,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
+          "percentage": "18.2%",
+          "percentageValue": 18.2,
           "hp": 0,
           "attack": 0,
           "defense": 2,
@@ -212,21 +236,45 @@
           "specialDefense": 0,
           "speed": 32,
           "raw": "HP 0 / Atk 0 / Def 2 / SpA 32 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 3,
+          "percentage": "4.5%",
+          "percentageValue": 4.5,
+          "hp": 30,
+          "attack": 0,
+          "defense": 4,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 30 / Atk 0 / Def 4 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 4,
+          "percentage": "4.5%",
+          "percentageValue": 4.5,
+          "hp": 32,
+          "attack": 0,
+          "defense": 0,
+          "specialAttack": 32,
+          "specialDefense": 2,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 0 / SpA 32 / SpD 2 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "78.9%",
-          "percentageValue": 78.9,
+          "percentage": "77.3%",
+          "percentageValue": 77.3,
           "nameJa": "ひかえめ",
           "statUp": "とくこう",
           "statDown": "こうげき"
         },
         {
           "rank": 2,
-          "percentage": "21.1%",
-          "percentageValue": 21.1,
+          "percentage": "22.7%",
+          "percentageValue": 22.7,
           "nameJa": "おくびょう",
           "statUp": "すばやさ",
           "statDown": "こうげき"
@@ -318,29 +366,6 @@
           "rank": 6,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "snorlax",
-          "displayNameJa": "カビゴン",
-          "types": [
-            "normal"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Snorlax.png"
-        },
-        {
-          "rank": 7,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "galarian-slowking",
-          "displayNameJa": "ガラルヤドキング",
-          "types": [
-            "poison",
-            "psychic"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowking.png"
-        },
-        {
-          "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "dondozo",
           "displayNameJa": "ヘイラッシャ",
           "types": [
@@ -349,7 +374,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dondozo.png"
         },
         {
-          "rank": 9,
+          "rank": 7,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "kingambit",
@@ -359,6 +384,29 @@
             "steel"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kingambit.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "snorlax",
+          "displayNameJa": "カビゴン",
+          "types": [
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Snorlax.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "galarian-slowking",
+          "displayNameJa": "ガラルヤドキング",
+          "types": [
+            "poison",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowking.png"
         },
         {
           "rank": 10,
@@ -375,13 +423,74 @@
       ]
     },
     "Doubles": {
-      "rank": null,
+      "rank": 256,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "252"
+        },
+        {
+          "rank": 2,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "433"
+        },
+        {
+          "rank": 3,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "573"
+        },
+        {
+          "rank": 4,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "59"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "きあいのタスキ"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "hp": 32,
+          "attack": 0,
+          "defense": 17,
+          "specialAttack": 17,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 17 / SpA 17 / SpD 0 / Spe 0"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "ひかえめ",
+          "statUp": "とくこう",
+          "statDown": "こうげき"
+        }
+      ],
       "abilities": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "アイスボディ",
+          "descriptionJa": "ゆき状態の時 ターン終わりに 最大ＨＰの１／１６回復する。"
+        },
         {
           "rank": 1,
           "percentage": null,
@@ -395,16 +504,69 @@
           "percentageValue": null,
           "nameJa": "バリアフリー",
           "descriptionJa": "登場した時に ひかりのかべ リフレクター オーロラベール状態を解除する。"
+        }
+      ],
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "alolan-ninetales",
+          "displayNameJa": "アローラキュウコン",
+          "types": [
+            "ice",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Alolan%20Ninetales.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "regice",
+          "displayNameJa": "レジアイス",
+          "types": [
+            "ice"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regice.png"
         },
         {
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "nameJa": "アイスボディ",
-          "descriptionJa": "ゆき状態の時 ターン終わりに 最大ＨＰの１／１６回復する。"
+          "pokemonId": "abomasnow",
+          "displayNameJa": "ユキノオー",
+          "types": [
+            "grass",
+            "ice"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Abomasnow.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "froslass",
+          "displayNameJa": "ユキメノコ",
+          "types": [
+            "ice",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Froslass.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "annihilape",
+          "displayNameJa": "コノヨザル",
+          "types": [
+            "fighting",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Annihilape.png"
         }
-      ],
-      "teammates": []
+      ]
     }
   }
 }

@@ -10,7 +10,7 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Castform.png",
   "ranks": {
-    "Singles": null,
+    "Singles": 269,
     "Doubles": null
   },
   "usagePercentages": {
@@ -59,22 +59,231 @@
   ],
   "formats": {
     "Singles": {
-      "rank": null,
+      "rank": 269,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "126"
+        },
+        {
+          "rank": 2,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "311"
+        },
+        {
+          "rank": 3,
+          "percentage": "66.7%",
+          "percentageValue": 66.7,
+          "moveId": "247"
+        },
+        {
+          "rank": 4,
+          "percentage": "66.7%",
+          "percentageValue": 66.7,
+          "moveId": "58"
+        },
+        {
+          "rank": 5,
+          "percentage": "33.3%",
+          "percentageValue": 33.3,
+          "moveId": "240"
+        },
+        {
+          "rank": 6,
+          "percentage": "33.3%",
+          "percentageValue": 33.3,
+          "moveId": "85"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "66.7%",
+          "percentageValue": 66.7,
+          "nameJa": "ボスゴドラナイト"
+        },
+        {
+          "rank": 2,
+          "percentage": "33.3%",
+          "percentageValue": 33.3,
+          "nameJa": "たつじんのおび"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "66.7%",
+          "percentageValue": 66.7,
+          "hp": 0,
+          "attack": 0,
+          "defense": 2,
+          "specialAttack": 32,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 0 / Atk 0 / Def 2 / SpA 32 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 2,
+          "percentage": "33.3%",
+          "percentageValue": 33.3,
+          "hp": 30,
+          "attack": 0,
+          "defense": 4,
+          "specialAttack": 32,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 30 / Atk 0 / Def 4 / SpA 32 / SpD 0 / Spe 0"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "66.7%",
+          "percentageValue": 66.7,
+          "nameJa": "ひかえめ",
+          "statUp": "とくこう",
+          "statDown": "こうげき"
+        },
+        {
+          "rank": 2,
+          "percentage": "33.3%",
+          "percentageValue": 33.3,
+          "nameJa": "れいせい",
+          "statUp": "とくこう",
+          "statDown": "すばやさ"
+        }
+      ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": null,
-          "percentageValue": null,
+          "percentage": "100.0%",
+          "percentageValue": 100,
           "nameJa": "てんきや",
           "descriptionJa": "天気の影響を受けて みずタイプ ほのおタイプ こおりタイプのどれかに変わる。"
         }
       ],
-      "teammates": []
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "excadrill",
+          "displayNameJa": "ドリュウズ",
+          "types": [
+            "ground",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Excadrill.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "vanilluxe",
+          "displayNameJa": "バイバニラ",
+          "types": [
+            "ice"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Vanilluxe.png"
+        },
+        {
+          "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "basculegion-female",
+          "displayNameJa": "イダイトウ（メスのすがた）",
+          "types": [
+            "water",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Basculegion%20Female.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "kingambit",
+          "displayNameJa": "ドドゲザン",
+          "types": [
+            "dark",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kingambit.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "snorlax",
+          "displayNameJa": "カビゴン",
+          "types": [
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Snorlax.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "galarian-slowking",
+          "displayNameJa": "ガラルヤドキング",
+          "types": [
+            "poison",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowking.png"
+        },
+        {
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "steelix",
+          "displayNameJa": "ハガネール",
+          "types": [
+            "steel",
+            "ground"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Steelix.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "conkeldurr",
+          "displayNameJa": "ローブシン",
+          "types": [
+            "fighting"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Conkeldurr.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "beartic",
+          "displayNameJa": "ツンベアー",
+          "types": [
+            "ice"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Beartic.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "mr-rime",
+          "displayNameJa": "バリコオル",
+          "types": [
+            "ice",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Mr.%20Rime.png"
+        }
+      ]
     },
     "Doubles": {
       "rank": null,

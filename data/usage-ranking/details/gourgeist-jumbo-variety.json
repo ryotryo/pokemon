@@ -11,8 +11,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gourgeist%20Jumbo%20Variety.png",
   "ranks": {
-    "Singles": 233,
-    "Doubles": 191
+    "Singles": 246,
+    "Doubles": 203
   },
   "usagePercentages": {
     "Singles": null,
@@ -83,7 +83,7 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 233,
+      "rank": 246,
       "usagePercentage": null,
       "moves": [
         {
@@ -402,7 +402,7 @@
       ]
     },
     "Doubles": {
-      "rank": 191,
+      "rank": 203,
       "usagePercentage": null,
       "moves": [
         {
@@ -419,72 +419,78 @@
         },
         {
           "rank": 3,
-          "percentage": "58.3%",
-          "percentageValue": 58.3,
-          "moveId": "174"
-        },
-        {
-          "rank": 4,
-          "percentage": "58.3%",
-          "percentageValue": 58.3,
-          "moveId": "433"
-        },
-        {
-          "rank": 5,
-          "percentage": "33.3%",
-          "percentageValue": 33.3,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "moveId": "492"
         },
         {
-          "rank": 6,
-          "percentage": "25.0%",
-          "percentageValue": 25,
+          "rank": 4,
+          "percentage": "43.8%",
+          "percentageValue": 43.8,
+          "moveId": "174"
+        },
+        {
+          "rank": 5,
+          "percentage": "43.8%",
+          "percentageValue": 43.8,
           "moveId": "220"
         },
         {
+          "rank": 6,
+          "percentage": "43.8%",
+          "percentageValue": 43.8,
+          "moveId": "433"
+        },
+        {
           "rank": 7,
-          "percentage": "8.3%",
-          "percentageValue": 8.3,
+          "percentage": "6.3%",
+          "percentageValue": 6.3,
           "moveId": "399"
         },
         {
           "rank": 8,
-          "percentage": "8.3%",
-          "percentageValue": 8.3,
+          "percentage": "6.3%",
+          "percentageValue": 6.3,
           "moveId": "438"
         },
         {
           "rank": 9,
-          "percentage": "8.3%",
-          "percentageValue": 8.3,
+          "percentage": "6.3%",
+          "percentageValue": 6.3,
           "moveId": "502"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "62.5%",
-          "percentageValue": 62.5,
-          "nameJa": "いのちのたま"
-        },
-        {
-          "rank": 2,
-          "percentage": "33.3%",
-          "percentageValue": 33.3,
+          "percentage": "46.9%",
+          "percentageValue": 46.9,
           "nameJa": "こだわりハチマキ"
         },
         {
+          "rank": 2,
+          "percentage": "46.9%",
+          "percentageValue": 46.9,
+          "nameJa": "いのちのたま"
+        },
+        {
           "rank": 3,
-          "percentage": "4.2%",
-          "percentageValue": 4.2,
+          "percentage": "3.1%",
+          "percentageValue": 3.1,
           "nameJa": "ノーマルジュエル"
+        },
+        {
+          "rank": 4,
+          "percentage": "3.1%",
+          "percentageValue": 3.1,
+          "nameJa": "とつげきチョッキ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "66.7%",
-          "percentageValue": 66.7,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "hp": 32,
           "attack": 32,
           "defense": 0,
@@ -495,8 +501,8 @@
         },
         {
           "rank": 2,
-          "percentage": "25.0%",
-          "percentageValue": 25,
+          "percentage": "40.6%",
+          "percentageValue": 40.6,
           "hp": 2,
           "attack": 32,
           "defense": 0,
@@ -507,8 +513,8 @@
         },
         {
           "rank": 3,
-          "percentage": "8.3%",
-          "percentageValue": 8.3,
+          "percentage": "6.3%",
+          "percentageValue": 6.3,
           "hp": 0,
           "attack": 32,
           "defense": 0,
@@ -516,23 +522,43 @@
           "specialDefense": 0,
           "speed": 32,
           "raw": "HP 0 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 4,
+          "percentage": "3.1%",
+          "percentageValue": 3.1,
+          "hp": 31,
+          "attack": 30,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 5,
+          "speed": 0,
+          "raw": "HP 31 / Atk 30 / Def 0 / SpA 0 / SpD 5 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "83.3%",
-          "percentageValue": 83.3,
+          "percentage": "84.4%",
+          "percentageValue": 84.4,
           "nameJa": "ゆうかん",
           "statUp": "こうげき",
           "statDown": "すばやさ"
         },
         {
           "rank": 2,
-          "percentage": "16.7%",
-          "percentageValue": 16.7,
+          "percentage": "12.5%",
+          "percentageValue": 12.5,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
+          "statDown": "とくこう"
+        },
+        {
+          "rank": 3,
+          "percentage": "3.1%",
+          "percentageValue": 3.1,
+          "nameJa": "わんぱく",
+          "statUp": "ぼうぎょ",
           "statDown": "とくこう"
         }
       ],
@@ -564,6 +590,29 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "dondozo",
+          "displayNameJa": "ヘイラッシャ",
+          "types": [
+            "water"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dondozo.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "tatsugiri",
+          "displayNameJa": "シャリタツ",
+          "types": [
+            "dragon",
+            "water"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Tatsugiri.png"
+        },
+        {
+          "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "sableye",
           "displayNameJa": "ヤミラミ",
           "types": [
@@ -573,7 +622,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Sableye.png"
         },
         {
-          "rank": 2,
+          "rank": 4,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "chandelure",
@@ -585,7 +634,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Chandelure.png"
         },
         {
-          "rank": 3,
+          "rank": 5,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "golurk",
@@ -597,7 +646,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golurk.png"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "basculegion-female",
@@ -609,39 +658,16 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Basculegion%20Female.png"
         },
         {
-          "rank": 5,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "froslass",
-          "displayNameJa": "ユキメノコ",
-          "types": [
-            "ice",
-            "ghost"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Froslass.png"
-        },
-        {
-          "rank": 6,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "dondozo",
-          "displayNameJa": "ヘイラッシャ",
-          "types": [
-            "water"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dondozo.png"
-        },
-        {
           "rank": 7,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "tatsugiri",
-          "displayNameJa": "シャリタツ",
+          "pokemonId": "glimmora",
+          "displayNameJa": "キラフロル",
           "types": [
-            "dragon",
-            "water"
+            "rock",
+            "poison"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Tatsugiri.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Glimmora.png"
         },
         {
           "rank": 8,
@@ -658,25 +684,24 @@
           "rank": 9,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "glimmora",
-          "displayNameJa": "キラフロル",
+          "pokemonId": "froslass",
+          "displayNameJa": "ユキメノコ",
           "types": [
-            "rock",
-            "poison"
+            "ice",
+            "ghost"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Glimmora.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Froslass.png"
         },
         {
           "rank": 10,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "flamigo",
-          "displayNameJa": "カラミンゴ",
+          "pokemonId": "lopunny",
+          "displayNameJa": "ミミロップ",
           "types": [
-            "flying",
-            "fighting"
+            "normal"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Flamigo.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Lopunny.png"
         }
       ]
     }

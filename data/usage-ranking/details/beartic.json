@@ -10,7 +10,7 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Beartic.png",
   "ranks": {
-    "Singles": 267,
+    "Singles": 270,
     "Doubles": null
   },
   "usagePercentages": {
@@ -99,7 +99,7 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 267,
+      "rank": 270,
       "usagePercentage": null,
       "moves": [
         {
@@ -118,28 +118,40 @@
           "rank": 3,
           "percentage": "100.0%",
           "percentageValue": 100,
-          "moveId": "556"
+          "moveId": "89"
         },
         {
           "rank": 4,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "89"
+          "percentage": "50.0%",
+          "percentageValue": 50,
+          "moveId": "329"
+        },
+        {
+          "rank": 5,
+          "percentage": "50.0%",
+          "percentageValue": 50,
+          "moveId": "556"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "50.0%",
+          "percentageValue": 50,
+          "nameJa": "ひかりのこな"
+        },
+        {
+          "rank": 2,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "nameJa": "いのちのたま"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "hp": 2,
           "attack": 32,
           "defense": 0,
@@ -147,30 +159,50 @@
           "specialDefense": 0,
           "speed": 32,
           "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 2,
+          "percentage": "50.0%",
+          "percentageValue": 50,
+          "hp": 31,
+          "attack": 32,
+          "defense": 3,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 31 / Atk 32 / Def 3 / SpA 0 / SpD 0 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
+        },
+        {
+          "rank": 2,
+          "percentage": "50.0%",
+          "percentageValue": 50,
+          "nameJa": "ゆうかん",
+          "statUp": "こうげき",
+          "statDown": "すばやさ"
         }
       ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "nameJa": "ゆきかき",
           "descriptionJa": "ゆき状態の時 素早さが２倍になる。"
         },
         {
-          "rank": 1,
-          "percentage": null,
-          "percentageValue": null,
+          "rank": 2,
+          "percentage": "50.0%",
+          "percentageValue": 50,
           "nameJa": "ゆきがくれ",
           "descriptionJa": "ゆき状態の時 回避率が１．２５倍になる。"
         },
@@ -211,6 +243,30 @@
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "galarian-slowking",
+          "displayNameJa": "ガラルヤドキング",
+          "types": [
+            "poison",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowking.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "steelix",
+          "displayNameJa": "ハガネール",
+          "types": [
+            "steel",
+            "ground"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Steelix.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "zangoose",
           "displayNameJa": "ザングース",
           "types": [
@@ -219,7 +275,18 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Zangoose.png"
         },
         {
-          "rank": 4,
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "castform",
+          "displayNameJa": "ポワルン",
+          "types": [
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Castform.png"
+        },
+        {
+          "rank": 7,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "rotom-wash",
@@ -231,7 +298,18 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rotom%20Wash.png"
         },
         {
-          "rank": 5,
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "conkeldurr",
+          "displayNameJa": "ローブシン",
+          "types": [
+            "fighting"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Conkeldurr.png"
+        },
+        {
+          "rank": 9,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "golisopod",
@@ -241,6 +319,17 @@
             "water"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golisopod.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "pincurchin",
+          "displayNameJa": "バチンウニ",
+          "types": [
+            "electric"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Pincurchin.png"
         }
       ]
     },

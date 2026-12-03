@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Mega%20Falinks.png",
   "ranks": {
-    "Singles": 235,
-    "Doubles": 227
+    "Singles": 244,
+    "Doubles": 190
   },
   "usagePercentages": {
     "Singles": null,
@@ -72,7 +72,7 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 235,
+      "rank": 244,
       "usagePercentage": null,
       "moves": [
         {
@@ -111,8 +111,8 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "90.3%",
+          "percentageValue": 90.3,
           "hp": 2,
           "attack": 32,
           "defense": 0,
@@ -120,15 +120,35 @@
           "specialDefense": 0,
           "speed": 32,
           "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 2,
+          "percentage": "9.7%",
+          "percentageValue": 9.7,
+          "hp": 1,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 1,
+          "speed": 32,
+          "raw": "HP 1 / Atk 32 / Def 0 / SpA 0 / SpD 1 / Spe 32"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "90.3%",
+          "percentageValue": 90.3,
           "nameJa": "ようき",
           "statUp": "すばやさ",
+          "statDown": "とくこう"
+        },
+        {
+          "rank": 2,
+          "percentage": "9.7%",
+          "percentageValue": 9.7,
+          "nameJa": "いじっぱり",
+          "statUp": "こうげき",
           "statDown": "とくこう"
         }
       ],
@@ -181,51 +201,16 @@
           "rank": 4,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "charizard",
-          "displayNameJa": "リザードン",
+          "pokemonId": "dragapult",
+          "displayNameJa": "ドラパルト",
           "types": [
-            "fire",
-            "flying"
+            "dragon",
+            "ghost"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Charizard.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragapult.png"
         },
         {
           "rank": 5,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "altaria",
-          "displayNameJa": "チルタリス",
-          "types": [
-            "dragon",
-            "flying"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Altaria.png"
-        },
-        {
-          "rank": 6,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "regice",
-          "displayNameJa": "レジアイス",
-          "types": [
-            "ice"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regice.png"
-        },
-        {
-          "rank": 7,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "golurk",
-          "displayNameJa": "ゴルーグ",
-          "types": [
-            "ground",
-            "ghost"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golurk.png"
-        },
-        {
-          "rank": 8,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "greninja-bond",
@@ -237,16 +222,51 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Greninja%20Battle%20Bond.png"
         },
         {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "charizard",
+          "displayNameJa": "リザードン",
+          "types": [
+            "fire",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Charizard.png"
+        },
+        {
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "altaria",
+          "displayNameJa": "チルタリス",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Altaria.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "regice",
+          "displayNameJa": "レジアイス",
+          "types": [
+            "ice"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regice.png"
+        },
+        {
           "rank": 9,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "dragapult",
-          "displayNameJa": "ドラパルト",
+          "pokemonId": "golurk",
+          "displayNameJa": "ゴルーグ",
           "types": [
-            "dragon",
+            "ground",
             "ghost"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragapult.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golurk.png"
         },
         {
           "rank": 10,
@@ -263,7 +283,7 @@
       ]
     },
     "Doubles": {
-      "rank": 227,
+      "rank": 190,
       "usagePercentage": null,
       "moves": [
         {
@@ -280,26 +300,32 @@
         },
         {
           "rank": 3,
-          "percentage": "75.0%",
-          "percentageValue": 75,
+          "percentage": "70.0%",
+          "percentageValue": 70,
           "moveId": "282"
         },
         {
           "rank": 4,
-          "percentage": "75.0%",
-          "percentageValue": 75,
+          "percentage": "70.0%",
+          "percentageValue": 70,
           "moveId": "918"
         },
         {
           "rank": 5,
-          "percentage": "25.0%",
-          "percentageValue": 25,
+          "percentage": "30.0%",
+          "percentageValue": 30,
           "moveId": "157"
         },
         {
           "rank": 6,
           "percentage": "25.0%",
           "percentageValue": 25,
+          "moveId": "182"
+        },
+        {
+          "rank": 7,
+          "percentage": "5.0%",
+          "percentageValue": 5,
           "moveId": "442"
         }
       ],
@@ -314,8 +340,8 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "75.0%",
-          "percentageValue": 75,
+          "percentage": "70.0%",
+          "percentageValue": 70,
           "hp": 2,
           "attack": 32,
           "defense": 0,
@@ -328,6 +354,18 @@
           "rank": 2,
           "percentage": "25.0%",
           "percentageValue": 25,
+          "hp": 19,
+          "attack": 15,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 19 / Atk 15 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 3,
+          "percentage": "5.0%",
+          "percentageValue": 5,
           "hp": 17,
           "attack": 32,
           "defense": 0,
@@ -340,16 +378,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "75.0%",
-          "percentageValue": 75,
+          "percentage": "95.0%",
+          "percentageValue": 95,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "25.0%",
-          "percentageValue": 25,
+          "percentage": "5.0%",
+          "percentageValue": 5,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
@@ -369,13 +407,13 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "swampert",
-          "displayNameJa": "ラグラージ",
+          "pokemonId": "grimmsnarl",
+          "displayNameJa": "オーロンゲ",
           "types": [
-            "water",
-            "ground"
+            "dark",
+            "fairy"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Swampert.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Grimmsnarl.png"
         },
         {
           "rank": 2,
@@ -439,49 +477,49 @@
           "rank": 7,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "grimmsnarl",
-          "displayNameJa": "オーロンゲ",
+          "pokemonId": "kingambit",
+          "displayNameJa": "ドドゲザン",
           "types": [
             "dark",
-            "fairy"
+            "steel"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Grimmsnarl.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kingambit.png"
         },
         {
           "rank": 8,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "sneasler",
-          "displayNameJa": "オオニューラ",
+          "pokemonId": "latios",
+          "displayNameJa": "ラティオス",
           "types": [
-            "fighting",
-            "poison"
+            "dragon",
+            "psychic"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Sneasler.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
         },
         {
           "rank": 9,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "gholdengo",
-          "displayNameJa": "サーフゴー",
+          "pokemonId": "klefki",
+          "displayNameJa": "クレッフィ",
           "types": [
             "steel",
-            "ghost"
+            "fairy"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gholdengo.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Klefki.png"
         },
         {
           "rank": 10,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "sinistcha",
-          "displayNameJa": "ヤバソチャ",
+          "pokemonId": "swampert",
+          "displayNameJa": "ラグラージ",
           "types": [
-            "grass",
-            "ghost"
+            "water",
+            "ground"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Sinistcha.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Swampert.png"
         }
       ]
     }

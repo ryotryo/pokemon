@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simipour.png",
   "ranks": {
-    "Singles": 224,
-    "Doubles": null
+    "Singles": 230,
+    "Doubles": 261
   },
   "usagePercentages": {
     "Singles": null,
@@ -75,7 +75,7 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 224,
+      "rank": 230,
       "usagePercentage": null,
       "moves": [
         {
@@ -92,26 +92,26 @@
         },
         {
           "rank": 3,
-          "percentage": "87.8%",
-          "percentageValue": 87.8,
+          "percentage": "89.4%",
+          "percentageValue": 89.4,
           "moveId": "57"
         },
         {
           "rank": 4,
-          "percentage": "87.8%",
-          "percentageValue": 87.8,
+          "percentage": "89.4%",
+          "percentageValue": 89.4,
           "moveId": "58"
         },
         {
           "rank": 5,
-          "percentage": "12.2%",
-          "percentageValue": 12.2,
+          "percentage": "10.6%",
+          "percentageValue": 10.6,
           "moveId": "196"
         },
         {
           "rank": 6,
-          "percentage": "12.2%",
-          "percentageValue": 12.2,
+          "percentage": "10.6%",
+          "percentageValue": 10.6,
           "moveId": "56"
         }
       ],
@@ -140,16 +140,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "87.8%",
-          "percentageValue": 87.8,
+          "percentage": "89.4%",
+          "percentageValue": 89.4,
           "nameJa": "おっとり",
           "statUp": "とくこう",
           "statDown": "ぼうぎょ"
         },
         {
           "rank": 2,
-          "percentage": "12.2%",
-          "percentageValue": 12.2,
+          "percentage": "10.6%",
+          "percentageValue": 10.6,
           "nameJa": "おくびょう",
           "statUp": "すばやさ",
           "statDown": "こうげき"
@@ -212,17 +212,6 @@
           "rank": 5,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "cryogonal",
-          "displayNameJa": "フリージオ",
-          "types": [
-            "ice"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Cryogonal.png"
-        },
-        {
-          "rank": 6,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "camerupt",
           "displayNameJa": "バクーダ",
           "types": [
@@ -230,6 +219,17 @@
             "ground"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Camerupt.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "cryogonal",
+          "displayNameJa": "フリージオ",
+          "types": [
+            "ice"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Cryogonal.png"
         },
         {
           "rank": 7,
@@ -282,29 +282,142 @@
       ]
     },
     "Doubles": {
-      "rank": null,
+      "rank": 261,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "196"
+        },
+        {
+          "rank": 2,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "252"
+        },
+        {
+          "rank": 3,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "503"
+        },
+        {
+          "rank": 4,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "812"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "とつげきチョッキ"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "hp": 32,
+          "attack": 0,
+          "defense": 1,
+          "specialAttack": 32,
+          "specialDefense": 1,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 1 / SpA 32 / SpD 1 / Spe 0"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "れいせい",
+          "statUp": "とくこう",
+          "statDown": "すばやさ"
+        }
+      ],
       "abilities": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "げきりゅう",
+          "descriptionJa": "ＨＰが最大ＨＰの１／３以下になると みずタイプの技の威力が１．５倍になる。"
+        },
         {
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
           "nameJa": "くいしんぼう",
           "descriptionJa": "ＨＰが１／４以下の時に食べるきのみを ＨＰが１／２以下の時に食べてしまう。"
+        }
+      ],
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "latios",
+          "displayNameJa": "ラティオス",
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
         },
         {
           "rank": 2,
           "percentage": null,
           "percentageValue": null,
-          "nameJa": "げきりゅう",
-          "descriptionJa": "ＨＰが最大ＨＰの１／３以下になると みずタイプの技の威力が１．５倍になる。"
+          "pokemonId": "simisage",
+          "displayNameJa": "ヤナッキー",
+          "types": [
+            "grass"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simisage.png"
+        },
+        {
+          "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "simisear",
+          "displayNameJa": "バオッキー",
+          "types": [
+            "fire"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simisear.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "indeedee-female",
+          "displayNameJa": "イエッサン（メスのすがた）",
+          "types": [
+            "psychic",
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Indeedee%20Female.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "armarouge",
+          "displayNameJa": "グレンアルマ",
+          "types": [
+            "fire",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Armarouge.png"
         }
-      ],
-      "teammates": []
+      ]
     }
   }
 }
