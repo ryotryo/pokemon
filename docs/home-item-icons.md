@@ -20,3 +20,4 @@
 | どんなポケモン？ | ものしりメガネ | wise-glasses.png | Champions: Wise Glasses.png |
 | 対戦の基礎 | せんせいの爪 | quick-claw.png | Champions: Quick Claw.png |
 | 対戦ポケモンの役割 | ピッピにんぎょう | poke-doll.png | PKHeX: aitem_63.png |
+| いま話題の戦術 | おうじゃのしるし | kings-rock.png | Champions: King's Rock.png |

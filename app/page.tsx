@@ -31,7 +31,7 @@ const tools = [
     title: "いま話題の戦術",
     description: "シングル・ダブルの戦術や構築を、レギュレーション別にYouTube動画で探せます。",
     href: "/battle-tactics/",
-    icon: "quick-claw",
+    icon: "kings-rock",
   },
   {
     title: "ダメージ早見表",
