@@ -28,6 +28,12 @@ const tools = [
     icon: "master-ball",
   },
   {
+    title: "いま話題の戦術",
+    description: "シングル・ダブルの戦術や構築を、レギュレーション別にYouTube動画で探せます。",
+    href: "/battle-tactics/",
+    icon: "quick-claw",
+  },
+  {
     title: "ダメージ早見表",
     description: "2匹を選ぶだけで、よく使われる技のおおよそのダメージを双方向に比較できます。",
     href: "/damage-chart/",
