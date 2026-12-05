@@ -27,72 +27,82 @@ export default async function BattleTacticsPage() {
   const listedTactics = snapshot?.tactics ?? battleTactics;
   return (
     <main className="min-h-screen bg-slate-50 text-slate-950">
-      <div className="mx-auto max-w-2xl px-4 py-7 sm:px-6 sm:py-12">
-        <header className="mb-6">
+      <div className="mx-auto max-w-2xl px-3 py-4 sm:px-5 sm:py-6">
+        <header className="mb-3">
           <SiteLogo compact />
-          <h1 className="mt-5 text-3xl font-black tracking-tight sm:text-4xl">いま話題の戦術</h1>
-          <p className="mt-2 text-sm leading-6 text-slate-600">ポケモンチャンピオンズの戦術や構築を、関連するYouTube動画から探せます。</p>
-          <p className="mt-2 text-xs text-slate-500">
-            掲載内容の確認日 <time dateTime={tacticsReviewedOn}>{dateFormatter.format(new Date(tacticsReviewedOn))}</time>
+          <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">いま話題の戦術</h1>
+          <p className="mt-1 flex flex-wrap gap-x-3 text-xs leading-5 text-slate-600">
+            <span>掲載内容の確認日 <time dateTime={tacticsReviewedOn}>{dateFormatter.format(new Date(tacticsReviewedOn))}</time></span>
+            {snapshot && (
+              <span>YouTubeの最終巡回日 <time dateTime={snapshot.checkedAt}>{dateFormatter.format(new Date(snapshot.checkedAt))}</time></span>
+            )}
           </p>
-          {snapshot && (
-            <p className="mt-1 text-xs text-slate-500">
-              YouTubeの最終巡回日 <time dateTime={snapshot.checkedAt}>{dateFormatter.format(new Date(snapshot.checkedAt))}</time>
-            </p>
-          )}
         </header>
 
-        <div className="space-y-3">
+        <div className="space-y-2">
           {listedTactics.map((tactic) => {
             const formatTag = tactic.format === "unconfirmed" ? null : formatTags[tactic.format];
+            const [latestVideo, ...otherVideos] = [...tactic.videos].sort((a, b) => b.publishedOn.localeCompare(a.publishedOn));
             return (
-              <article key={tactic.id} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-                <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-                  <h2 className="text-base font-black">{tactic.title}</h2>
-                  <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                    <span className="rounded-full bg-slate-100 px-2 py-1 text-slate-700">
+              <article key={tactic.id} className="rounded-xl border border-slate-200 bg-white px-3 py-2">
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <h2 className="text-sm font-bold">{tactic.title}</h2>
+                  <div className="flex flex-wrap items-center gap-1 text-xs font-semibold">
+                    <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-slate-700">
                       {tactic.regulation}
                       {tactic.regulationEvidence === "inferred" && "（公開日から推定）"}
                     </span>
                     {formatTag && (
-                      <span className={`rounded-full px-2 py-1 ${formatTag.color}`}>{formatTag.label}</span>
+                      <span className={`rounded-full px-1.5 py-0.5 ${formatTag.color}`}>{formatTag.label}</span>
                     )}
                   </div>
                 </div>
-                <ul className="mt-3 space-y-3 divide-y divide-slate-100 border-t border-slate-100">
-                  {[...tactic.videos].sort((a, b) => b.publishedOn.localeCompare(a.publishedOn)).map((video) => (
-                    <li key={video.youtubeId} className="pt-3">
-                      <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} className="group flex items-start gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
-                        <Image
-                          src={`https://i.ytimg.com/vi/${video.youtubeId}/mqdefault.jpg`}
-                          alt=""
-                          width={320}
-                          height={180}
-                          unoptimized
-                          referrerPolicy="no-referrer"
-                          className="aspect-video w-24 shrink-0 rounded-md bg-slate-100 object-contain sm:w-32"
-                        />
-                        <span className="min-w-0">
-                          <span className="block break-words text-sm font-semibold leading-5 text-blue-800 group-hover:underline group-focus-visible:underline">
-                            {video.title}
-                          </span>
-                          <span className="mt-1 block text-xs leading-5 text-slate-600">
-                            {video.channel} · <time dateTime={video.publishedOn}>{dateFormatter.format(new Date(video.publishedOn))}</time>
-                          </span>
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                {latestVideo && <VideoRow video={latestVideo} />}
+                {otherVideos.length > 0 && (
+                  <details>
+                    <summary className="w-fit cursor-pointer rounded px-2 py-1 text-xs font-semibold text-blue-800 hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-blue-600">
+                      ほか{otherVideos.length}本の動画
+                    </summary>
+                    <ul className="divide-y divide-slate-100">
+                      {otherVideos.map((video) => <li key={video.youtubeId}><VideoRow video={video} /></li>)}
+                    </ul>
+                  </details>
+                )}
               </article>
             );
           })}
         </div>
 
-        <footer className="mt-8 border-t border-slate-200 pt-4 text-xs leading-5 text-slate-600">
+        <footer className="mt-4 border-t border-slate-200 pt-2 text-xs leading-5 text-slate-600">
           掲載順は使用率や勝率を示すものではありません。
         </footer>
       </div>
     </main>
+  );
+}
+
+type TacticVideo = (typeof battleTactics)[number]["videos"][number];
+
+function VideoRow({ video }: { video: TacticVideo }) {
+  return (
+    <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} className="group flex min-h-11 items-center gap-2 rounded-md py-1 focus-visible:outline-2 focus-visible:outline-blue-600">
+      <Image
+        src={`https://i.ytimg.com/vi/${video.youtubeId}/mqdefault.jpg`}
+        alt=""
+        width={320}
+        height={180}
+        unoptimized
+        referrerPolicy="no-referrer"
+        className="aspect-video w-16 shrink-0 rounded bg-slate-100 object-contain sm:w-20"
+      />
+      <span className="min-w-0">
+        <span className="line-clamp-2 break-words text-sm font-semibold leading-5 text-blue-800 group-hover:underline group-focus-visible:underline" title={video.title}>
+          {video.title}
+        </span>
+        <span className="block text-xs leading-4 text-slate-600">
+          {video.channel} · <time dateTime={video.publishedOn}>{dateFormatter.format(new Date(video.publishedOn))}</time>
+        </span>
+      </span>
+    </a>
   );
 }
