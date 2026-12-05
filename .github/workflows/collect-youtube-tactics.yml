@@ -1,13 +1,26 @@
 name: Collect YouTube tactic candidates
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 22 * * *" # 07:23 JST
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/collect-youtube-tactics.yml
+
+concurrency:
+  group: youtube-tactics
+  cancel-in-progress: false
 
 permissions:
   contents: read
 
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
@@ -20,17 +33,15 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
-          node <<'NODE'
+          node --experimental-strip-types <<'NODE'
           const fs = require("node:fs/promises");
 
           async function main() {
             const key = process.env.YOUTUBE_API_KEY;
             if (!key) throw new Error("Repository secret YOUTUBE_API_KEY is missing.");
 
-            const source = await fs.readFile("content/battle-tactics.ts", "utf8");
-            const published = new Set(
-              [...source.matchAll(/youtubeId:\s*"([\w-]{11})"/g)].map((match) => match[1]),
-            );
+            const { battleTactics } = await import("./content/battle-tactics.ts");
+            const published = new Set(battleTactics.flatMap(tactic => tactic.videos.map(video => video.youtubeId)));
             if (published.size === 0) throw new Error("Could not identify listed videos.");
 
             const candidates = new Map();
@@ -62,9 +73,42 @@ jobs:
             }
 
             const videos = [...candidates.values()].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
-            await fs.writeFile("youtube-candidates.json", JSON.stringify({ publishedAfter, videos }, null, 2) + "\n");
-            const summary = "## YouTube review candidates\n\n" + videos.length
-              + " distinct new videos. Download the youtube-candidates artifact to review them.\n";
+            const titleRules = [
+              ["specs-latios", /ラティオス/i, /こだわりメガネ|眼鏡|メガネ/],
+              ["scarf-latios", /ラティオス/i, /スカーフ/],
+              ["latias-mega-mawile", /ラティアス/i, /メガクチート/],
+              ["mega-heatran-gliscor", /メガヒードラン/i, /グライオン/],
+              ["dondozo-tatsugiri-costar-flamigo", /ヘイラッシャ|dondozo/i, /シャリタツ|tatsugiri/i, /カラミンゴ|flamigo/i],
+              ["regidrago", /レジドラゴ|regidrago/i],
+              ["singles-mega-heatran", /メガヒードラン|mega heatran/i],
+              ["doubles-mega-heatran", /メガヒードラン|mega heatran/i],
+              ["bulky-mega-latias", /メガラティアス/i, /耐久|詰ませ/],
+              ["mega-tatsugiri-singles", /メガシャリタツ/i],
+            ];
+            const approved = [];
+            const review = [];
+            for (const video of videos) {
+              const title = video.title.normalize("NFKC");
+              const singles = /シングル|\bsingles\b/i.test(title);
+              const doubles = /ダブル|\b(?:doubles|vgc)\b/i.test(title);
+              const regulation = title.match(/(?:レギュ(?:レーション)?|\breg(?:ulation)?(?: set)?)\s*M[-–]?([A-Z])\b/ig) ?? [];
+              const format = singles === doubles ? null : singles ? "singles" : "doubles";
+              const matches = titleRules.flatMap(([id, ...patterns]) => {
+                const tactic = battleTactics.find(entry => entry.id === id);
+                return tactic?.format === format && tactic.regulation === "M-D"
+                  && patterns.every(pattern => pattern.test(title)) ? [id] : [];
+              });
+              if (regulation.length && regulation.every(value => /D$/i.test(value)) && matches.length === 1) {
+                const publishedOn = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date(video.publishedAt));
+                approved.push({ tacticId: matches[0], youtubeId: video.videoId, title: video.title, channel: video.channel, publishedOn });
+              } else {
+                review.push(video);
+              }
+            }
+            await fs.writeFile("youtube-candidates.json", JSON.stringify({ publishedAfter, videos: review }, null, 2) + "\n");
+            await fs.writeFile("youtube-tactics.json", JSON.stringify({ checkedAt: new Date().toISOString(), videos: approved }, null, 2) + "\n");
+            const summary = "## YouTube tactics\n\n" + approved.length + " publishable videos and "
+              + review.length + " videos for review.\n";
             await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
           }
 
@@ -79,3 +123,13 @@ jobs:
           path: youtube-candidates.json
           if-no-files-found: error
           retention-days: 7
+      - name: Publish latest verified snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SNAPSHOT_TAG: youtube-tactics-data
+        run: |
+          if ! gh release view "$SNAPSHOT_TAG" >/dev/null 2>&1; then
+            gh release create "$SNAPSHOT_TAG" --target "$GITHUB_SHA" --title "YouTube tactics data" --notes "Automatically refreshed publication snapshot." --latest=false
+          fi
+          gh release upload "$SNAPSHOT_TAG" youtube-tactics.json --clobber

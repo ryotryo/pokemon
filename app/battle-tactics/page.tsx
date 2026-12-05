@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { SiteLogo } from "@/components/site-logo";
 import { battleTactics, tacticsReviewedOn } from "@/content/battle-tactics";
+import { loadYouTubeTactics } from "@/lib/youtube-tactics";
+
+export const revalidate = 900;
 
 export const metadata: Metadata = {
   title: "いま話題の戦術｜Poké Analytics",
@@ -20,7 +23,9 @@ const dateFormatter = new Intl.DateTimeFormat("ja-JP", {
   timeZone: "Asia/Tokyo",
 });
 
-export default function BattleTacticsPage() {
+export default async function BattleTacticsPage() {
+  const snapshot = await loadYouTubeTactics();
+  const listedTactics = snapshot?.tactics ?? battleTactics;
   return (
     <main className="min-h-screen bg-slate-50 text-slate-950">
       <div className="mx-auto max-w-2xl px-4 py-7 sm:px-6 sm:py-12">
@@ -31,6 +36,11 @@ export default function BattleTacticsPage() {
           <p className="mt-2 text-xs text-slate-500">
             掲載内容の確認日 <time dateTime={tacticsReviewedOn}>{dateFormatter.format(new Date(tacticsReviewedOn))}</time>
           </p>
+          {snapshot && (
+            <p className="mt-1 text-xs text-slate-500">
+              YouTubeの最終巡回日 <time dateTime={snapshot.checkedAt}>{dateFormatter.format(new Date(snapshot.checkedAt))}</time>
+            </p>
+          )}
         </header>
 
         <nav aria-label="対戦形式" className="mb-8 flex flex-wrap gap-2">
@@ -43,7 +53,7 @@ export default function BattleTacticsPage() {
 
         <div className="space-y-9">
           {formats.map(({ id, label }) => {
-            const tactics = battleTactics.filter((tactic) => tactic.format === id);
+            const tactics = listedTactics.filter((tactic) => tactic.format === id);
             const regulations = [...new Set(tactics.map((tactic) => tactic.regulation))];
 
             return (
