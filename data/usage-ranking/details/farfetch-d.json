@@ -11,8 +11,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Farfetch'd.png",
   "ranks": {
-    "Singles": null,
-    "Doubles": null
+    "Singles": 286,
+    "Doubles": 279
   },
   "usagePercentages": {
     "Singles": null,
@@ -72,13 +72,74 @@
   ],
   "formats": {
     "Singles": {
-      "rank": null,
+      "rank": 286,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "175"
+        },
+        {
+          "rank": 2,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "282"
+        },
+        {
+          "rank": 3,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "364"
+        },
+        {
+          "rank": 4,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "660"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "きあいのタスキ"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "hp": 0,
+          "attack": 32,
+          "defense": 2,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 0 / Atk 32 / Def 2 / SpA 0 / SpD 0 / Spe 32"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "いじっぱり",
+          "statUp": "こうげき",
+          "statDown": "とくこう"
+        }
+      ],
       "abilities": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "まけんき",
+          "descriptionJa": "相手に能力を下げられると 攻撃が２段階上がる。"
+        },
         {
           "rank": 1,
           "percentage": null,
@@ -92,25 +153,140 @@
           "percentageValue": null,
           "nameJa": "せいしんりょく",
           "descriptionJa": "相手の攻撃にひるまず いかくも効かない。"
+        }
+      ],
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "gyarados",
+          "displayNameJa": "ギャラドス",
+          "types": [
+            "water",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gyarados.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "dragonite",
+          "displayNameJa": "カイリュー",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragonite.png"
         },
         {
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "nameJa": "まけんき",
-          "descriptionJa": "相手に能力を下げられると 攻撃が２段階上がる。"
+          "pokemonId": "skarmory",
+          "displayNameJa": "エアームド",
+          "types": [
+            "steel",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Skarmory.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "salamence",
+          "displayNameJa": "ボーマンダ",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Salamence.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "gliscor",
+          "displayNameJa": "グライオン",
+          "types": [
+            "ground",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gliscor.png"
         }
-      ],
-      "teammates": []
+      ]
     },
     "Doubles": {
-      "rank": null,
+      "rank": 279,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "163"
+        },
+        {
+          "rank": 2,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "182"
+        },
+        {
+          "rank": 3,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "348"
+        },
+        {
+          "rank": 4,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "413"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "ながねぎ"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "hp": 32,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 2,
+          "speed": 0,
+          "raw": "HP 32 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 0"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "ゆうかん",
+          "statUp": "こうげき",
+          "statDown": "すばやさ"
+        }
+      ],
       "abilities": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "まけんき",
+          "descriptionJa": "相手に能力を下げられると 攻撃が２段階上がる。"
+        },
         {
           "rank": 1,
           "percentage": null,
@@ -124,16 +300,69 @@
           "percentageValue": null,
           "nameJa": "せいしんりょく",
           "descriptionJa": "相手の攻撃にひるまず いかくも効かない。"
+        }
+      ],
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "blastoise",
+          "displayNameJa": "カメックス",
+          "types": [
+            "water"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Blastoise.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "toxicroak",
+          "displayNameJa": "ドクロッグ",
+          "types": [
+            "poison",
+            "fighting"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Toxicroak.png"
         },
         {
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "nameJa": "まけんき",
-          "descriptionJa": "相手に能力を下げられると 攻撃が２段階上がる。"
+          "pokemonId": "incineroar",
+          "displayNameJa": "ガオガエン",
+          "types": [
+            "fire",
+            "dark"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Incineroar.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "indeedee-female",
+          "displayNameJa": "イエッサン（メスのすがた）",
+          "types": [
+            "psychic",
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Indeedee%20Female.png"
         }
-      ],
-      "teammates": []
+      ]
     }
   }
 }

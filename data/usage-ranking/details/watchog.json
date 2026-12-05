@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Watchog.png",
   "ranks": {
-    "Singles": null,
-    "Doubles": 193
+    "Singles": 259,
+    "Doubles": 242
   },
   "usagePercentages": {
     "Singles": null,
@@ -76,13 +76,180 @@
   ],
   "formats": {
     "Singles": {
-      "rank": null,
+      "rank": 259,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "8"
+        },
+        {
+          "rank": 2,
+          "percentage": "78.4%",
+          "percentageValue": 78.4,
+          "moveId": "441"
+        },
+        {
+          "rank": 3,
+          "percentage": "73.0%",
+          "percentageValue": 73,
+          "moveId": "7"
+        },
+        {
+          "rank": 4,
+          "percentage": "67.6%",
+          "percentageValue": 67.6,
+          "moveId": "416"
+        },
+        {
+          "rank": 5,
+          "percentage": "21.6%",
+          "percentageValue": 21.6,
+          "moveId": "402"
+        },
+        {
+          "rank": 6,
+          "percentage": "18.9%",
+          "percentageValue": 18.9,
+          "moveId": "9"
+        },
+        {
+          "rank": 7,
+          "percentage": "13.5%",
+          "percentageValue": 13.5,
+          "moveId": "162"
+        },
+        {
+          "rank": 8,
+          "percentage": "13.5%",
+          "percentageValue": 13.5,
+          "moveId": "67"
+        },
+        {
+          "rank": 9,
+          "percentage": "8.1%",
+          "percentageValue": 8.1,
+          "moveId": "707"
+        },
+        {
+          "rank": 10,
+          "percentage": "5.4%",
+          "percentageValue": 5.4,
+          "moveId": "95"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "71.6%",
+          "percentageValue": 71.6,
+          "nameJa": "きあいのタスキ"
+        },
+        {
+          "rank": 2,
+          "percentage": "25.7%",
+          "percentageValue": 25.7,
+          "nameJa": "いのちのたま"
+        },
+        {
+          "rank": 3,
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
+          "nameJa": "こだわりハチマキ"
+        },
+        {
+          "rank": 4,
+          "percentage": "1.4%",
+          "percentageValue": 1.4,
+          "nameJa": "こだわりスカーフ"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "67.6%",
+          "percentageValue": 67.6,
+          "hp": 2,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 2,
+          "percentage": "13.5%",
+          "percentageValue": 13.5,
+          "hp": 32,
+          "attack": 2,
+          "defense": 32,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 32 / Atk 2 / Def 32 / SpA 0 / SpD 0 / Spe 0"
+        },
+        {
+          "rank": 3,
+          "percentage": "13.5%",
+          "percentageValue": 13.5,
+          "hp": 32,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 2,
+          "raw": "HP 32 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 2"
+        },
+        {
+          "rank": 4,
+          "percentage": "5.4%",
+          "percentageValue": 5.4,
+          "hp": 32,
+          "attack": 32,
+          "defense": 2,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 32 / Atk 32 / Def 2 / SpA 0 / SpD 0 / Spe 0"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "86.5%",
+          "percentageValue": 86.5,
+          "nameJa": "いじっぱり",
+          "statUp": "こうげき",
+          "statDown": "とくこう"
+        },
+        {
+          "rank": 2,
+          "percentage": "8.1%",
+          "percentageValue": 8.1,
+          "nameJa": "やんちゃ",
+          "statUp": "こうげき",
+          "statDown": "とくぼう"
+        },
+        {
+          "rank": 3,
+          "percentage": "5.4%",
+          "percentageValue": 5.4,
+          "nameJa": "ゆうかん",
+          "statUp": "こうげき",
+          "statDown": "すばやさ"
+        }
+      ],
       "abilities": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "アナライズ",
+          "descriptionJa": "ターンの最後に技を出すと 技の威力が１．３倍になる。"
+        },
         {
           "rank": 1,
           "percentage": null,
@@ -96,59 +263,195 @@
           "percentageValue": null,
           "nameJa": "するどいめ",
           "descriptionJa": "相手の回避率の変化を無視し 命中率も下げられない。"
+        }
+      ],
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "garchomp",
+          "displayNameJa": "ガブリアス",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
         },
         {
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "nameJa": "アナライズ",
-          "descriptionJa": "ターンの最後に技を出すと 技の威力が１．３倍になる。"
+          "pokemonId": "golisopod",
+          "displayNameJa": "グソクムシャ",
+          "types": [
+            "bug",
+            "water"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golisopod.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "cinderace",
+          "displayNameJa": "エースバーン",
+          "types": [
+            "fire"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Cinderace.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "regieleki",
+          "displayNameJa": "レジエレキ",
+          "types": [
+            "electric"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regieleki.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "azumarill",
+          "displayNameJa": "マリルリ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Azumarill.png"
+        },
+        {
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "salamence",
+          "displayNameJa": "ボーマンダ",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Salamence.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "heatran",
+          "displayNameJa": "ヒードラン",
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "meowscarada",
+          "displayNameJa": "マスカーニャ",
+          "types": [
+            "grass",
+            "dark"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Meowscarada.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "gholdengo",
+          "displayNameJa": "サーフゴー",
+          "types": [
+            "steel",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gholdengo.png"
         }
-      ],
-      "teammates": []
+      ]
     },
     "Doubles": {
-      "rank": 193,
+      "rank": 242,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "moveId": "197"
         },
         {
           "rank": 2,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "moveId": "67"
         },
         {
           "rank": 3,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "moveId": "8"
         },
         {
           "rank": 4,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "moveId": "95"
+        },
+        {
+          "rank": 5,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "moveId": "14"
+        },
+        {
+          "rank": 6,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "moveId": "162"
+        },
+        {
+          "rank": 7,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "moveId": "231"
+        },
+        {
+          "rank": 8,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "moveId": "242"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "nameJa": "ものまねハーブ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "hp": 32,
           "attack": 2,
           "defense": 32,
@@ -156,30 +459,50 @@
           "specialDefense": 0,
           "speed": 0,
           "raw": "HP 32 / Atk 2 / Def 32 / SpA 0 / SpD 0 / Spe 0"
+        },
+        {
+          "rank": 2,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "hp": 0,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 2,
+          "speed": 32,
+          "raw": "HP 0 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 32"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "nameJa": "わんぱく",
           "statUp": "ぼうぎょ",
           "statDown": "とくこう"
+        },
+        {
+          "rank": 2,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
+          "nameJa": "さみしがり",
+          "statUp": "こうげき",
+          "statDown": "ぼうぎょ"
         }
       ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "91.7%",
+          "percentageValue": 91.7,
           "nameJa": "アナライズ",
           "descriptionJa": "ターンの最後に技を出すと 技の威力が１．３倍になる。"
         },
         {
-          "rank": 1,
-          "percentage": null,
-          "percentageValue": null,
+          "rank": 2,
+          "percentage": "8.3%",
+          "percentageValue": 8.3,
           "nameJa": "はっこう",
           "descriptionJa": "相手の回避率の変化を無視し 命中率も下げられない。"
         },
@@ -249,6 +572,63 @@
             "water"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Tatsugiri.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "castform",
+          "displayNameJa": "ポワルン",
+          "types": [
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Castform.png"
+        },
+        {
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "heatran",
+          "displayNameJa": "ヒードラン",
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "floette",
+          "displayNameJa": "フラエッテ",
+          "types": [
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Floette.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "rillaboom",
+          "displayNameJa": "ゴリランダー",
+          "types": [
+            "grass"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rillaboom.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "basculegion-female",
+          "displayNameJa": "イダイトウ（メスのすがた）",
+          "types": [
+            "water",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Basculegion%20Female.png"
         }
       ]
     }

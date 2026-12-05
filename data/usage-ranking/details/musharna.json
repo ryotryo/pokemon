@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Musharna.png",
   "ranks": {
-    "Singles": 261,
-    "Doubles": 235
+    "Singles": 262,
+    "Doubles": 252
   },
   "usagePercentages": {
     "Singles": null,
@@ -72,95 +72,113 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 261,
+      "rank": 262,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "96.6%",
+          "percentageValue": 96.6,
           "moveId": "361"
         },
         {
           "rank": 2,
-          "percentage": "80.0%",
-          "percentageValue": 80,
+          "percentage": "94.8%",
+          "percentageValue": 94.8,
           "moveId": "433"
         },
         {
           "rank": 3,
-          "percentage": "70.0%",
-          "percentageValue": 70,
+          "percentage": "82.8%",
+          "percentageValue": 82.8,
           "moveId": "281"
         },
         {
           "rank": 4,
-          "percentage": "70.0%",
-          "percentageValue": 70,
-          "moveId": "585"
+          "percentage": "58.6%",
+          "percentageValue": 58.6,
+          "moveId": "94"
         },
         {
           "rank": 5,
-          "percentage": "20.0%",
-          "percentageValue": 20,
-          "moveId": "113"
+          "percentage": "39.7%",
+          "percentageValue": 39.7,
+          "moveId": "585"
         },
         {
           "rank": 6,
-          "percentage": "20.0%",
-          "percentageValue": 20,
-          "moveId": "115"
-        },
-        {
-          "rank": 7,
-          "percentage": "20.0%",
-          "percentageValue": 20,
+          "percentage": "8.6%",
+          "percentageValue": 8.6,
           "moveId": "182"
         },
         {
-          "rank": 8,
-          "percentage": "10.0%",
-          "percentageValue": 10,
+          "rank": 7,
+          "percentage": "5.2%",
+          "percentageValue": 5.2,
           "moveId": "236"
         },
         {
+          "rank": 8,
+          "percentage": "3.4%",
+          "percentageValue": 3.4,
+          "moveId": "113"
+        },
+        {
           "rank": 9,
-          "percentage": "10.0%",
-          "percentageValue": 10,
-          "moveId": "94"
+          "percentage": "3.4%",
+          "percentageValue": 3.4,
+          "moveId": "115"
+        },
+        {
+          "rank": 10,
+          "percentage": "3.4%",
+          "percentageValue": 3.4,
+          "moveId": "247"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "40.0%",
-          "percentageValue": 40,
+          "percentage": "44.8%",
+          "percentageValue": 44.8,
           "nameJa": "オボンのみ"
         },
         {
           "rank": 2,
-          "percentage": "20.0%",
-          "percentageValue": 20,
-          "nameJa": "カシブのみ"
+          "percentage": "31.0%",
+          "percentageValue": 31,
+          "nameJa": "メンタルハーブ"
         },
         {
           "rank": 3,
-          "percentage": "20.0%",
-          "percentageValue": 20,
+          "percentage": "15.5%",
+          "percentageValue": 15.5,
           "nameJa": "たべのこし"
         },
         {
           "rank": 4,
-          "percentage": "20.0%",
-          "percentageValue": 20,
+          "percentage": "3.4%",
+          "percentageValue": 3.4,
+          "nameJa": "カシブのみ"
+        },
+        {
+          "rank": 5,
+          "percentage": "3.4%",
+          "percentageValue": 3.4,
           "nameJa": "ひかりのねんど"
+        },
+        {
+          "rank": 6,
+          "percentage": "1.7%",
+          "percentageValue": 1.7,
+          "nameJa": "ゴツゴツメット"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "70.0%",
-          "percentageValue": 70,
+          "percentage": "56.9%",
+          "percentageValue": 56.9,
           "hp": 32,
           "attack": 0,
           "defense": 32,
@@ -171,8 +189,20 @@
         },
         {
           "rank": 2,
-          "percentage": "20.0%",
-          "percentageValue": 20,
+          "percentage": "22.4%",
+          "percentageValue": 22.4,
+          "hp": 20,
+          "attack": 0,
+          "defense": 0,
+          "specialAttack": 14,
+          "specialDefense": 32,
+          "speed": 0,
+          "raw": "HP 20 / Atk 0 / Def 0 / SpA 14 / SpD 32 / Spe 0"
+        },
+        {
+          "rank": 3,
+          "percentage": "6.9%",
+          "percentageValue": 6.9,
           "hp": 32,
           "attack": 0,
           "defense": 22,
@@ -182,56 +212,92 @@
           "raw": "HP 32 / Atk 0 / Def 22 / SpA 0 / SpD 12 / Spe 0"
         },
         {
-          "rank": 3,
-          "percentage": "10.0%",
-          "percentageValue": 10,
-          "hp": 20,
+          "rank": 4,
+          "percentage": "6.9%",
+          "percentageValue": 6.9,
+          "hp": 32,
           "attack": 0,
-          "defense": 0,
-          "specialAttack": 14,
-          "specialDefense": 32,
+          "defense": 32,
+          "specialAttack": 2,
+          "specialDefense": 0,
           "speed": 0,
-          "raw": "HP 20 / Atk 0 / Def 0 / SpA 14 / SpD 32 / Spe 0"
+          "raw": "HP 32 / Atk 0 / Def 32 / SpA 2 / SpD 0 / Spe 0"
+        },
+        {
+          "rank": 5,
+          "percentage": "3.4%",
+          "percentageValue": 3.4,
+          "hp": 32,
+          "attack": 0,
+          "defense": 32,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 32 / SpA 0 / SpD 0 / Spe 0"
+        },
+        {
+          "rank": 6,
+          "percentage": "1.7%",
+          "percentageValue": 1.7,
+          "hp": 32,
+          "attack": 0,
+          "defense": 19,
+          "specialAttack": 0,
+          "specialDefense": 15,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 19 / SpA 0 / SpD 15 / Spe 0"
+        },
+        {
+          "rank": 7,
+          "percentage": "1.7%",
+          "percentageValue": 1.7,
+          "hp": 32,
+          "attack": 0,
+          "defense": 23,
+          "specialAttack": 0,
+          "specialDefense": 11,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 23 / SpA 0 / SpD 11 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "70.0%",
-          "percentageValue": 70,
+          "percentage": "58.6%",
+          "percentageValue": 58.6,
           "nameJa": "のんき",
           "statUp": "ぼうぎょ",
           "statDown": "すばやさ"
         },
         {
           "rank": 2,
-          "percentage": "20.0%",
-          "percentageValue": 20,
-          "nameJa": "ずぶとい",
-          "statUp": "ぼうぎょ",
-          "statDown": "こうげき"
-        },
-        {
-          "rank": 3,
-          "percentage": "10.0%",
-          "percentageValue": 10,
+          "percentage": "24.1%",
+          "percentageValue": 24.1,
           "nameJa": "なまいき",
           "statUp": "とくぼう",
           "statDown": "すばやさ"
+        },
+        {
+          "rank": 3,
+          "percentage": "17.2%",
+          "percentageValue": 17.2,
+          "nameJa": "ずぶとい",
+          "statUp": "ぼうぎょ",
+          "statDown": "こうげき"
         }
       ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": "80.0%",
-          "percentageValue": 80,
+          "percentage": "56.9%",
+          "percentageValue": 56.9,
           "nameJa": "よちむ",
           "descriptionJa": "登場した時 相手の技の中から 威力の高い技を １つ読み取る。"
         },
         {
           "rank": 2,
-          "percentage": "20.0%",
-          "percentageValue": 20,
+          "percentage": "43.1%",
+          "percentageValue": 43.1,
           "nameJa": "シンクロ",
           "descriptionJa": "相手の技や特性によって どく もうどく まひ やけど状態になると 相手も同じ状態にする。"
         },
@@ -260,18 +326,6 @@
           "rank": 2,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "heracross",
-          "displayNameJa": "ヘラクロス",
-          "types": [
-            "bug",
-            "fighting"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heracross.png"
-        },
-        {
-          "rank": 3,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "mawile",
           "displayNameJa": "クチート",
           "types": [
@@ -281,7 +335,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Mawile.png"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "latias",
@@ -293,19 +347,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
         },
         {
-          "rank": 5,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "latios",
-          "displayNameJa": "ラティオス",
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "garchomp",
@@ -317,7 +359,43 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
         },
         {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "meowscarada",
+          "displayNameJa": "マスカーニャ",
+          "types": [
+            "grass",
+            "dark"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Meowscarada.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "rotom-wash",
+          "displayNameJa": "ウォッシュロトム",
+          "types": [
+            "electric",
+            "water"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rotom%20Wash.png"
+        },
+        {
           "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+        },
+        {
+          "rank": 8,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "basculegion-female",
@@ -329,83 +407,139 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Basculegion%20Female.png"
         },
         {
-          "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "dragonite",
-          "displayNameJa": "カイリュー",
-          "types": [
-            "dragon",
-            "flying"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragonite.png"
-        },
-        {
           "rank": 9,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "zangoose",
-          "displayNameJa": "ザングース",
+          "pokemonId": "latios",
+          "displayNameJa": "ラティオス",
           "types": [
-            "normal"
+            "dragon",
+            "psychic"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Zangoose.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
         },
         {
           "rank": 10,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "milotic",
-          "displayNameJa": "ミロカロス",
+          "pokemonId": "azumarill",
+          "displayNameJa": "マリルリ",
           "types": [
-            "water"
+            "water",
+            "fairy"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Milotic.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Azumarill.png"
         }
       ]
     },
     "Doubles": {
-      "rank": 235,
+      "rank": 252,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "182"
+          "percentage": "94.7%",
+          "percentageValue": 94.7,
+          "moveId": "797"
         },
         {
           "rank": 2,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "496"
+          "percentage": "71.1%",
+          "percentageValue": 71.1,
+          "moveId": "433"
         },
         {
           "rank": 3,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "55.3%",
+          "percentageValue": 55.3,
           "moveId": "585"
         },
         {
           "rank": 4,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "797"
+          "percentage": "52.6%",
+          "percentageValue": 52.6,
+          "moveId": "182"
+        },
+        {
+          "rank": 5,
+          "percentage": "42.1%",
+          "percentageValue": 42.1,
+          "moveId": "270"
+        },
+        {
+          "rank": 6,
+          "percentage": "42.1%",
+          "percentageValue": 42.1,
+          "moveId": "281"
+        },
+        {
+          "rank": 7,
+          "percentage": "28.9%",
+          "percentageValue": 28.9,
+          "moveId": "496"
+        },
+        {
+          "rank": 8,
+          "percentage": "2.6%",
+          "percentageValue": 2.6,
+          "moveId": "236"
+        },
+        {
+          "rank": 9,
+          "percentage": "2.6%",
+          "percentageValue": 2.6,
+          "moveId": "240"
+        },
+        {
+          "rank": 10,
+          "percentage": "2.6%",
+          "percentageValue": 2.6,
+          "moveId": "347"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "52.6%",
+          "percentageValue": 52.6,
           "nameJa": "まがったスプーン"
+        },
+        {
+          "rank": 2,
+          "percentage": "34.2%",
+          "percentageValue": 34.2,
+          "nameJa": "カシブのみ"
+        },
+        {
+          "rank": 3,
+          "percentage": "10.5%",
+          "percentageValue": 10.5,
+          "nameJa": "ゴツゴツメット"
+        },
+        {
+          "rank": 4,
+          "percentage": "2.6%",
+          "percentageValue": 2.6,
+          "nameJa": "メンタルハーブ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "34.2%",
+          "percentageValue": 34.2,
+          "hp": 32,
+          "attack": 0,
+          "defense": 32,
+          "specialAttack": 0,
+          "specialDefense": 2,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 32 / SpA 0 / SpD 2 / Spe 0"
+        },
+        {
+          "rank": 2,
+          "percentage": "28.9%",
+          "percentageValue": 28.9,
           "hp": 2,
           "attack": 0,
           "defense": 0,
@@ -413,25 +547,84 @@
           "specialDefense": 32,
           "speed": 0,
           "raw": "HP 2 / Atk 0 / Def 0 / SpA 32 / SpD 32 / Spe 0"
+        },
+        {
+          "rank": 3,
+          "percentage": "23.7%",
+          "percentageValue": 23.7,
+          "hp": 32,
+          "attack": 0,
+          "defense": 1,
+          "specialAttack": 32,
+          "specialDefense": 1,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 1 / SpA 32 / SpD 1 / Spe 0"
+        },
+        {
+          "rank": 4,
+          "percentage": "10.5%",
+          "percentageValue": 10.5,
+          "hp": 32,
+          "attack": 0,
+          "defense": 25,
+          "specialAttack": 0,
+          "specialDefense": 9,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 25 / SpA 0 / SpD 9 / Spe 0"
+        },
+        {
+          "rank": 5,
+          "percentage": "2.6%",
+          "percentageValue": 2.6,
+          "hp": 32,
+          "attack": 0,
+          "defense": 16,
+          "specialAttack": 3,
+          "specialDefense": 15,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 16 / SpA 3 / SpD 15 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "52.6%",
+          "percentageValue": 52.6,
           "nameJa": "れいせい",
           "statUp": "とくこう",
+          "statDown": "すばやさ"
+        },
+        {
+          "rank": 2,
+          "percentage": "36.8%",
+          "percentageValue": 36.8,
+          "nameJa": "のんき",
+          "statUp": "ぼうぎょ",
+          "statDown": "すばやさ"
+        },
+        {
+          "rank": 3,
+          "percentage": "10.5%",
+          "percentageValue": 10.5,
+          "nameJa": "なまいき",
+          "statUp": "とくぼう",
           "statDown": "すばやさ"
         }
       ],
       "abilities": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "76.3%",
+          "percentageValue": 76.3,
           "nameJa": "テレパシー",
           "descriptionJa": "味方からの攻撃を回避する。"
+        },
+        {
+          "rank": 2,
+          "percentage": "23.7%",
+          "percentageValue": 23.7,
+          "nameJa": "シンクロ",
+          "descriptionJa": "相手の技や特性によって どく もうどく まひ やけど状態になると 相手も同じ状態にする。"
         },
         {
           "rank": 1,
@@ -439,29 +632,11 @@
           "percentageValue": null,
           "nameJa": "よちむ",
           "descriptionJa": "登場した時 相手の技の中から 威力の高い技を １つ読み取る。"
-        },
-        {
-          "rank": 2,
-          "percentage": null,
-          "percentageValue": null,
-          "nameJa": "シンクロ",
-          "descriptionJa": "相手の技や特性によって どく もうどく まひ やけど状態になると 相手も同じ状態にする。"
         }
       ],
       "teammates": [
         {
           "rank": 1,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "blastoise",
-          "displayNameJa": "カメックス",
-          "types": [
-            "water"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Blastoise.png"
-        },
-        {
-          "rank": 2,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "garchomp",
@@ -473,7 +648,53 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
         },
         {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "ampharos",
+          "displayNameJa": "デンリュウ",
+          "types": [
+            "electric"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Ampharos.png"
+        },
+        {
           "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "gliscor",
+          "displayNameJa": "グライオン",
+          "types": [
+            "ground",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gliscor.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "golisopod",
+          "displayNameJa": "グソクムシャ",
+          "types": [
+            "bug",
+            "water"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golisopod.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "bellibolt",
+          "displayNameJa": "ハラバリー",
+          "types": [
+            "electric"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Bellibolt.png"
+        },
+        {
+          "rank": 6,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "indeedee-female",
@@ -485,7 +706,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Indeedee%20Female.png"
         },
         {
-          "rank": 4,
+          "rank": 7,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "armarouge",
@@ -497,37 +718,39 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Armarouge.png"
         },
         {
-          "rank": 5,
+          "rank": 8,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "regidrago",
-          "displayNameJa": "レジドラゴ",
+          "pokemonId": "blastoise",
+          "displayNameJa": "カメックス",
           "types": [
-            "dragon"
+            "water"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regidrago.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Blastoise.png"
         },
         {
-          "rank": 6,
+          "rank": 9,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "regice",
-          "displayNameJa": "レジアイス",
+          "pokemonId": "incineroar",
+          "displayNameJa": "ガオガエン",
           "types": [
-            "ice"
+            "fire",
+            "dark"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regice.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Incineroar.png"
         },
         {
-          "rank": 7,
+          "rank": 10,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "ampharos",
-          "displayNameJa": "デンリュウ",
+          "pokemonId": "tyranitar",
+          "displayNameJa": "バンギラス",
           "types": [
-            "electric"
+            "rock",
+            "dark"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Ampharos.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Tyranitar.png"
         }
       ]
     }

@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simisear.png",
   "ranks": {
-    "Singles": 266,
-    "Doubles": 260
+    "Singles": 277,
+    "Doubles": 258
   },
   "usagePercentages": {
     "Singles": null,
@@ -76,47 +76,101 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 266,
+      "rank": 277,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "157"
+          "percentage": "52.9%",
+          "percentageValue": 52.9,
+          "moveId": "417"
         },
         {
           "rank": 2,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "315"
+          "percentage": "52.9%",
+          "percentageValue": 52.9,
+          "moveId": "447"
         },
         {
           "rank": 3,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "411"
+          "percentage": "52.9%",
+          "percentageValue": 52.9,
+          "moveId": "53"
         },
         {
           "rank": 4,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "52.9%",
+          "percentageValue": 52.9,
+          "moveId": "815"
+        },
+        {
+          "rank": 5,
+          "percentage": "47.1%",
+          "percentageValue": 47.1,
           "moveId": "441"
+        },
+        {
+          "rank": 6,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "moveId": "157"
+        },
+        {
+          "rank": 7,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "moveId": "315"
+        },
+        {
+          "rank": 8,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "moveId": "394"
+        },
+        {
+          "rank": 9,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "moveId": "411"
+        },
+        {
+          "rank": 10,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "moveId": "488"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "76.5%",
+          "percentageValue": 76.5,
+          "nameJa": "きあいのタスキ"
+        },
+        {
+          "rank": 2,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
           "nameJa": "いのちのたま"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "52.9%",
+          "percentageValue": 52.9,
+          "hp": 2,
+          "attack": 0,
+          "defense": 0,
+          "specialAttack": 32,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 0 / Def 0 / SpA 32 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 2,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
           "hp": 0,
           "attack": 2,
           "defense": 0,
@@ -124,16 +178,44 @@
           "specialDefense": 0,
           "speed": 32,
           "raw": "HP 0 / Atk 2 / Def 0 / SpA 32 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 3,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "hp": 0,
+          "attack": 32,
+          "defense": 2,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 0 / Atk 32 / Def 2 / SpA 0 / SpD 0 / Spe 32"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "52.9%",
+          "percentageValue": 52.9,
+          "nameJa": "おくびょう",
+          "statUp": "すばやさ",
+          "statDown": "こうげき"
+        },
+        {
+          "rank": 2,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
           "nameJa": "むじゃき",
           "statUp": "すばやさ",
           "statDown": "とくぼう"
+        },
+        {
+          "rank": 3,
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "nameJa": "いじっぱり",
+          "statUp": "こうげき",
+          "statDown": "とくこう"
         }
       ],
       "abilities": [
@@ -157,6 +239,63 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "skarmory",
+          "displayNameJa": "エアームド",
+          "types": [
+            "steel",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Skarmory.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "hippowdon",
+          "displayNameJa": "カバルドン",
+          "types": [
+            "ground"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Hippowdon.png"
+        },
+        {
+          "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "gliscor",
+          "displayNameJa": "グライオン",
+          "types": [
+            "ground",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gliscor.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "sylveon",
+          "displayNameJa": "ニンフィア",
+          "types": [
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Sylveon.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "rampardos",
+          "displayNameJa": "ラムパルド",
+          "types": [
+            "rock"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rampardos.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "dragonite",
           "displayNameJa": "カイリュー",
           "types": [
@@ -166,7 +305,30 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragonite.png"
         },
         {
-          "rank": 2,
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "galarian-slowking",
+          "displayNameJa": "ガラルヤドキング",
+          "types": [
+            "poison",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowking.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "kecleon",
+          "displayNameJa": "カクレオン",
+          "types": [
+            "normal"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kecleon.png"
+        },
+        {
+          "rank": 9,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "metagross",
@@ -178,7 +340,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Metagross.png"
         },
         {
-          "rank": 3,
+          "rank": 10,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "latios",
@@ -188,60 +350,60 @@
             "psychic"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
-        },
-        {
-          "rank": 4,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "lucario",
-          "displayNameJa": "ルカリオ",
-          "types": [
-            "fighting",
-            "steel"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Lucario.png"
-        },
-        {
-          "rank": 5,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "primarina",
-          "displayNameJa": "アシレーヌ",
-          "types": [
-            "water",
-            "fairy"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
         }
       ]
     },
     "Doubles": {
-      "rank": 260,
+      "rank": 258,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
           "percentage": "100.0%",
           "percentageValue": 100,
-          "moveId": "182"
-        },
-        {
-          "rank": 2,
-          "percentage": "100.0%",
-          "percentageValue": 100,
           "moveId": "252"
         },
         {
+          "rank": 2,
+          "percentage": "79.2%",
+          "percentageValue": 79.2,
+          "moveId": "182"
+        },
+        {
           "rank": 3,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "261"
+          "percentage": "79.2%",
+          "percentageValue": 79.2,
+          "moveId": "315"
         },
         {
           "rank": 4,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "315"
+          "percentage": "62.5%",
+          "percentageValue": 62.5,
+          "moveId": "270"
+        },
+        {
+          "rank": 5,
+          "percentage": "20.8%",
+          "percentageValue": 20.8,
+          "moveId": "411"
+        },
+        {
+          "rank": 6,
+          "percentage": "20.8%",
+          "percentageValue": 20.8,
+          "moveId": "53"
+        },
+        {
+          "rank": 7,
+          "percentage": "20.8%",
+          "percentageValue": 20.8,
+          "moveId": "815"
+        },
+        {
+          "rank": 8,
+          "percentage": "16.7%",
+          "percentageValue": 16.7,
+          "moveId": "261"
         }
       ],
       "items": [
@@ -255,8 +417,20 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "62.5%",
+          "percentageValue": 62.5,
+          "hp": 32,
+          "attack": 0,
+          "defense": 17,
+          "specialAttack": 0,
+          "specialDefense": 17,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 17 / SpA 0 / SpD 17 / Spe 0"
+        },
+        {
+          "rank": 2,
+          "percentage": "37.5%",
+          "percentageValue": 37.5,
           "hp": 32,
           "attack": 0,
           "defense": 7,
@@ -309,15 +483,51 @@
           "rank": 2,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "simisage",
-          "displayNameJa": "ヤナッキー",
+          "pokemonId": "indeedee-female",
+          "displayNameJa": "イエッサン（メスのすがた）",
           "types": [
-            "grass"
+            "psychic",
+            "normal"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simisage.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Indeedee%20Female.png"
         },
         {
           "rank": 3,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "armarouge",
+          "displayNameJa": "グレンアルマ",
+          "types": [
+            "fire",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Armarouge.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "torkoal",
+          "displayNameJa": "コータス",
+          "types": [
+            "fire"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Torkoal.png"
+        },
+        {
+          "rank": 6,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "simipour",
@@ -328,28 +538,38 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simipour.png"
         },
         {
-          "rank": 4,
+          "rank": 7,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "indeedee-female",
-          "displayNameJa": "イエッサン（メスのすがた）",
+          "pokemonId": "simisage",
+          "displayNameJa": "ヤナッキー",
           "types": [
-            "psychic",
-            "normal"
+            "grass"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Indeedee%20Female.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Simisage.png"
         },
         {
-          "rank": 5,
+          "rank": 8,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "armarouge",
-          "displayNameJa": "グレンアルマ",
+          "pokemonId": "whimsicott",
+          "displayNameJa": "エルフーン",
           "types": [
-            "fire",
-            "psychic"
+            "grass",
+            "fairy"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Armarouge.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Whimsicott.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "regidrago",
+          "displayNameJa": "レジドラゴ",
+          "types": [
+            "dragon"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regidrago.png"
         }
       ]
     }

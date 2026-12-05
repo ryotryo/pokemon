@@ -11,7 +11,7 @@
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Paldean%20Tauros%20Combat%20Breed.png",
   "ranks": {
     "Singles": null,
-    "Doubles": 186
+    "Doubles": 231
   },
   "usagePercentages": {
     "Singles": null,
@@ -101,7 +101,7 @@
       "teammates": []
     },
     "Doubles": {
-      "rank": 186,
+      "rank": 231,
       "usagePercentage": null,
       "moves": [
         {
@@ -112,60 +112,72 @@
         },
         {
           "rank": 2,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "98.8%",
+          "percentageValue": 98.8,
           "moveId": "157"
         },
         {
           "rank": 3,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "97.5%",
+          "percentageValue": 97.5,
           "moveId": "885"
         },
         {
           "rank": 4,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "97.5%",
+          "percentageValue": 97.5,
           "moveId": "89"
         },
         {
           "rank": 5,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
-          "moveId": "317"
-        },
-        {
-          "rank": 6,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "2.5%",
+          "percentageValue": 2.5,
           "moveId": "370"
         },
         {
+          "rank": 6,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
+          "moveId": "317"
+        },
+        {
           "rank": 7,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
           "moveId": "57"
+        },
+        {
+          "rank": 8,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
+          "moveId": "873"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "97.5%",
+          "percentageValue": 97.5,
           "nameJa": "やわらかいすな"
         },
         {
           "rank": 2,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
+          "nameJa": "ものまねハーブ"
+        },
+        {
+          "rank": 3,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
           "nameJa": "くろおび"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "97.5%",
+          "percentageValue": 97.5,
           "hp": 5,
           "attack": 32,
           "defense": 0,
@@ -176,8 +188,20 @@
         },
         {
           "rank": 2,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
+          "hp": 2,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 3,
+          "percentage": "1.2%",
+          "percentageValue": 1.2,
           "hp": 15,
           "attack": 23,
           "defense": 1,
@@ -190,16 +214,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "97.5%",
+          "percentageValue": 97.5,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "2.5%",
+          "percentageValue": 2.5,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
@@ -208,15 +232,15 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "97.6%",
-          "percentageValue": 97.6,
+          "percentage": "97.5%",
+          "percentageValue": 97.5,
           "nameJa": "いかりのつぼ",
           "descriptionJa": "相手の攻撃が急所に当たると 自分の攻撃が６段階目まで上がる。"
         },
         {
           "rank": 2,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "2.5%",
+          "percentageValue": 2.5,
           "nameJa": "いかく",
           "descriptionJa": "登場した時 相手の攻撃を１段階下げる。"
         },
@@ -233,6 +257,18 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "metagross",
+          "displayNameJa": "メタグロス",
+          "types": [
+            "steel",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Metagross.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "pinsir",
           "displayNameJa": "カイロス",
           "types": [
@@ -241,7 +277,7 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Pinsir.png"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "torkoal",
@@ -250,18 +286,6 @@
             "fire"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Torkoal.png"
-        },
-        {
-          "rank": 3,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "metagross",
-          "displayNameJa": "メタグロス",
-          "types": [
-            "steel",
-            "psychic"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Metagross.png"
         },
         {
           "rank": 4,
@@ -291,6 +315,29 @@
           "rank": 6,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "rillaboom",
+          "displayNameJa": "ゴリランダー",
+          "types": [
+            "grass"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rillaboom.png"
+        },
+        {
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "alolan-ninetales",
+          "displayNameJa": "アローラキュウコン",
+          "types": [
+            "ice",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Alolan%20Ninetales.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "latias",
           "displayNameJa": "ラティアス",
           "types": [
@@ -300,7 +347,19 @@
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
         },
         {
-          "rank": 7,
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "garchomp",
+          "displayNameJa": "ガブリアス",
+          "types": [
+            "dragon",
+            "ground"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
+        },
+        {
+          "rank": 10,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "heatran",
@@ -310,41 +369,6 @@
             "steel"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
-        },
-        {
-          "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "klefki",
-          "displayNameJa": "クレッフィ",
-          "types": [
-            "steel",
-            "fairy"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Klefki.png"
-        },
-        {
-          "rank": 9,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "primarina",
-          "displayNameJa": "アシレーヌ",
-          "types": [
-            "water",
-            "fairy"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
-        },
-        {
-          "rank": 10,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "rillaboom",
-          "displayNameJa": "ゴリランダー",
-          "types": [
-            "grass"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rillaboom.png"
         }
       ]
     }
