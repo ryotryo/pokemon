@@ -65,7 +65,7 @@ export const battleTactics: BattleTactic[] = [
   {
     id: "specs-latios",
     title: "こだわりメガネ・ラティオス",
-    format: "unconfirmed",
+    format: "singles",
     regulation: "M-D",
     regulationEvidence: "inferred",
     videos: [

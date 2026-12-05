@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { SiteLogo } from "@/components/site-logo";
 import { battleTactics, tacticsReviewedOn } from "@/content/battle-tactics";
 
@@ -61,12 +62,25 @@ export default function BattleTacticsPage() {
                           <ul className="mt-3 divide-y divide-slate-100 border-t border-slate-100">
                             {[...tactic.videos].sort((a, b) => b.publishedOn.localeCompare(a.publishedOn)).map((video) => (
                               <li key={video.youtubeId} className="pt-3">
-                                <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} className="block rounded-sm text-sm font-semibold leading-6 text-blue-800 underline decoration-blue-300 underline-offset-2 hover:decoration-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
-                                  {video.title}
+                                <a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} className="group flex items-start gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+                                  <Image
+                                    src={`https://i.ytimg.com/vi/${video.youtubeId}/mqdefault.jpg`}
+                                    alt=""
+                                    width={320}
+                                    height={180}
+                                    unoptimized
+                                    referrerPolicy="no-referrer"
+                                    className="aspect-video w-24 shrink-0 rounded-md bg-slate-100 object-contain sm:w-32"
+                                  />
+                                  <span className="min-w-0">
+                                    <span className="block break-words text-sm font-semibold leading-5 text-blue-800 group-hover:underline group-focus-visible:underline">
+                                      {video.title}
+                                    </span>
+                                    <span className="mt-1 block text-xs leading-5 text-slate-600">
+                                      {video.channel} · <time dateTime={video.publishedOn}>{dateFormatter.format(new Date(video.publishedOn))}</time>
+                                    </span>
+                                  </span>
                                 </a>
-                                <p className="mt-1 text-xs leading-5 text-slate-600">
-                                  {video.channel} · <time dateTime={video.publishedOn}>{dateFormatter.format(new Date(video.publishedOn))}</time>
-                                </p>
                               </li>
                             ))}
                           </ul>
