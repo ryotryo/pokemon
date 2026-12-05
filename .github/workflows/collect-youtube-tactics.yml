@@ -1,0 +1,81 @@
+name: Collect YouTube tactic candidates
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Fetch recent videos and exclude published entries
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs/promises");
+
+          async function main() {
+            const key = process.env.YOUTUBE_API_KEY;
+            if (!key) throw new Error("Repository secret YOUTUBE_API_KEY is missing.");
+
+            const source = await fs.readFile("content/battle-tactics.ts", "utf8");
+            const published = new Set(
+              [...source.matchAll(/youtubeId:\s*"([\w-]{11})"/g)].map((match) => match[1]),
+            );
+            if (published.size === 0) throw new Error("Could not identify listed videos.");
+
+            const candidates = new Map();
+            const publishedAfter = new Date(Date.now() - 7 * 86400000).toISOString();
+            for (const query of ["ポケモンチャンピオンズ", "ポケチャン ランクマ", "Pokémon Champions VGC"]) {
+              const url = new URL("https://www.googleapis.com/youtube/v3/search");
+              url.search = new URLSearchParams({
+                key, q: query, part: "snippet", type: "video", order: "date",
+                maxResults: "50", publishedAfter,
+              });
+              const response = await fetch(url, { signal: AbortSignal.timeout(20000) }).catch(() => null);
+              if (!response) throw new Error("YouTube search connection failed.");
+              if (!response.ok) throw new Error("YouTube search returned HTTP " + response.status + ".");
+              const result = await response.json().catch(() => null);
+              if (!Array.isArray(result?.items)) throw new Error("Unexpected YouTube search response.");
+              for (const { id, snippet } of result.items) {
+                const videoId = id?.videoId;
+                if (typeof videoId !== "string" || !/^[\w-]{11}$/.test(videoId) || published.has(videoId)) continue;
+                if (!snippet?.title || !snippet.channelTitle || !Number.isFinite(Date.parse(snippet.publishedAt))) continue;
+                candidates.set(videoId, {
+                  videoId,
+                  url: "https://www.youtube.com/watch?v=" + videoId,
+                  title: snippet.title,
+                  channel: snippet.channelTitle,
+                  publishedAt: snippet.publishedAt,
+                  description: snippet.description ?? "",
+                });
+              }
+            }
+
+            const videos = [...candidates.values()].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+            await fs.writeFile("youtube-candidates.json", JSON.stringify({ publishedAfter, videos }, null, 2) + "\n");
+            const summary = "## YouTube review candidates\n\n" + videos.length
+              + " distinct new videos. Download the youtube-candidates artifact to review them.\n";
+            await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
+          }
+
+          main().catch((error) => {
+            console.error(error instanceof Error ? error.message : "YouTube search failed.");
+            process.exitCode = 1;
+          });
+          NODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: youtube-candidates
+          path: youtube-candidates.json
+          if-no-files-found: error
+          retention-days: 7
