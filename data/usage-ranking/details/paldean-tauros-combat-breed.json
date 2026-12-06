@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Paldean%20Tauros%20Combat%20Breed.png",
   "ranks": {
-    "Singles": null,
-    "Doubles": 231
+    "Singles": 287,
+    "Doubles": 243
   },
   "usagePercentages": {
     "Singles": null,
@@ -69,13 +69,80 @@
   ],
   "formats": {
     "Singles": {
-      "rank": null,
+      "rank": 287,
       "usagePercentage": null,
-      "moves": [],
-      "items": [],
-      "spreads": [],
-      "natures": [],
+      "moves": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "370"
+        },
+        {
+          "rank": 2,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "444"
+        },
+        {
+          "rank": 3,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "moveId": "873"
+        },
+        {
+          "rank": 4,
+          "percentage": "77.8%",
+          "percentageValue": 77.8,
+          "moveId": "528"
+        },
+        {
+          "rank": 5,
+          "percentage": "22.2%",
+          "percentageValue": 22.2,
+          "moveId": "667"
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "オボンのみ"
+        }
+      ],
+      "spreads": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "hp": 2,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        }
+      ],
+      "natures": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "いじっぱり",
+          "statUp": "こうげき",
+          "statDown": "とくこう"
+        }
+      ],
       "abilities": [
+        {
+          "rank": 1,
+          "percentage": "100.0%",
+          "percentageValue": 100,
+          "nameJa": "はんすう",
+          "descriptionJa": "きのみを食べた次のターン終わりに また同じきのみを１度だけ食べる。"
+        },
         {
           "rank": 1,
           "percentage": null,
@@ -89,19 +156,72 @@
           "percentageValue": null,
           "nameJa": "いかりのつぼ",
           "descriptionJa": "相手の攻撃が急所に当たると 自分の攻撃が６段階目まで上がる。"
+        }
+      ],
+      "teammates": [
+        {
+          "rank": 1,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "galarian-slowbro",
+          "displayNameJa": "ガラルヤドラン",
+          "types": [
+            "poison",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Galarian%20Slowbro.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "greninja-bond",
+          "displayNameJa": "ゲッコウガ",
+          "types": [
+            "water",
+            "dark"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Greninja%20Battle%20Bond.png"
         },
         {
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "nameJa": "はんすう",
-          "descriptionJa": "きのみを食べた次のターン終わりに また同じきのみを１度だけ食べる。"
+          "pokemonId": "cinderace",
+          "displayNameJa": "エースバーン",
+          "types": [
+            "fire"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Cinderace.png"
+        },
+        {
+          "rank": 4,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "dragapult",
+          "displayNameJa": "ドラパルト",
+          "types": [
+            "dragon",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Dragapult.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "quaquaval",
+          "displayNameJa": "ウェーニバル",
+          "types": [
+            "water",
+            "fighting"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Quaquaval.png"
         }
-      ],
-      "teammates": []
+      ]
     },
     "Doubles": {
-      "rank": 231,
+      "rank": 243,
       "usagePercentage": null,
       "moves": [
         {
@@ -112,72 +232,84 @@
         },
         {
           "rank": 2,
-          "percentage": "98.8%",
-          "percentageValue": 98.8,
+          "percentage": "84.8%",
+          "percentageValue": 84.8,
           "moveId": "157"
         },
         {
           "rank": 3,
-          "percentage": "97.5%",
-          "percentageValue": 97.5,
+          "percentage": "79.8%",
+          "percentageValue": 79.8,
           "moveId": "885"
         },
         {
           "rank": 4,
-          "percentage": "97.5%",
-          "percentageValue": 97.5,
+          "percentage": "79.8%",
+          "percentageValue": 79.8,
           "moveId": "89"
         },
         {
           "rank": 5,
-          "percentage": "2.5%",
-          "percentageValue": 2.5,
-          "moveId": "370"
-        },
-        {
-          "rank": 6,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
+          "percentage": "15.2%",
+          "percentageValue": 15.2,
           "moveId": "317"
         },
         {
-          "rank": 7,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
+          "rank": 6,
+          "percentage": "15.2%",
+          "percentageValue": 15.2,
           "moveId": "57"
         },
         {
+          "rank": 7,
+          "percentage": "14.1%",
+          "percentageValue": 14.1,
+          "moveId": "370"
+        },
+        {
           "rank": 8,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
+          "percentage": "7.1%",
+          "percentageValue": 7.1,
           "moveId": "873"
+        },
+        {
+          "rank": 9,
+          "percentage": "4.0%",
+          "percentageValue": 4,
+          "moveId": "667"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "97.5%",
-          "percentageValue": 97.5,
+          "percentage": "79.8%",
+          "percentageValue": 79.8,
           "nameJa": "やわらかいすな"
         },
         {
           "rank": 2,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
-          "nameJa": "ものまねハーブ"
+          "percentage": "13.1%",
+          "percentageValue": 13.1,
+          "nameJa": "くろおび"
         },
         {
           "rank": 3,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
-          "nameJa": "くろおび"
+          "percentage": "5.1%",
+          "percentageValue": 5.1,
+          "nameJa": "ものまねハーブ"
+        },
+        {
+          "rank": 4,
+          "percentage": "2.0%",
+          "percentageValue": 2,
+          "nameJa": "いのちのたま"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "97.5%",
-          "percentageValue": 97.5,
+          "percentage": "79.8%",
+          "percentageValue": 79.8,
           "hp": 5,
           "attack": 32,
           "defense": 0,
@@ -188,20 +320,8 @@
         },
         {
           "rank": 2,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
-          "hp": 2,
-          "attack": 32,
-          "defense": 0,
-          "specialAttack": 0,
-          "specialDefense": 0,
-          "speed": 32,
-          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
-        },
-        {
-          "rank": 3,
-          "percentage": "1.2%",
-          "percentageValue": 1.2,
+          "percentage": "13.1%",
+          "percentageValue": 13.1,
           "hp": 15,
           "attack": 23,
           "defense": 1,
@@ -209,21 +329,57 @@
           "specialDefense": 2,
           "speed": 25,
           "raw": "HP 15 / Atk 23 / Def 1 / SpA 0 / SpD 2 / Spe 25"
+        },
+        {
+          "rank": 3,
+          "percentage": "4.0%",
+          "percentageValue": 4,
+          "hp": 11,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 23,
+          "raw": "HP 11 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 23"
+        },
+        {
+          "rank": 4,
+          "percentage": "2.0%",
+          "percentageValue": 2,
+          "hp": 9,
+          "attack": 29,
+          "defense": 1,
+          "specialAttack": 0,
+          "specialDefense": 2,
+          "speed": 25,
+          "raw": "HP 9 / Atk 29 / Def 1 / SpA 0 / SpD 2 / Spe 25"
+        },
+        {
+          "rank": 5,
+          "percentage": "1.0%",
+          "percentageValue": 1,
+          "hp": 2,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "97.5%",
-          "percentageValue": 97.5,
+          "percentage": "83.8%",
+          "percentageValue": 83.8,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "2.5%",
-          "percentageValue": 2.5,
+          "percentage": "16.2%",
+          "percentageValue": 16.2,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
@@ -232,15 +388,15 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "97.5%",
-          "percentageValue": 97.5,
+          "percentage": "79.8%",
+          "percentageValue": 79.8,
           "nameJa": "いかりのつぼ",
           "descriptionJa": "相手の攻撃が急所に当たると 自分の攻撃が６段階目まで上がる。"
         },
         {
           "rank": 2,
-          "percentage": "2.5%",
-          "percentageValue": 2.5,
+          "percentage": "20.2%",
+          "percentageValue": 20.2,
           "nameJa": "いかく",
           "descriptionJa": "登場した時 相手の攻撃を１段階下げる。"
         },
@@ -326,42 +482,6 @@
           "rank": 7,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "alolan-ninetales",
-          "displayNameJa": "アローラキュウコン",
-          "types": [
-            "ice",
-            "fairy"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Alolan%20Ninetales.png"
-        },
-        {
-          "rank": 8,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "latias",
-          "displayNameJa": "ラティアス",
-          "types": [
-            "dragon",
-            "psychic"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
-        },
-        {
-          "rank": 9,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "garchomp",
-          "displayNameJa": "ガブリアス",
-          "types": [
-            "dragon",
-            "ground"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
-        },
-        {
-          "rank": 10,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "heatran",
           "displayNameJa": "ヒードラン",
           "types": [
@@ -369,6 +489,42 @@
             "steel"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "klefki",
+          "displayNameJa": "クレッフィ",
+          "types": [
+            "steel",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Klefki.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "salamence",
+          "displayNameJa": "ボーマンダ",
+          "types": [
+            "dragon",
+            "flying"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Salamence.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "basculegion-female",
+          "displayNameJa": "イダイトウ（メスのすがた）",
+          "types": [
+            "water",
+            "ghost"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Basculegion%20Female.png"
         }
       ]
     }

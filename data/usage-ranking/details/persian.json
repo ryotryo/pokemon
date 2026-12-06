@@ -10,8 +10,8 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Persian.png",
   "ranks": {
-    "Singles": 285,
-    "Doubles": 282
+    "Singles": 286,
+    "Doubles": 286
   },
   "usagePercentages": {
     "Singles": null,
@@ -87,40 +87,89 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 285,
+      "rank": 286,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "364"
+          "percentage": "96.0%",
+          "percentageValue": 96,
+          "moveId": "252"
         },
         {
           "rank": 2,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "369"
+          "percentage": "92.0%",
+          "percentageValue": 92,
+          "moveId": "343"
         },
         {
           "rank": 3,
-          "percentage": "100.0%",
-          "percentageValue": 100,
-          "moveId": "371"
+          "percentage": "92.0%",
+          "percentageValue": 92,
+          "moveId": "369"
         },
         {
           "rank": 4,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "76.0%",
+          "percentageValue": 76,
+          "moveId": "86"
+        },
+        {
+          "rank": 5,
+          "percentage": "24.0%",
+          "percentageValue": 24,
+          "moveId": "364"
+        },
+        {
+          "rank": 6,
+          "percentage": "12.0%",
+          "percentageValue": 12,
+          "moveId": "283"
+        },
+        {
+          "rank": 7,
+          "percentage": "4.0%",
+          "percentageValue": 4,
+          "moveId": "371"
+        },
+        {
+          "rank": 8,
+          "percentage": "4.0%",
+          "percentageValue": 4,
           "moveId": "885"
         }
       ],
-      "items": [],
+      "items": [
+        {
+          "rank": 1,
+          "percentage": "84.0%",
+          "percentageValue": 84,
+          "nameJa": "ノーマルジュエル"
+        },
+        {
+          "rank": 2,
+          "percentage": "12.0%",
+          "percentageValue": 12,
+          "nameJa": "きあいのタスキ"
+        }
+      ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "84.0%",
+          "percentageValue": 84,
+          "hp": 2,
+          "attack": 32,
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+        },
+        {
+          "rank": 2,
+          "percentage": "16.0%",
+          "percentageValue": 16,
           "hp": 0,
           "attack": 32,
           "defense": 2,
@@ -143,8 +192,15 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "100.0%",
-          "percentageValue": 100,
+          "percentage": "96.0%",
+          "percentageValue": 96,
+          "nameJa": "テクニシャン",
+          "descriptionJa": "威力が６０以下の技の威力が１．５倍になる。"
+        },
+        {
+          "rank": 2,
+          "percentage": "4.0%",
+          "percentageValue": 4,
           "nameJa": "きんちょうかん",
           "descriptionJa": "相手のきのみを 食べられなくさせる。"
         },
@@ -154,13 +210,6 @@
           "percentageValue": null,
           "nameJa": "じゅうなん",
           "descriptionJa": "まひ状態にならない。"
-        },
-        {
-          "rank": 2,
-          "percentage": null,
-          "percentageValue": null,
-          "nameJa": "テクニシャン",
-          "descriptionJa": "威力が６０以下の技の威力が１．５倍になる。"
         }
       ],
       "teammates": [
@@ -168,52 +217,63 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "garchomp",
-          "displayNameJa": "ガブリアス",
+          "pokemonId": "venusaur",
+          "displayNameJa": "フシギバナ",
           "types": [
-            "dragon",
-            "ground"
+            "grass",
+            "poison"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Garchomp.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Venusaur.png"
         },
         {
           "rank": 2,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "heatran",
-          "displayNameJa": "ヒードラン",
+          "pokemonId": "pidgeot",
+          "displayNameJa": "ピジョット",
           "types": [
-            "fire",
-            "steel"
+            "normal",
+            "flying"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Pidgeot.png"
         },
         {
           "rank": 3,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "primarina",
-          "displayNameJa": "アシレーヌ",
+          "pokemonId": "machamp",
+          "displayNameJa": "カイリキー",
           "types": [
-            "water",
-            "fairy"
+            "fighting"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Machamp.png"
         },
         {
           "rank": 4,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "golisopod",
-          "displayNameJa": "グソクムシャ",
+          "pokemonId": "gengar",
+          "displayNameJa": "ゲンガー",
           "types": [
-            "bug",
-            "water"
+            "ghost",
+            "poison"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golisopod.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Gengar.png"
         },
         {
           "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "rhyperior",
+          "displayNameJa": "ドサイドン",
+          "types": [
+            "ground",
+            "rock"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Rhyperior.png"
+        },
+        {
+          "rank": 6,
           "percentage": null,
           "percentageValue": null,
           "pokemonId": "regieleki",
@@ -222,11 +282,59 @@
             "electric"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Regieleki.png"
+        },
+        {
+          "rank": 7,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "blaziken",
+          "displayNameJa": "バシャーモ",
+          "types": [
+            "fire",
+            "fighting"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Blaziken.png"
+        },
+        {
+          "rank": 8,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "latios",
+          "displayNameJa": "ラティオス",
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "terrakion",
+          "displayNameJa": "テラキオン",
+          "types": [
+            "rock",
+            "fighting"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Terrakion.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "greninja-bond",
+          "displayNameJa": "ゲッコウガ",
+          "types": [
+            "water",
+            "dark"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Greninja%20Battle%20Bond.png"
         }
       ]
     },
     "Doubles": {
-      "rank": 282,
+      "rank": 286,
       "usagePercentage": null,
       "moves": [
         {
