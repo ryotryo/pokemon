@@ -5,6 +5,7 @@ type TacticVideo = {
   title: string;
   channel: string;
   publishedOn: string;
+  regulationEstimated?: boolean;
 };
 
 type BattleTactic = {

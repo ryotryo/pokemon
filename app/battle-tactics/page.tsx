@@ -101,6 +101,7 @@ function VideoRow({ video }: { video: TacticVideo }) {
         </span>
         <span className="block text-xs leading-4 text-slate-600">
           {video.channel} · <time dateTime={video.publishedOn}>{dateFormatter.format(new Date(video.publishedOn))}</time>
+          {video.regulationEstimated && " · レギュレーション推定"}
         </span>
       </span>
     </a>

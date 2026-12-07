@@ -80,8 +80,8 @@ jobs:
               ["mega-heatran-gliscor", /メガヒードラン/i, /グライオン/],
               ["dondozo-tatsugiri-costar-flamigo", /ヘイラッシャ|dondozo/i, /シャリタツ|tatsugiri/i, /カラミンゴ|flamigo/i],
               ["regidrago", /レジドラゴ|regidrago/i],
-              ["singles-mega-heatran", /メガヒードラン|mega heatran/i],
-              ["doubles-mega-heatran", /メガヒードラン|mega heatran/i],
+              ["singles-mega-heatran", /メガヒードラン|mega heatran/i, /^(?!.*(?:plain|regular|non-mega) heatran)/i],
+              ["doubles-mega-heatran", /メガヒードラン|mega heatran/i, /^(?!.*(?:plain|regular|non-mega) heatran)/i],
               ["bulky-mega-latias", /メガラティアス/i, /耐久|詰ませ/],
               ["mega-tatsugiri-singles", /メガシャリタツ/i],
             ];
@@ -90,17 +90,23 @@ jobs:
             for (const video of videos) {
               const title = video.title.normalize("NFKC");
               const singles = /シングル|\bsingles\b/i.test(title);
-              const doubles = /ダブル|\b(?:doubles|vgc)\b/i.test(title);
-              const regulation = title.match(/(?:レギュ(?:レーション)?|\breg(?:ulation)?(?: set)?)\s*M[-–]?([A-Z])\b/ig) ?? [];
+              const doubles = /ダブル|\b(?:doubles|vgc|pokemonvgc)\b/i.test(title);
+              const regulation = [...`${title}\n${video.description.normalize("NFKC")}`.matchAll(
+                /(?:レギュ(?:レーション)?|\breg(?:ulation)?(?: set)?)\s*M[-–]?([A-Z])\b/ig,
+              )].map(match => match[1].toUpperCase());
+              // M-D ranked battles run from Dec 2 to Mar 3 at 11:00 JST.
+              const date = Date.parse(video.publishedAt);
+              const duringMD = date >= Date.parse("2026-12-02T11:00:00+09:00")
+                && date < Date.parse("2027-03-03T11:00:00+09:00");
               const format = singles === doubles ? null : singles ? "singles" : "doubles";
               const matches = titleRules.flatMap(([id, ...patterns]) => {
                 const tactic = battleTactics.find(entry => entry.id === id);
                 return tactic?.format === format && tactic.regulation === "M-D"
                   && patterns.every(pattern => pattern.test(title)) ? [id] : [];
               });
-              if (regulation.length && regulation.every(value => /D$/i.test(value)) && matches.length === 1) {
+              if (duringMD && regulation.every(value => value === "D") && matches.length === 1) {
                 const publishedOn = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date(video.publishedAt));
-                approved.push({ tacticId: matches[0], youtubeId: video.videoId, title: video.title, channel: video.channel, publishedOn });
+                approved.push({ tacticId: matches[0], youtubeId: video.videoId, title: video.title, channel: video.channel, publishedOn, regulationEstimated: regulation.length === 0 });
               } else {
                 review.push(video);
               }

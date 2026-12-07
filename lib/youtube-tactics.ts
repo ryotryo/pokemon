@@ -23,7 +23,7 @@ export async function loadYouTubeTactics() {
       if (typeof video.publishedOn !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(video.publishedOn) || !Number.isFinite(Date.parse(video.publishedOn))) continue;
       if (!battleTactics.some(tactic => tactic.id === video.tacticId && tactic.format !== "unconfirmed")) continue;
       const items = byTactic.get(video.tacticId) ?? [];
-      items.push({ youtubeId: video.youtubeId, title: video.title, channel: video.channel, publishedOn: video.publishedOn });
+      items.push({ youtubeId: video.youtubeId, title: video.title, channel: video.channel, publishedOn: video.publishedOn, regulationEstimated: video.regulationEstimated === true });
       byTactic.set(video.tacticId, items);
       published.add(video.youtubeId);
     }
