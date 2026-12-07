@@ -46,7 +46,7 @@ export default async function BattleTacticsPage() {
             return (
               <article key={tactic.id} className="rounded-xl border border-slate-200 bg-white px-3 py-2">
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                  <h2 className="text-sm font-bold">{tactic.title}</h2>
+                  {!tactic.id.startsWith("youtube-") && <h2 className="text-sm font-bold">{tactic.title}</h2>}
                   <div className="flex flex-wrap items-center gap-1 text-xs font-semibold">
                     <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-slate-700">
                       {tactic.regulation}

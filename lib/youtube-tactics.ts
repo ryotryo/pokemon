@@ -17,23 +17,36 @@ export async function loadYouTubeTactics() {
 
     const published = new Set(battleTactics.flatMap(tactic => tactic.videos.map(video => video.youtubeId)));
     const byTactic = new Map<string, Video[]>();
+    const recent: typeof battleTactics = [];
     for (const video of snapshot.videos) {
       if (typeof video?.youtubeId !== "string" || !/^[\w-]{11}$/.test(video.youtubeId) || published.has(video.youtubeId)) continue;
       if (typeof video.title !== "string" || !video.title || typeof video.channel !== "string" || !video.channel) continue;
       if (typeof video.publishedOn !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(video.publishedOn) || !Number.isFinite(Date.parse(video.publishedOn))) continue;
-      if (!battleTactics.some(tactic => tactic.id === video.tacticId && tactic.format !== "unconfirmed")) continue;
-      const items = byTactic.get(video.tacticId) ?? [];
-      items.push({ youtubeId: video.youtubeId, title: video.title, channel: video.channel, publishedOn: video.publishedOn, regulationEstimated: video.regulationEstimated === true });
-      byTactic.set(video.tacticId, items);
+      const item: Video = { youtubeId: video.youtubeId, title: video.title, channel: video.channel, publishedOn: video.publishedOn, regulationEstimated: video.regulationEstimated === true };
+      if (video.tacticId === null) {
+        recent.push({
+          id: `youtube-${item.youtubeId}`,
+          title: item.title,
+          format: video.format === "singles" || video.format === "doubles" ? video.format : "unconfirmed",
+          regulation: "M-D",
+          regulationEvidence: item.regulationEstimated ? "inferred" : "explicit",
+          videos: [item],
+        });
+      } else {
+        if (!battleTactics.some(tactic => tactic.id === video.tacticId && tactic.format !== "unconfirmed")) continue;
+        const items = byTactic.get(video.tacticId) ?? [];
+        items.push(item);
+        byTactic.set(video.tacticId, items);
+      }
       published.add(video.youtubeId);
     }
 
     return {
       checkedAt: snapshot.checkedAt as string,
-      tactics: battleTactics.map(tactic => ({
+      tactics: [...recent, ...battleTactics.map(tactic => ({
         ...tactic,
         videos: [...tactic.videos, ...(byTactic.get(tactic.id) ?? [])],
-      })),
+      }))],
     };
   } catch {
     return null;
