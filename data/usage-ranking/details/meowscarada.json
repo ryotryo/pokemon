@@ -102,50 +102,50 @@
         },
         {
           "rank": 2,
-          "percentage": "89.3%",
-          "percentageValue": 89.3,
+          "percentage": "89.1%",
+          "percentageValue": 89.1,
           "moveId": "870"
         },
         {
           "rank": 3,
-          "percentage": "59.9%",
-          "percentageValue": 59.9,
+          "percentage": "60.1%",
+          "percentageValue": 60.1,
           "moveId": "369"
         },
         {
           "rank": 4,
-          "percentage": "54.6%",
-          "percentageValue": 54.6,
+          "percentage": "54.9%",
+          "percentageValue": 54.9,
           "moveId": "282"
         },
         {
           "rank": 5,
-          "percentage": "22.1%",
-          "percentageValue": 22.1,
+          "percentage": "22.0%",
+          "percentageValue": 22,
           "moveId": "389"
         },
         {
           "rank": 6,
-          "percentage": "21.7%",
-          "percentageValue": 21.7,
+          "percentage": "21.3%",
+          "percentageValue": 21.3,
           "moveId": "67"
         },
         {
           "rank": 7,
-          "percentage": "18.5%",
-          "percentageValue": 18.5,
+          "percentage": "18.6%",
+          "percentageValue": 18.6,
           "moveId": "9"
         },
         {
           "rank": 8,
-          "percentage": "9.0%",
-          "percentageValue": 9,
+          "percentage": "8.8%",
+          "percentageValue": 8.8,
           "moveId": "492"
         },
         {
           "rank": 9,
-          "percentage": "5.8%",
-          "percentageValue": 5.8,
+          "percentage": "5.7%",
+          "percentageValue": 5.7,
           "moveId": "390"
         },
         {
@@ -176,8 +176,8 @@
         },
         {
           "rank": 4,
-          "percentage": "15.7%",
-          "percentageValue": 15.7,
+          "percentage": "15.6%",
+          "percentageValue": 15.6,
           "nameJa": "いのちのたま"
         },
         {
@@ -208,20 +208,20 @@
           "rank": 9,
           "percentage": "0.2%",
           "percentageValue": 0.2,
-          "nameJa": "ちからのハチマキ"
+          "nameJa": "オボンのみ"
         },
         {
           "rank": 10,
           "percentage": "0.2%",
           "percentageValue": 0.2,
-          "nameJa": "オボンのみ"
+          "nameJa": "ちからのハチマキ"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "66.0%",
-          "percentageValue": 66,
+          "percentage": "65.9%",
+          "percentageValue": 65.9,
           "hp": 2,
           "attack": 32,
           "defense": 0,
@@ -248,11 +248,11 @@
           "percentageValue": 4.9,
           "hp": 0,
           "attack": 32,
-          "defense": 1,
+          "defense": 0,
           "specialAttack": 0,
-          "specialDefense": 1,
+          "specialDefense": 2,
           "speed": 32,
-          "raw": "HP 0 / Atk 32 / Def 1 / SpA 0 / SpD 1 / Spe 32"
+          "raw": "HP 0 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 32"
         },
         {
           "rank": 4,
@@ -260,11 +260,11 @@
           "percentageValue": 4.9,
           "hp": 0,
           "attack": 32,
-          "defense": 0,
+          "defense": 1,
           "specialAttack": 0,
-          "specialDefense": 2,
+          "specialDefense": 1,
           "speed": 32,
-          "raw": "HP 0 / Atk 32 / Def 0 / SpA 0 / SpD 2 / Spe 32"
+          "raw": "HP 0 / Atk 32 / Def 1 / SpA 0 / SpD 1 / Spe 32"
         },
         {
           "rank": 5,
@@ -424,15 +424,15 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "93.8%",
-          "percentageValue": 93.8,
+          "percentage": "93.9%",
+          "percentageValue": 93.9,
           "nameJa": "へんげんじざい",
           "descriptionJa": "登場するたび １回だけ 自分が出す技と同じタイプに変化する。"
         },
         {
           "rank": 2,
-          "percentage": "6.2%",
-          "percentageValue": 6.2,
+          "percentage": "6.1%",
+          "percentageValue": 6.1,
           "nameJa": "しんりょく",
           "descriptionJa": "ＨＰが最大ＨＰの１／３以下になると くさタイプの技の威力が１．５倍になる。"
         }
@@ -478,18 +478,6 @@
           "rank": 4,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "heatran",
-          "displayNameJa": "ヒードラン",
-          "types": [
-            "fire",
-            "steel"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
-        },
-        {
-          "rank": 5,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "salamence",
           "displayNameJa": "ボーマンダ",
           "types": [
@@ -497,6 +485,18 @@
             "flying"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Salamence.png"
+        },
+        {
+          "rank": 5,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "heatran",
+          "displayNameJa": "ヒードラン",
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
         },
         {
           "rank": 6,
@@ -513,13 +513,13 @@
           "rank": 7,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "latias",
-          "displayNameJa": "ラティアス",
+          "pokemonId": "lucario",
+          "displayNameJa": "ルカリオ",
           "types": [
-            "dragon",
-            "psychic"
+            "fighting",
+            "steel"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Lucario.png"
         },
         {
           "rank": 8,
@@ -537,6 +537,18 @@
           "rank": 9,
           "percentage": null,
           "percentageValue": null,
+          "pokemonId": "latias",
+          "displayNameJa": "ラティアス",
+          "types": [
+            "dragon",
+            "psychic"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latias.png"
+        },
+        {
+          "rank": 10,
+          "percentage": null,
+          "percentageValue": null,
           "pokemonId": "latios",
           "displayNameJa": "ラティオス",
           "types": [
@@ -544,18 +556,6 @@
             "psychic"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Latios.png"
-        },
-        {
-          "rank": 10,
-          "percentage": null,
-          "percentageValue": null,
-          "pokemonId": "lucario",
-          "displayNameJa": "ルカリオ",
-          "types": [
-            "fighting",
-            "steel"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Lucario.png"
         }
       ]
     },
@@ -571,8 +571,8 @@
         },
         {
           "rank": 2,
-          "percentage": "63.5%",
-          "percentageValue": 63.5,
+          "percentage": "63.7%",
+          "percentageValue": 63.7,
           "moveId": "282"
         },
         {
@@ -583,20 +583,20 @@
         },
         {
           "rank": 4,
-          "percentage": "40.6%",
-          "percentageValue": 40.6,
+          "percentage": "40.4%",
+          "percentageValue": 40.4,
           "moveId": "369"
         },
         {
           "rank": 5,
-          "percentage": "26.0%",
-          "percentageValue": 26,
+          "percentage": "26.3%",
+          "percentageValue": 26.3,
           "moveId": "67"
         },
         {
           "rank": 6,
-          "percentage": "22.0%",
-          "percentageValue": 22,
+          "percentage": "22.3%",
+          "percentageValue": 22.3,
           "moveId": "583"
         },
         {
@@ -607,46 +607,46 @@
         },
         {
           "rank": 8,
-          "percentage": "15.7%",
-          "percentageValue": 15.7,
+          "percentage": "15.5%",
+          "percentageValue": 15.5,
           "moveId": "389"
         },
         {
           "rank": 9,
-          "percentage": "10.5%",
-          "percentageValue": 10.5,
+          "percentage": "10.3%",
+          "percentageValue": 10.3,
           "moveId": "675"
         },
         {
           "rank": 10,
-          "percentage": "9.6%",
-          "percentageValue": 9.6,
+          "percentage": "9.5%",
+          "percentageValue": 9.5,
           "moveId": "280"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "35.1%",
-          "percentageValue": 35.1,
+          "percentage": "35.5%",
+          "percentageValue": 35.5,
           "nameJa": "こだわりハチマキ"
         },
         {
           "rank": 2,
-          "percentage": "18.6%",
-          "percentageValue": 18.6,
+          "percentage": "18.7%",
+          "percentageValue": 18.7,
           "nameJa": "きあいのタスキ"
         },
         {
           "rank": 3,
-          "percentage": "17.6%",
-          "percentageValue": 17.6,
+          "percentage": "17.3%",
+          "percentageValue": 17.3,
           "nameJa": "こだわりスカーフ"
         },
         {
           "rank": 4,
-          "percentage": "13.5%",
-          "percentageValue": 13.5,
+          "percentage": "13.3%",
+          "percentageValue": 13.3,
           "nameJa": "いのちのたま"
         },
         {
@@ -657,8 +657,8 @@
         },
         {
           "rank": 6,
-          "percentage": "1.6%",
-          "percentageValue": 1.6,
+          "percentage": "1.7%",
+          "percentageValue": 1.7,
           "nameJa": "こうかくレンズ"
         },
         {
@@ -677,13 +677,13 @@
           "rank": 9,
           "percentage": "0.7%",
           "percentageValue": 0.7,
-          "nameJa": "ちからのハチマキ"
+          "nameJa": "オボンのみ"
         },
         {
           "rank": 10,
           "percentage": "0.7%",
           "percentageValue": 0.7,
-          "nameJa": "オボンのみ"
+          "nameJa": "ちからのハチマキ"
         }
       ],
       "spreads": [
@@ -725,8 +725,8 @@
         },
         {
           "rank": 4,
-          "percentage": "3.6%",
-          "percentageValue": 3.6,
+          "percentage": "3.7%",
+          "percentageValue": 3.7,
           "hp": 0,
           "attack": 32,
           "defense": 1,
@@ -773,8 +773,8 @@
         },
         {
           "rank": 8,
-          "percentage": "0.7%",
-          "percentageValue": 0.7,
+          "percentage": "0.8%",
+          "percentageValue": 0.8,
           "hp": 1,
           "attack": 32,
           "defense": 3,
@@ -811,16 +811,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "66.7%",
-          "percentageValue": 66.7,
+          "percentage": "66.8%",
+          "percentageValue": 66.8,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "27.0%",
-          "percentageValue": 27,
+          "percentage": "26.8%",
+          "percentageValue": 26.8,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
@@ -859,8 +859,8 @@
         },
         {
           "rank": 7,
-          "percentage": "0.6%",
-          "percentageValue": 0.6,
+          "percentage": "0.7%",
+          "percentageValue": 0.7,
           "nameJa": "やんちゃ",
           "statUp": "こうげき",
           "statDown": "とくぼう"
@@ -893,15 +893,15 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "90.5%",
-          "percentageValue": 90.5,
+          "percentage": "90.4%",
+          "percentageValue": 90.4,
           "nameJa": "へんげんじざい",
           "descriptionJa": "登場するたび １回だけ 自分が出す技と同じタイプに変化する。"
         },
         {
           "rank": 2,
-          "percentage": "9.5%",
-          "percentageValue": 9.5,
+          "percentage": "9.6%",
+          "percentageValue": 9.6,
           "nameJa": "しんりょく",
           "descriptionJa": "ＨＰが最大ＨＰの１／３以下になると くさタイプの技の威力が１．５倍になる。"
         }
@@ -959,18 +959,6 @@
           "rank": 5,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "heatran",
-          "displayNameJa": "ヒードラン",
-          "types": [
-            "fire",
-            "steel"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
-        },
-        {
-          "rank": 6,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "primarina",
           "displayNameJa": "アシレーヌ",
           "types": [
@@ -978,6 +966,18 @@
             "fairy"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
+        },
+        {
+          "rank": 6,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "heatran",
+          "displayNameJa": "ヒードラン",
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Heatran.png"
         },
         {
           "rank": 7,
