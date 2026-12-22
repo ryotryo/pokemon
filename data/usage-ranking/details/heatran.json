@@ -91,8 +91,8 @@
         },
         {
           "rank": 2,
-          "percentage": "74.2%",
-          "percentageValue": 74.2,
+          "percentage": "74.4%",
+          "percentageValue": 74.4,
           "moveId": "430"
         },
         {
@@ -109,20 +109,20 @@
         },
         {
           "rank": 5,
-          "percentage": "31.6%",
-          "percentageValue": 31.6,
+          "percentage": "31.8%",
+          "percentageValue": 31.8,
           "moveId": "408"
         },
         {
           "rank": 6,
-          "percentage": "30.9%",
-          "percentageValue": 30.9,
+          "percentage": "31.0%",
+          "percentageValue": 31,
           "moveId": "436"
         },
         {
           "rank": 7,
-          "percentage": "22.0%",
-          "percentageValue": 22,
+          "percentage": "21.9%",
+          "percentageValue": 21.9,
           "moveId": "53"
         },
         {
@@ -133,28 +133,28 @@
         },
         {
           "rank": 9,
-          "percentage": "10.7%",
-          "percentageValue": 10.7,
+          "percentage": "10.6%",
+          "percentageValue": 10.6,
           "moveId": "182"
         },
         {
           "rank": 10,
-          "percentage": "10.5%",
-          "percentageValue": 10.5,
+          "percentage": "10.4%",
+          "percentageValue": 10.4,
           "moveId": "269"
         }
       ],
       "items": [
         {
           "rank": 1,
-          "percentage": "63.5%",
-          "percentageValue": 63.5,
+          "percentage": "63.6%",
+          "percentageValue": 63.6,
           "nameJa": "ふうせん"
         },
         {
           "rank": 2,
-          "percentage": "15.3%",
-          "percentageValue": 15.3,
+          "percentage": "15.1%",
+          "percentageValue": 15.1,
           "nameJa": "たべのこし"
         },
         {
@@ -209,8 +209,8 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "18.5%",
-          "percentageValue": 18.5,
+          "percentage": "18.8%",
+          "percentageValue": 18.8,
           "hp": 32,
           "attack": 0,
           "defense": 0,
@@ -285,11 +285,11 @@
           "percentageValue": 1.7,
           "hp": 32,
           "attack": 0,
-          "defense": 0,
-          "specialAttack": 0,
-          "specialDefense": 32,
-          "speed": 2,
-          "raw": "HP 32 / Atk 0 / Def 0 / SpA 0 / SpD 32 / Spe 2"
+          "defense": 2,
+          "specialAttack": 32,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 2 / SpA 32 / SpD 0 / Spe 0"
         },
         {
           "rank": 8,
@@ -297,11 +297,11 @@
           "percentageValue": 1.7,
           "hp": 32,
           "attack": 0,
-          "defense": 2,
-          "specialAttack": 32,
-          "specialDefense": 0,
-          "speed": 0,
-          "raw": "HP 32 / Atk 0 / Def 2 / SpA 32 / SpD 0 / Spe 0"
+          "defense": 0,
+          "specialAttack": 0,
+          "specialDefense": 32,
+          "speed": 2,
+          "raw": "HP 32 / Atk 0 / Def 0 / SpA 0 / SpD 32 / Spe 2"
         },
         {
           "rank": 9,
@@ -331,16 +331,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "67.1%",
-          "percentageValue": 67.1,
+          "percentage": "67.3%",
+          "percentageValue": 67.3,
           "nameJa": "ひかえめ",
           "statUp": "とくこう",
           "statDown": "こうげき"
         },
         {
           "rank": 2,
-          "percentage": "17.4%",
-          "percentageValue": 17.4,
+          "percentage": "17.2%",
+          "percentageValue": 17.2,
           "nameJa": "おだやか",
           "statUp": "とくぼう",
           "statDown": "こうげき"
@@ -413,15 +413,15 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "88.4%",
-          "percentageValue": 88.4,
+          "percentage": "88.3%",
+          "percentageValue": 88.3,
           "nameJa": "もらいび",
           "descriptionJa": "ほのおタイプの技が効かず 自分はほのお威力アップ状態になる。"
         },
         {
           "rank": 2,
-          "percentage": "11.6%",
-          "percentageValue": 11.6,
+          "percentage": "11.7%",
+          "percentageValue": 11.7,
           "nameJa": "ほのおのからだ",
           "descriptionJa": "接触技を受けると ３０％の確率で 相手をやけど状態にする。"
         }
@@ -431,18 +431,6 @@
           "rank": 1,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "primarina",
-          "displayNameJa": "アシレーヌ",
-          "types": [
-            "water",
-            "fairy"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
-        },
-        {
-          "rank": 2,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "golisopod",
           "displayNameJa": "グソクムシャ",
           "types": [
@@ -450,6 +438,18 @@
             "water"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golisopod.png"
+        },
+        {
+          "rank": 2,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "primarina",
+          "displayNameJa": "アシレーヌ",
+          "types": [
+            "water",
+            "fairy"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Primarina.png"
         },
         {
           "rank": 3,
@@ -554,14 +554,14 @@
       "moves": [
         {
           "rank": 1,
-          "percentage": "96.7%",
-          "percentageValue": 96.7,
+          "percentage": "96.6%",
+          "percentageValue": 96.6,
           "moveId": "414"
         },
         {
           "rank": 2,
-          "percentage": "92.3%",
-          "percentageValue": 92.3,
+          "percentage": "92.2%",
+          "percentageValue": 92.2,
           "moveId": "182"
         },
         {
@@ -590,8 +590,8 @@
         },
         {
           "rank": 7,
-          "percentage": "11.9%",
-          "percentageValue": 11.9,
+          "percentage": "12.0%",
+          "percentageValue": 12,
           "moveId": "408"
         },
         {
@@ -616,20 +616,20 @@
       "items": [
         {
           "rank": 1,
-          "percentage": "55.0%",
-          "percentageValue": 55,
+          "percentage": "55.2%",
+          "percentageValue": 55.2,
           "nameJa": "シュカのみ"
         },
         {
           "rank": 2,
-          "percentage": "19.4%",
-          "percentageValue": 19.4,
+          "percentage": "19.2%",
+          "percentageValue": 19.2,
           "nameJa": "ヒードラナイト"
         },
         {
           "rank": 3,
-          "percentage": "9.4%",
-          "percentageValue": 9.4,
+          "percentage": "9.3%",
+          "percentageValue": 9.3,
           "nameJa": "いのちのたま"
         },
         {
@@ -646,8 +646,8 @@
         },
         {
           "rank": 6,
-          "percentage": "2.9%",
-          "percentageValue": 2.9,
+          "percentage": "3.0%",
+          "percentageValue": 3,
           "nameJa": "ふうせん"
         },
         {
@@ -678,8 +678,8 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "11.9%",
-          "percentageValue": 11.9,
+          "percentage": "12.0%",
+          "percentageValue": 12,
           "hp": 32,
           "attack": 0,
           "defense": 0,
@@ -726,20 +726,8 @@
         },
         {
           "rank": 5,
-          "percentage": "2.6%",
-          "percentageValue": 2.6,
-          "hp": 32,
-          "attack": 0,
-          "defense": 0,
-          "specialAttack": 32,
-          "specialDefense": 2,
-          "speed": 0,
-          "raw": "HP 32 / Atk 0 / Def 0 / SpA 32 / SpD 2 / Spe 0"
-        },
-        {
-          "rank": 6,
-          "percentage": "2.6%",
-          "percentageValue": 2.6,
+          "percentage": "2.7%",
+          "percentageValue": 2.7,
           "hp": 27,
           "attack": 0,
           "defense": 0,
@@ -747,6 +735,18 @@
           "specialDefense": 0,
           "speed": 11,
           "raw": "HP 27 / Atk 0 / Def 0 / SpA 28 / SpD 0 / Spe 11"
+        },
+        {
+          "rank": 6,
+          "percentage": "2.7%",
+          "percentageValue": 2.7,
+          "hp": 32,
+          "attack": 0,
+          "defense": 0,
+          "specialAttack": 32,
+          "specialDefense": 2,
+          "speed": 0,
+          "raw": "HP 32 / Atk 0 / Def 0 / SpA 32 / SpD 2 / Spe 0"
         },
         {
           "rank": 7,
