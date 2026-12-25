@@ -10,7 +10,7 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Conkeldurr.png",
   "ranks": {
-    "Singles": 104,
+    "Singles": 105,
     "Doubles": 105
   },
   "usagePercentages": {
@@ -82,13 +82,13 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 104,
+      "rank": 105,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "89.4%",
-          "percentageValue": 89.4,
+          "percentage": "89.3%",
+          "percentageValue": 89.3,
           "moveId": "183"
         },
         {
@@ -105,14 +105,14 @@
         },
         {
           "rank": 4,
-          "percentage": "50.0%",
-          "percentageValue": 50,
+          "percentage": "50.1%",
+          "percentageValue": 50.1,
           "moveId": "7"
         },
         {
           "rank": 5,
-          "percentage": "40.3%",
-          "percentageValue": 40.3,
+          "percentage": "40.6%",
+          "percentageValue": 40.6,
           "moveId": "9"
         },
         {
@@ -129,8 +129,8 @@
         },
         {
           "rank": 8,
-          "percentage": "7.6%",
-          "percentageValue": 7.6,
+          "percentage": "7.5%",
+          "percentageValue": 7.5,
           "moveId": "398"
         },
         {
@@ -149,20 +149,20 @@
       "items": [
         {
           "rank": 1,
-          "percentage": "59.2%",
-          "percentageValue": 59.2,
+          "percentage": "59.0%",
+          "percentageValue": 59,
           "nameJa": "かえんだま"
         },
         {
           "rank": 2,
-          "percentage": "16.8%",
-          "percentageValue": 16.8,
+          "percentage": "16.7%",
+          "percentageValue": 16.7,
           "nameJa": "とつげきチョッキ"
         },
         {
           "rank": 3,
-          "percentage": "14.2%",
-          "percentageValue": 14.2,
+          "percentage": "14.4%",
+          "percentageValue": 14.4,
           "nameJa": "いのちのたま"
         },
         {
@@ -191,8 +191,8 @@
         },
         {
           "rank": 8,
-          "percentage": "1.4%",
-          "percentageValue": 1.4,
+          "percentage": "1.3%",
+          "percentageValue": 1.3,
           "nameJa": "くろおび"
         },
         {
@@ -203,16 +203,16 @@
         },
         {
           "rank": 10,
-          "percentage": "0.2%",
-          "percentageValue": 0.2,
+          "percentage": "0.3%",
+          "percentageValue": 0.3,
           "nameJa": "たべのこし"
         }
       ],
       "spreads": [
         {
           "rank": 1,
-          "percentage": "19.4%",
-          "percentageValue": 19.4,
+          "percentage": "19.3%",
+          "percentageValue": 19.3,
           "hp": 32,
           "attack": 32,
           "defense": 2,
@@ -223,8 +223,8 @@
         },
         {
           "rank": 2,
-          "percentage": "11.5%",
-          "percentageValue": 11.5,
+          "percentage": "11.4%",
+          "percentageValue": 11.4,
           "hp": 32,
           "attack": 32,
           "defense": 0,
@@ -265,9 +265,9 @@
           "attack": 32,
           "defense": 0,
           "specialAttack": 0,
-          "specialDefense": 32,
-          "speed": 0,
-          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 32 / Spe 0"
+          "specialDefense": 0,
+          "speed": 32,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
         },
         {
           "rank": 6,
@@ -277,9 +277,9 @@
           "attack": 32,
           "defense": 0,
           "specialAttack": 0,
-          "specialDefense": 0,
-          "speed": 32,
-          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 0 / Spe 32"
+          "specialDefense": 32,
+          "speed": 0,
+          "raw": "HP 2 / Atk 32 / Def 0 / SpA 0 / SpD 32 / Spe 0"
         },
         {
           "rank": 7,
@@ -295,8 +295,8 @@
         },
         {
           "rank": 8,
-          "percentage": "1.9%",
-          "percentageValue": 1.9,
+          "percentage": "2.0%",
+          "percentageValue": 2,
           "hp": 31,
           "attack": 32,
           "defense": 0,
@@ -309,18 +309,6 @@
           "rank": 9,
           "percentage": "1.8%",
           "percentageValue": 1.8,
-          "hp": 31,
-          "attack": 32,
-          "defense": 3,
-          "specialAttack": 0,
-          "specialDefense": 0,
-          "speed": 0,
-          "raw": "HP 31 / Atk 32 / Def 3 / SpA 0 / SpD 0 / Spe 0"
-        },
-        {
-          "rank": 10,
-          "percentage": "1.8%",
-          "percentageValue": 1.8,
           "hp": 0,
           "attack": 32,
           "defense": 2,
@@ -328,21 +316,33 @@
           "specialDefense": 32,
           "speed": 0,
           "raw": "HP 0 / Atk 32 / Def 2 / SpA 0 / SpD 32 / Spe 0"
+        },
+        {
+          "rank": 10,
+          "percentage": "1.8%",
+          "percentageValue": 1.8,
+          "hp": 31,
+          "attack": 32,
+          "defense": 3,
+          "specialAttack": 0,
+          "specialDefense": 0,
+          "speed": 0,
+          "raw": "HP 31 / Atk 32 / Def 3 / SpA 0 / SpD 0 / Spe 0"
         }
       ],
       "natures": [
         {
           "rank": 1,
-          "percentage": "86.0%",
-          "percentageValue": 86,
+          "percentage": "85.9%",
+          "percentageValue": 85.9,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "7.9%",
-          "percentageValue": 7.9,
+          "percentage": "8.0%",
+          "percentageValue": 8,
           "nameJa": "ゆうかん",
           "statUp": "こうげき",
           "statDown": "すばやさ"
@@ -365,8 +365,8 @@
         },
         {
           "rank": 5,
-          "percentage": "1.4%",
-          "percentageValue": 1.4,
+          "percentage": "1.3%",
+          "percentageValue": 1.3,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
@@ -422,15 +422,15 @@
         },
         {
           "rank": 2,
-          "percentage": "25.8%",
-          "percentageValue": 25.8,
+          "percentage": "25.7%",
+          "percentageValue": 25.7,
           "nameJa": "てつのこぶし",
           "descriptionJa": "パンチの技の威力が１．２倍になる。"
         },
         {
           "rank": 3,
-          "percentage": "10.6%",
-          "percentageValue": 10.6,
+          "percentage": "10.7%",
+          "percentageValue": 10.7,
           "nameJa": "ちからずく",
           "descriptionJa": "攻撃の追加効果はなくなるが １．３倍の威力で技を出すことができる。"
         }
@@ -563,8 +563,8 @@
       "moves": [
         {
           "rank": 1,
-          "percentage": "69.8%",
-          "percentageValue": 69.8,
+          "percentage": "70.0%",
+          "percentageValue": 70,
           "moveId": "409"
         },
         {
@@ -587,8 +587,8 @@
         },
         {
           "rank": 5,
-          "percentage": "28.7%",
-          "percentageValue": 28.7,
+          "percentage": "28.6%",
+          "percentageValue": 28.6,
           "moveId": "469"
         },
         {
@@ -599,21 +599,21 @@
         },
         {
           "rank": 7,
-          "percentage": "24.8%",
-          "percentageValue": 24.8,
+          "percentage": "24.7%",
+          "percentageValue": 24.7,
           "moveId": "263"
         },
         {
           "rank": 8,
-          "percentage": "23.8%",
-          "percentageValue": 23.8,
-          "moveId": "370"
+          "percentage": "23.5%",
+          "percentageValue": 23.5,
+          "moveId": "182"
         },
         {
           "rank": 9,
           "percentage": "23.5%",
           "percentageValue": 23.5,
-          "moveId": "182"
+          "moveId": "370"
         },
         {
           "rank": 10,
@@ -625,14 +625,14 @@
       "items": [
         {
           "rank": 1,
-          "percentage": "77.4%",
-          "percentageValue": 77.4,
+          "percentage": "77.3%",
+          "percentageValue": 77.3,
           "nameJa": "かえんだま"
         },
         {
           "rank": 2,
-          "percentage": "9.2%",
-          "percentageValue": 9.2,
+          "percentage": "9.3%",
+          "percentageValue": 9.3,
           "nameJa": "いのちのたま"
         },
         {
@@ -643,8 +643,8 @@
         },
         {
           "rank": 4,
-          "percentage": "1.4%",
-          "percentageValue": 1.4,
+          "percentage": "1.3%",
+          "percentageValue": 1.3,
           "nameJa": "こだわりハチマキ"
         },
         {
@@ -655,8 +655,8 @@
         },
         {
           "rank": 6,
-          "percentage": "0.9%",
-          "percentageValue": 0.9,
+          "percentage": "1.0%",
+          "percentageValue": 1,
           "nameJa": "くろおび"
         },
         {
@@ -687,8 +687,8 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "33.9%",
-          "percentageValue": 33.9,
+          "percentage": "34.1%",
+          "percentageValue": 34.1,
           "hp": 32,
           "attack": 32,
           "defense": 0,
@@ -699,8 +699,8 @@
         },
         {
           "rank": 2,
-          "percentage": "13.5%",
-          "percentageValue": 13.5,
+          "percentage": "13.4%",
+          "percentageValue": 13.4,
           "hp": 32,
           "attack": 32,
           "defense": 2,
@@ -735,8 +735,8 @@
         },
         {
           "rank": 5,
-          "percentage": "2.4%",
-          "percentageValue": 2.4,
+          "percentage": "2.3%",
+          "percentageValue": 2.3,
           "hp": 32,
           "attack": 30,
           "defense": 0,
@@ -841,8 +841,8 @@
         },
         {
           "rank": 5,
-          "percentage": "0.7%",
-          "percentageValue": 0.7,
+          "percentage": "0.8%",
+          "percentageValue": 0.8,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
@@ -891,8 +891,8 @@
       "abilities": [
         {
           "rank": 1,
-          "percentage": "79.7%",
-          "percentageValue": 79.7,
+          "percentage": "79.6%",
+          "percentageValue": 79.6,
           "nameJa": "こんじょう",
           "descriptionJa": "状態異常の時 攻撃が１．５倍になる。 やけど状態による物理技のダメージが 半減される効果は無視する。"
         },
@@ -905,8 +905,8 @@
         },
         {
           "rank": 3,
-          "percentage": "6.3%",
-          "percentageValue": 6.3,
+          "percentage": "6.4%",
+          "percentageValue": 6.4,
           "nameJa": "ちからずく",
           "descriptionJa": "攻撃の追加効果はなくなるが １．３倍の威力で技を出すことができる。"
         }
@@ -999,18 +999,6 @@
           "rank": 8,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "kingambit",
-          "displayNameJa": "ドドゲザン",
-          "types": [
-            "dark",
-            "steel"
-          ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kingambit.png"
-        },
-        {
-          "rank": 9,
-          "percentage": null,
-          "percentageValue": null,
           "pokemonId": "golisopod",
           "displayNameJa": "グソクムシャ",
           "types": [
@@ -1018,6 +1006,18 @@
             "water"
           ],
           "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Golisopod.png"
+        },
+        {
+          "rank": 9,
+          "percentage": null,
+          "percentageValue": null,
+          "pokemonId": "kingambit",
+          "displayNameJa": "ドドゲザン",
+          "types": [
+            "dark",
+            "steel"
+          ],
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Kingambit.png"
         },
         {
           "rank": 10,
