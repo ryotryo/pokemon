@@ -11,7 +11,7 @@
   ],
   "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Terrakion.png",
   "ranks": {
-    "Singles": 80,
+    "Singles": 81,
     "Doubles": 47
   },
   "usagePercentages": {
@@ -76,55 +76,55 @@
   ],
   "formats": {
     "Singles": {
-      "rank": 80,
+      "rank": 81,
       "usagePercentage": null,
       "moves": [
         {
           "rank": 1,
-          "percentage": "90.1%",
-          "percentageValue": 90.1,
+          "percentage": "90.0%",
+          "percentageValue": 90,
           "moveId": "89"
         },
         {
           "rank": 2,
-          "percentage": "81.7%",
-          "percentageValue": 81.7,
+          "percentage": "81.5%",
+          "percentageValue": 81.5,
           "moveId": "457"
         },
         {
           "rank": 3,
-          "percentage": "69.6%",
-          "percentageValue": 69.6,
+          "percentage": "69.3%",
+          "percentageValue": 69.3,
           "moveId": "370"
         },
         {
           "rank": 4,
-          "percentage": "39.5%",
-          "percentageValue": 39.5,
+          "percentage": "39.7%",
+          "percentageValue": 39.7,
           "moveId": "442"
         },
         {
           "rank": 5,
-          "percentage": "32.5%",
-          "percentageValue": 32.5,
+          "percentage": "32.8%",
+          "percentageValue": 32.8,
           "moveId": "533"
         },
         {
           "rank": 6,
-          "percentage": "15.6%",
-          "percentageValue": 15.6,
-          "moveId": "350"
-        },
-        {
-          "rank": 7,
-          "percentage": "15.5%",
-          "percentageValue": 15.5,
+          "percentage": "15.4%",
+          "percentageValue": 15.4,
           "moveId": "157"
         },
         {
+          "rank": 7,
+          "percentage": "15.4%",
+          "percentageValue": 15.4,
+          "moveId": "350"
+        },
+        {
           "rank": 8,
-          "percentage": "11.0%",
-          "percentageValue": 11,
+          "percentage": "11.3%",
+          "percentageValue": 11.3,
           "moveId": "444"
         },
         {
@@ -143,14 +143,14 @@
       "items": [
         {
           "rank": 1,
-          "percentage": "60.2%",
-          "percentageValue": 60.2,
+          "percentage": "59.8%",
+          "percentageValue": 59.8,
           "nameJa": "こだわりハチマキ"
         },
         {
           "rank": 2,
-          "percentage": "16.6%",
-          "percentageValue": 16.6,
+          "percentage": "16.7%",
+          "percentageValue": 16.7,
           "nameJa": "こだわりスカーフ"
         },
         {
@@ -161,8 +161,8 @@
         },
         {
           "rank": 4,
-          "percentage": "6.1%",
-          "percentageValue": 6.1,
+          "percentage": "6.2%",
+          "percentageValue": 6.2,
           "nameJa": "いのちのたま"
         },
         {
@@ -191,8 +191,8 @@
         },
         {
           "rank": 9,
-          "percentage": "0.4%",
-          "percentageValue": 0.4,
+          "percentage": "0.5%",
+          "percentageValue": 0.5,
           "nameJa": "ちからのハチマキ"
         },
         {
@@ -205,8 +205,8 @@
       "spreads": [
         {
           "rank": 1,
-          "percentage": "64.8%",
-          "percentageValue": 64.8,
+          "percentage": "65.0%",
+          "percentageValue": 65,
           "hp": 2,
           "attack": 32,
           "defense": 0,
@@ -217,8 +217,8 @@
         },
         {
           "rank": 2,
-          "percentage": "17.8%",
-          "percentageValue": 17.8,
+          "percentage": "17.5%",
+          "percentageValue": 17.5,
           "hp": 1,
           "attack": 32,
           "defense": 1,
@@ -265,8 +265,8 @@
         },
         {
           "rank": 6,
-          "percentage": "0.7%",
-          "percentageValue": 0.7,
+          "percentage": "0.8%",
+          "percentageValue": 0.8,
           "hp": 0,
           "attack": 32,
           "defense": 2,
@@ -289,8 +289,8 @@
         },
         {
           "rank": 8,
-          "percentage": "0.4%",
-          "percentageValue": 0.4,
+          "percentage": "0.5%",
+          "percentageValue": 0.5,
           "hp": 9,
           "attack": 32,
           "defense": 0,
@@ -327,16 +327,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "80.9%",
-          "percentageValue": 80.9,
+          "percentage": "80.8%",
+          "percentageValue": 80.8,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "18.4%",
-          "percentageValue": 18.4,
+          "percentage": "18.5%",
+          "percentageValue": 18.5,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
@@ -367,8 +367,8 @@
         },
         {
           "rank": 6,
-          "percentage": "0.1%",
-          "percentageValue": 0.1,
+          "percentage": "0.0%",
+          "percentageValue": 0,
           "nameJa": "せっかち",
           "statUp": "すばやさ",
           "statDown": "ぼうぎょ"
@@ -528,12 +528,13 @@
           "rank": 10,
           "percentage": null,
           "percentageValue": null,
-          "pokemonId": "hippowdon",
-          "displayNameJa": "カバルドン",
+          "pokemonId": "greninja-bond",
+          "displayNameJa": "ゲッコウガ",
           "types": [
-            "ground"
+            "water",
+            "dark"
           ],
-          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Hippowdon.png"
+          "sprite": "https://championsbattledata.com/pokemon_champions_assets/pokemon/Greninja%20Battle%20Bond.png"
         }
       ]
     },
@@ -543,50 +544,50 @@
       "moves": [
         {
           "rank": 1,
-          "percentage": "93.9%",
-          "percentageValue": 93.9,
+          "percentage": "93.8%",
+          "percentageValue": 93.8,
           "moveId": "157"
         },
         {
           "rank": 2,
-          "percentage": "70.8%",
-          "percentageValue": 70.8,
+          "percentage": "70.5%",
+          "percentageValue": 70.5,
           "moveId": "182"
         },
         {
           "rank": 3,
-          "percentage": "69.0%",
-          "percentageValue": 69,
+          "percentage": "69.2%",
+          "percentageValue": 69.2,
           "moveId": "533"
         },
         {
           "rank": 4,
-          "percentage": "37.5%",
-          "percentageValue": 37.5,
+          "percentage": "37.4%",
+          "percentageValue": 37.4,
           "moveId": "667"
         },
         {
           "rank": 5,
-          "percentage": "32.4%",
-          "percentageValue": 32.4,
+          "percentage": "32.1%",
+          "percentageValue": 32.1,
           "moveId": "370"
         },
         {
           "rank": 6,
-          "percentage": "26.2%",
-          "percentageValue": 26.2,
+          "percentage": "26.5%",
+          "percentageValue": 26.5,
           "moveId": "89"
         },
         {
           "rank": 7,
-          "percentage": "16.6%",
-          "percentageValue": 16.6,
+          "percentage": "16.7%",
+          "percentageValue": 16.7,
           "moveId": "442"
         },
         {
           "rank": 8,
-          "percentage": "12.7%",
-          "percentageValue": 12.7,
+          "percentage": "12.8%",
+          "percentageValue": 12.8,
           "moveId": "398"
         },
         {
@@ -605,20 +606,20 @@
       "items": [
         {
           "rank": 1,
-          "percentage": "40.8%",
-          "percentageValue": 40.8,
+          "percentage": "40.6%",
+          "percentageValue": 40.6,
           "nameJa": "いのちのたま"
         },
         {
           "rank": 2,
-          "percentage": "11.2%",
-          "percentageValue": 11.2,
+          "percentage": "11.3%",
+          "percentageValue": 11.3,
           "nameJa": "こだわりハチマキ"
         },
         {
           "rank": 3,
-          "percentage": "8.7%",
-          "percentageValue": 8.7,
+          "percentage": "8.6%",
+          "percentageValue": 8.6,
           "nameJa": "きあいのタスキ"
         },
         {
@@ -629,20 +630,20 @@
         },
         {
           "rank": 5,
-          "percentage": "5.2%",
-          "percentageValue": 5.2,
+          "percentage": "5.1%",
+          "percentageValue": 5.1,
           "nameJa": "こだわりスカーフ"
         },
         {
           "rank": 6,
-          "percentage": "4.7%",
-          "percentageValue": 4.7,
+          "percentage": "4.8%",
+          "percentageValue": 4.8,
           "nameJa": "くろいてっきゅう"
         },
         {
           "rank": 7,
-          "percentage": "3.9%",
-          "percentageValue": 3.9,
+          "percentage": "3.8%",
+          "percentageValue": 3.8,
           "nameJa": "ヨプのみ"
         },
         {
@@ -653,8 +654,8 @@
         },
         {
           "rank": 9,
-          "percentage": "1.9%",
-          "percentageValue": 1.9,
+          "percentage": "1.8%",
+          "percentageValue": 1.8,
           "nameJa": "かたいいし"
         },
         {
@@ -691,8 +692,8 @@
         },
         {
           "rank": 3,
-          "percentage": "2.6%",
-          "percentageValue": 2.6,
+          "percentage": "2.7%",
+          "percentageValue": 2.7,
           "hp": 17,
           "attack": 31,
           "defense": 0,
@@ -751,8 +752,8 @@
         },
         {
           "rank": 8,
-          "percentage": "0.9%",
-          "percentageValue": 0.9,
+          "percentage": "0.8%",
+          "percentageValue": 0.8,
           "hp": 7,
           "attack": 32,
           "defense": 0,
@@ -789,16 +790,16 @@
       "natures": [
         {
           "rank": 1,
-          "percentage": "74.4%",
-          "percentageValue": 74.4,
+          "percentage": "74.2%",
+          "percentageValue": 74.2,
           "nameJa": "ようき",
           "statUp": "すばやさ",
           "statDown": "とくこう"
         },
         {
           "rank": 2,
-          "percentage": "21.9%",
-          "percentageValue": 21.9,
+          "percentage": "22.0%",
+          "percentageValue": 22,
           "nameJa": "いじっぱり",
           "statUp": "こうげき",
           "statDown": "とくこう"
